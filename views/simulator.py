@@ -2,10 +2,10 @@
 
 from __future__ import annotations
 
-import hashlib
 import io
 
 import streamlit as st
+import streamlit.components.v1 as components
 
 from core.pipeline import (
     DataValidationError,
@@ -26,11 +26,19 @@ from ui.components import (
 )
 from ui.state import (
     DATA_PATH,
-    get_matches,
-    set_matches,
-    use_bundled_dataset,
+    get_sim_matches,
+    reset_sim_dataset,
+    set_sim_matches,
 )
 from ui.tables import render_ratings_table
+
+_TEMPLATE_CSV = (
+    "date,home,away,home_goals,away_goals,competition\n"
+    "2026-08-15,Arsenal,Chelsea,2,1,Premier League\n"
+    "2025-09-16,Real Madrid,Liverpool,3,1,UCL 2025/26\n"
+    "2026-09-15,Bayern Munich,Inter,2,0,UCL\n"
+    "2026-09-16,Barcelona,Paris Saint-Germain,,,UCL\n"
+)
 
 
 def _show_upload_error(error: object) -> None:
@@ -42,20 +50,29 @@ def _show_upload_error(error: object) -> None:
         st.error(str(error))
 
 
-def _handle_upload(uploaded) -> None:
-    raw = uploaded.getvalue()
-    signature = hashlib.sha1(raw).hexdigest()
-    if st.session_state.get("upload_sig") == signature:
-        return
+def _apply_pending_upload() -> bool:
+    """Validate and apply pending uploaded CSV when user submits the form."""
+    pending = st.session_state.get("sim_pending_file")
+    if pending is None:
+        if get_sim_matches() is None:
+            st.session_state["sim_upload_error"] = (
+                "Unggah dataset CSV terlebih dahulu sebelum menjalankan simulasi."
+            )
+            return False
+        return True
+
+    name, raw = pending
     try:
         matches = load_matches(io.BytesIO(raw))
     except (DataValidationError, Exception) as exc:  # noqa: BLE001
-        st.session_state["upload_error"] = exc
-        return
-    set_matches(matches, f"Unggahan · {uploaded.name}")
-    st.session_state["upload_sig"] = signature
-    st.session_state["upload_error"] = None
-    st.rerun()
+        st.session_state["sim_upload_error"] = exc
+        st.session_state["sim_matches"] = None
+        st.session_state["sim_dataset_label"] = None
+        return False
+
+    set_sim_matches(matches, f"Unggahan · {name}")
+    st.session_state["sim_upload_error"] = None
+    return True
 
 
 def _settings_form(settings: Settings) -> None:
@@ -65,6 +82,19 @@ def _settings_form(settings: Settings) -> None:
     )
 
     with st.form("simulator_settings"):
+        top_left, top_right = st.columns([2.2, 1.0], vertical_alignment="center")
+        with top_left:
+            st.caption(
+                "Atur parameter model lalu jalankan ulang simulasi untuk melihat "
+                "dampaknya pada tabel kekuatan tim."
+            )
+        with top_right:
+            submitted = st.form_submit_button(
+                "Terapkan & jalankan simulasi",
+                type="primary",
+                width="stretch",
+            )
+
         left, right = st.columns(2)
         with left:
             n_sims = st.select_slider(
@@ -158,10 +188,6 @@ def _settings_form(settings: Settings) -> None:
                 help="Seberapa kuat koefisien 5 musim klub UEFA memengaruhi prior rating.",
             )
 
-        submitted = st.form_submit_button(
-            "Terapkan & jalankan simulasi", type="primary"
-        )
-
     if submitted:
         try:
             updated = Settings(
@@ -179,7 +205,11 @@ def _settings_form(settings: Settings) -> None:
         except ValueError as exc:
             st.error(str(exc))
         else:
-            st.session_state["settings"] = updated
+            st.session_state["sim_settings"] = updated
+            if _apply_pending_upload():
+                st.session_state["scroll_to_ratings"] = True
+            else:
+                st.session_state["scroll_to_ratings"] = False
             st.rerun()
 
 
@@ -187,11 +217,11 @@ def render(model: ModelRun | None, error: Exception | None) -> None:
     section_header(
         "Simulator",
         "Kontrol model",
-        "Unggah dataset dan atur parameter. Pengaturan yang diterapkan langsung "
-        "dipakai oleh semua halaman.",
+        "Unggah dataset khusus Simulator dan atur parameter. Dataset unggahan hanya "
+        "berlaku di halaman Simulator tanpa mengubah data halaman lain.",
     )
 
-    matches = get_matches()
+    matches = get_sim_matches()
     summary = dataset_summary(matches) if matches is not None else None
 
     if summary:
@@ -200,7 +230,7 @@ def render(model: ModelRun | None, error: Exception | None) -> None:
                 metric_card(
                     "Dataset aktif",
                     str(summary["matches"]),
-                    st.session_state.get("dataset_label", "—"),
+                    st.session_state.get("sim_dataset_label", "—"),
                 ),
                 metric_card(
                     "Laga dimainkan",
@@ -224,17 +254,17 @@ def render(model: ModelRun | None, error: Exception | None) -> None:
             ]
         )
 
-    _show_upload_error(st.session_state.get("upload_error"))
+    _show_upload_error(st.session_state.get("sim_upload_error"))
     if error is not None:
         st.error(f"Simulasi belum bisa dijalankan: {error}")
 
     st.write("")
-    dataset_col, action_col = st.columns([2.2, 1.0], vertical_alignment="center")
+    dataset_col, action_col = st.columns([2.2, 1.0], vertical_alignment="bottom")
     with dataset_col:
         uploaded = st.file_uploader(
             "Unggah dataset CSV",
             type=["csv"],
-            key=f"uploader_{st.session_state.get('uploader_key', 0)}",
+            key=f"sim_uploader_{st.session_state.get('sim_uploader_key', 0)}",
             help=(
                 "Kolom wajib: date, home, away, home_goals, away_goals, "
                 "competition. Kosongkan gol untuk laga yang belum dimainkan. "
@@ -243,7 +273,10 @@ def render(model: ModelRun | None, error: Exception | None) -> None:
             ),
         )
         if uploaded is not None:
-            _handle_upload(uploaded)
+            st.session_state["sim_pending_file"] = (uploaded.name, uploaded.getvalue())
+        elif st.session_state.get("sim_pending_file") is not None:
+            reset_sim_dataset()
+            st.rerun()
     with action_col:
         if DATA_PATH.exists():
             st.download_button(
@@ -253,84 +286,92 @@ def render(model: ModelRun | None, error: Exception | None) -> None:
                 mime="text/csv",
                 width="stretch",
             )
-        if st.button("Pakai dataset bawaan", width="stretch"):
-            use_bundled_dataset()
-            st.rerun()
-
-    with st.expander("Skema CSV dan aturan validasi"):
-        st.markdown(
-            """
-| Kolom | Tipe | Keterangan |
-| --- | --- | --- |
-| `date` | tanggal | Tanggal pertandingan |
-| `home` | teks | Tim kandang |
-| `away` | teks | Tim tandang |
-| `home_goals` | angka | Kosongkan jika belum dimainkan |
-| `away_goals` | angka | Kosongkan jika belum dimainkan |
-| `competition` | teks | `UCL` untuk laga UCL musim ini; `UCL 2025/26` untuk histori; selain itu nama liga |
-
-Hanya baris `competition = UCL` yang dihitung sebagai league phase berjalan dan
-menentukan aturan **36 tim**. Baris `UCL 2025/26` ikut menimbang rating tetapi
-tidak masuk klasemen maupun simulasi 2026/27. Nama tim harus sama persis di
-semua baris. Gol diisi keduanya atau dikosongkan keduanya.
-            """
+        st.download_button(
+            "Unduh template",
+            data=_TEMPLATE_CSV,
+            file_name="template_dataset.csv",
+            mime="text/csv",
+            width="stretch",
         )
 
     st.write("")
-    _settings_form(st.session_state.get("settings", Settings()))
+    _settings_form(
+        st.session_state.get("sim_settings", st.session_state.get("settings", Settings()))
+    )
 
-    if model is not None:
-        st.write("")
-        chip_row(
-            [
-                f"{int_id(model.n_sims)} simulasi",
-                f"seed {model.settings.seed}",
-                f"half-life {int(model.settings.half_life_days)} hari",
-                f"bobot domestik {number(model.settings.domestic_weight, 2)}",
-                f"shrinkage {model.settings.shrinkage:g}",
-                (
-                    f"prior UEFA ({number(model.settings.uefa_assoc_strength, 2)} / "
-                    f"{number(model.settings.uefa_club_strength, 2)})"
-                    if model.settings.use_uefa_priors
-                    else "prior UEFA nonaktif"
-                ),
-                f"home advantage ×{number(model.ratings.home_advantage, 3)}",
-            ]
-        )
-
-        metric_grid(
-            [
-                metric_card(
-                    "Waktu jalan",
-                    f"{number(model.duration_seconds, 2)} s",
+    if model is not None and error is None:
+        with st.container(key="sim_results"):
+            chip_row(
+                [
                     f"{int_id(model.n_sims)} simulasi",
-                ),
-                metric_card(
-                    "Rata-rata gol dasar",
-                    f"μ = {number(model.ratings.mu, 2)}",
-                    "per tim per laga",
-                ),
-                metric_card(
-                    "Home advantage",
-                    f"×{number(model.ratings.home_advantage, 2)}",
-                    "dipakai di simulasi",
-                ),
-                metric_card(
-                    "Laga dipakai",
-                    str(model.ratings.matches_used),
-                    f"rating {len(model.ratings.teams)} tim",
-                ),
-            ]
-        )
+                    f"seed {model.settings.seed}",
+                    f"half-life {int(model.settings.half_life_days)} hari",
+                    f"bobot domestik {number(model.settings.domestic_weight, 2)}",
+                    f"shrinkage {model.settings.shrinkage:g}",
+                    (
+                        f"prior UEFA ({number(model.settings.uefa_assoc_strength, 2)} / "
+                        f"{number(model.settings.uefa_club_strength, 2)})"
+                        if model.settings.use_uefa_priors
+                        else "prior UEFA nonaktif"
+                    ),
+                    f"home advantage ×{number(model.ratings.home_advantage, 3)}",
+                ]
+            )
 
-        with st.expander("Rating kekuatan tim"):
+            metric_grid(
+                [
+                    metric_card(
+                        "Waktu jalan",
+                        f"{number(model.duration_seconds, 2)} s",
+                        f"{int_id(model.n_sims)} simulasi",
+                    ),
+                    metric_card(
+                        "Rata-rata gol dasar",
+                        f"μ = {number(model.ratings.mu, 2)}",
+                        "per tim per laga",
+                    ),
+                    metric_card(
+                        "Home advantage",
+                        f"×{number(model.ratings.home_advantage, 2)}",
+                        "dipakai di simulasi",
+                    ),
+                    metric_card(
+                        "Laga dipakai",
+                        str(model.ratings.matches_used),
+                        f"rating {len(model.ratings.teams)} tim",
+                    ),
+                ]
+            )
+
+            section_header(
+                "Kekuatan tim",
+                "Rating kekuatan tim",
+                "Diurutkan dari rasio kekuatan bersih (Serang ÷ Bertahan). "
+                "Nilai bertahan lebih besar berarti pertahanan lebih lemah.",
+                anchor_id="rating-kekuatan-tim",
+            )
             render_ratings_table(model.ratings.to_frame())
             st.caption(
-                "Diurutkan dari rasio kekuatan bersih (Serang ÷ Bertahan). "
-                "Nilai bertahan lebih besar berarti pertahanan lebih lemah. "
                 "Rating di-shrink ke prior koefisien UEFA (asosiasi + klub) agar "
                 "dominasi liga lokal dan tim dengan sedikit laga tetap terkalibrasi."
             )
+
+        if st.session_state.pop("scroll_to_ratings", False):
+            components.html(
+                """
+                <script>
+                (function () {
+                    var target = window.parent.document.getElementById("rating-kekuatan-tim");
+                    if (target) {
+                        target.scrollIntoView({ behavior: "smooth", block: "start" });
+                    }
+                })();
+                </script>
+                """,
+                height=0,
+            )
+    else:
+        st.session_state["scroll_to_ratings"] = False
 
     if model is not None and model.n_sims >= 50_000:
         note(

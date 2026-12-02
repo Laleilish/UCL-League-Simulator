@@ -878,8 +878,8 @@ table.ucl-table td.is-muted { color: var(--muted); font-weight: 600; }
 .stSlider [data-baseweb="slider"] div[role="slider"] { background: var(--ink); }
 .stSelectbox [data-baseweb="select"] > div,
 .stMultiSelect [data-baseweb="select"] > div,
-.stNumberInput input,
-.stTextInput input {
+.stTextInput input,
+.stTextInput [data-baseweb="input"] {
   background: var(--card);
   border: 1px solid var(--line);
   border-radius: 12px !important;
@@ -890,6 +890,56 @@ table.ucl-table td.is-muted { color: var(--muted); font-weight: 600; }
 .stMultiSelect [data-baseweb="select"] > div:focus-within {
   border-color: var(--ucl-yellow-deep) !important;
   box-shadow: 0 0 0 3px rgba(255, 184, 0, 0.22) !important;
+}
+
+.stNumberInput [data-testid="stNumberInputContainer"] {
+  border-radius: 12px !important;
+  border: 1px solid rgba(26,20,0,0.16) !important;
+  background: var(--cream) !important;
+  overflow: hidden;
+}
+.stNumberInput [data-testid="stNumberInputContainer"]:focus-within {
+  border-color: var(--ink) !important;
+  box-shadow: 0 0 0 1px var(--ink) !important;
+}
+.stNumberInput input {
+  border-radius: 0 !important;
+  background: transparent !important;
+  border: none !important;
+  font-variant-numeric: tabular-nums;
+}
+.stNumberInput [data-testid="stNumberInputStepDown"],
+.stNumberInput [data-testid="stNumberInputStepUp"] {
+  border: none !important;
+  border-left: 1px solid rgba(26,20,0,0.10) !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: var(--ink) !important;
+}
+.stNumberInput [data-testid="stNumberInputStepDown"]:hover,
+.stNumberInput [data-testid="stNumberInputStepUp"]:hover {
+  background: rgba(26,20,0,0.06) !important;
+}
+.ucl-scroll-anchor {
+  scroll-margin-top: 96px;
+  height: 0;
+  margin: 0;
+  padding: 0;
+}
+.st-key-sim_results {
+  margin-top: 1.25rem;
+}
+.st-key-sim_results .ucl-pill-row {
+  margin: 0 0 1.25rem 0 !important;
+}
+.st-key-sim_results .ucl-kpi-grid {
+  margin: 0 0 1.25rem 0 !important;
+}
+.st-key-sim_results .ucl-section {
+  margin: 0 0 0.75rem 0 !important;
+}
+.st-key-sim_results [data-testid="stMarkdownContainer"] p {
+  margin-bottom: 0 !important;
 }
 
 /* Dropdown popover, listbox, option states & themed scrollbar */

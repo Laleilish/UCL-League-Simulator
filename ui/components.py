@@ -93,13 +93,19 @@ def section_header(
     title: str,
     eyebrow: str = "",
     description: str = "",
+    anchor_id: str = "",
 ) -> None:
+    anchor_html = (
+        f'<div id="{escape(anchor_id)}" class="ucl-scroll-anchor"></div>'
+        if anchor_id
+        else ""
+    )
     eyebrow_html = (
         f'<span class="ucl-eyebrow">{escape(eyebrow)}</span>' if eyebrow else ""
     )
     description_html = f"<p>{escape(description)}</p>" if description else ""
     st.markdown(
-        f'<div class="ucl-section">{eyebrow_html}<h2>{escape(title)}</h2>'
+        f'<div class="ucl-section">{anchor_html}{eyebrow_html}<h2>{escape(title)}</h2>'
         f"{description_html}</div>",
         unsafe_allow_html=True,
     )

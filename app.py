@@ -7,7 +7,7 @@ import streamlit as st
 from core.pipeline import DataValidationError, ModelRun
 from ui.components import render_footer
 from ui.navbar import render_navbar
-from ui.state import get_model, init_state
+from ui.state import get_model, get_sim_model, init_state
 from ui.theme import configure_page, inject_css
 from views import about, dashboard, head_to_head, metodologi, simulator, statistik, tabel
 
@@ -39,26 +39,29 @@ def main() -> None:
     page = render_navbar()
 
     with st.container(key="page"):
-        model, error = get_model()
-
         if page == "Simulator":
+            model, error = get_sim_model()
             simulator.render(model, error)
         elif page == "About":
+            model, _ = get_model()
             about.render()
         elif page == "Metodologi":
+            model, _ = get_model()
             metodologi.render()
-        elif model is None:
-            _render_error(error)
-        elif page == "Dashboard":
-            dashboard.render(model)
-        elif page == "Tabel":
-            tabel.render(model)
-        elif page == "Head-to-Head":
-            head_to_head.render(model)
-        elif page == "Statistik":
-            statistik.render(model)
         else:
-            dashboard.render(model)
+            model, error = get_model()
+            if model is None:
+                _render_error(error)
+            elif page == "Dashboard":
+                dashboard.render(model)
+            elif page == "Tabel":
+                tabel.render(model)
+            elif page == "Head-to-Head":
+                head_to_head.render(model)
+            elif page == "Statistik":
+                statistik.render(model)
+            else:
+                dashboard.render(model)
 
         _footer(model)
 

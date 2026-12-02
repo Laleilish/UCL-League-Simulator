@@ -33,9 +33,13 @@ def init_state() -> None:
     state.setdefault("page", "Dashboard")
     state.setdefault("settings", Settings())
     state.setdefault("dataset_label", "Dataset 2026/27 · 11 liga domestik + UCL")
-    state.setdefault("upload_error", None)
-    state.setdefault("upload_sig", None)
-    state.setdefault("uploader_key", 0)
+    state.setdefault("sim_matches", None)
+    state.setdefault("sim_dataset_label", None)
+    state.setdefault("sim_dataset_error", None)
+    state.setdefault("sim_pending_file", None)
+    state.setdefault("sim_upload_error", None)
+    state.setdefault("sim_uploader_key", 0)
+    state.setdefault("scroll_to_ratings", False)
 
     if "matches" not in state:
         if not DATA_PATH.exists():
@@ -44,38 +48,39 @@ def init_state() -> None:
                 "Dataset bawaan belum tersedia. Jalankan "
                 "`python build_dataset.py` lalu muat ulang halaman."
             )
-            return
-        try:
-            state["matches"] = _load_bundled(
-                str(DATA_PATH), DATA_PATH.stat().st_mtime
-            )
-            state["dataset_error"] = None
-        except (DataValidationError, Exception) as exc:  # noqa: BLE001
-            state["matches"] = None
-            state["dataset_error"] = str(exc)
+        else:
+            try:
+                state["matches"] = _load_bundled(
+                    str(DATA_PATH), DATA_PATH.stat().st_mtime
+                )
+                state["dataset_error"] = None
+            except (DataValidationError, Exception) as exc:  # noqa: BLE001
+                state["matches"] = None
+                state["dataset_error"] = str(exc)
 
 
 def get_matches() -> pd.DataFrame | None:
     return st.session_state.get("matches")
 
 
-def set_matches(matches: pd.DataFrame, label: str) -> None:
-    st.session_state["matches"] = matches
-    st.session_state["dataset_label"] = label
-    st.session_state["dataset_error"] = None
-    st.session_state["upload_error"] = None
+def get_sim_matches() -> pd.DataFrame | None:
+    return st.session_state.get("sim_matches")
 
 
-def use_bundled_dataset() -> None:
-    if not DATA_PATH.exists():
-        st.session_state["dataset_error"] = (
-            "Dataset bawaan tidak ditemukan. Jalankan build_dataset.py."
-        )
-        return
-    matches = _load_bundled(str(DATA_PATH), DATA_PATH.stat().st_mtime)
-    set_matches(matches, "Dataset 2026/27 · 11 liga domestik + UCL")
-    st.session_state["upload_sig"] = None
-    st.session_state["uploader_key"] = int(st.session_state["uploader_key"]) + 1
+def set_sim_matches(matches: pd.DataFrame, label: str) -> None:
+    st.session_state["sim_matches"] = matches
+    st.session_state["sim_dataset_label"] = label
+    st.session_state["sim_dataset_error"] = None
+    st.session_state["sim_upload_error"] = None
+
+
+def reset_sim_dataset() -> None:
+    st.session_state["sim_matches"] = None
+    st.session_state["sim_dataset_label"] = None
+    st.session_state["sim_dataset_error"] = None
+    st.session_state["sim_pending_file"] = None
+    st.session_state["sim_upload_error"] = None
+    st.session_state["scroll_to_ratings"] = False
 
 
 def get_model() -> tuple[ModelRun | None, Exception | None]:
@@ -84,6 +89,17 @@ def get_model() -> tuple[ModelRun | None, Exception | None]:
         message = st.session_state.get("dataset_error") or "Dataset belum dimuat."
         return None, DataValidationError([message])
     settings = st.session_state.get("settings", Settings())
+    try:
+        return _run_cached(matches, settings), None
+    except Exception as exc:  # noqa: BLE001
+        return None, exc
+
+
+def get_sim_model() -> tuple[ModelRun | None, Exception | None]:
+    matches = get_sim_matches()
+    if matches is None:
+        return None, None
+    settings = st.session_state.get("sim_settings", st.session_state.get("settings", Settings()))
     try:
         return _run_cached(matches, settings), None
     except Exception as exc:  # noqa: BLE001
