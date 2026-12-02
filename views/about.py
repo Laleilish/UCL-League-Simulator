@@ -21,8 +21,10 @@ _IMAGE_MIME: dict[str, str] = {
 }
 
 LECTURER_INFO: dict[str, str] = {
-    "name": "Dosen Pengampu Probabilitas & Statistika",
+    "name": "Dr. Muh Asriadi AM, M.Pd.",
     "badge": "Dosen Pengampu",
+    "email": "muhasriadi@upi.edu",
+    "linkedin": "https://www.linkedin.com/in/dr-muh-asriadi-034a1019b/",
     "id_label": "MATA KULIAH · PROBABILITAS & STATISTIKA",
     "title": "Pembimbing Proyek Probabilitas dan Statistika",
     "description": (
@@ -48,6 +50,8 @@ DEVELOPERS: tuple[dict[str, str], ...] = (
         "modules": "core/ratings.py · core/simulate.py · core/pipeline.py",
         "accent": "#FFB800",
         "photo": "febri.png",
+        "github": "https://github.com/Laleilish",
+        "email": "nfebri622@gmail.com",
     },
     {
         "name": "Ilyassa Putra",
@@ -62,6 +66,8 @@ DEVELOPERS: tuple[dict[str, str], ...] = (
         "modules": "views/dashboard.py · views/tabel.py · views/simulator.py · ui/",
         "accent": "#E09E00",
         "photo": "ilyas.png",
+        "github": "https://github.com/IlyassaPutra-png",
+        "email": "ilyasputra6071@gmail.com",
     },
     {
         "name": "Raden Hamizan Rizky Kusuma",
@@ -76,6 +82,8 @@ DEVELOPERS: tuple[dict[str, str], ...] = (
         "modules": "views/head_to_head.py · views/statistik.py · views/metodologi.py · core/stats.py",
         "accent": "#C68A00",
         "photo": "raden.png",
+        "github": "https://github.com/hamizanraden",
+        "email": "hamizanraden@gmail.com",
     },
 )
 
@@ -171,12 +179,19 @@ def _avatar_html(
     return _avatar_svg(label, is_lecturer=is_lecturer)
 
 
-def _code_icon_svg() -> str:
+def _github_icon_svg() -> str:
     return (
-        '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" '
-        'stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">'
-        '<polyline points="16 18 22 12 16 6"></polyline>'
-        '<polyline points="8 6 2 12 8 18"></polyline>'
+        '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">'
+        '<path d="M12 .75a11.25 11.25 0 0 0-3.558 21.922c.563.104.768-.244.768-.542 '
+        '0-.267-.01-.975-.015-1.914-3.13.68-3.791-1.509-3.791-1.509-.512-1.3-1.25-1.646-1.25-1.646 '
+        '-1.022-.7.078-.686.078-.686 1.13.08 1.724 1.16 1.724 1.16 '
+        '1.005 1.722 2.638 1.225 3.28.937.102-.728.393-1.225.715-1.507 '
+        '-2.499-.284-5.126-1.25-5.126-5.565 0-1.23.44-2.233 1.16-3.02 '
+        '-.117-.285-.503-1.43.11-2.98 0 0 .945-.303 3.094 1.154a10.8 10.8 0 0 1 5.625 0 '
+        'c2.148-1.457 3.092-1.154 3.092-1.154.614 1.55.228 2.695.112 2.98 '
+        '.722.787 1.158 1.79 1.158 3.02 0 4.327-2.63 5.278-5.137 5.557 '
+        '.404.349.765 1.034.765 2.084 0 1.504-.014 2.718-.014 3.087 '
+        '0 .3.203.65.774.54A11.252 11.252 0 0 0 12 .75Z"/>'
         "</svg>"
     )
 
@@ -229,30 +244,39 @@ def about_cards_html(
     for dev in developers:
         name = dev["name"]
         badge_letters = initials(name)
-        modules_tip = escape(dev["modules"])
+        contact_links: list[str] = []
+        if dev.get("github"):
+            contact_links.append(
+                f'<a class="ucl-ab-icon-btn" href="{escape(dev["github"])}" '
+                f'target="_blank" rel="noopener noreferrer" title="GitHub {escape(name)}" '
+                f'aria-label="GitHub {escape(name)}">{_github_icon_svg()}</a>'
+            )
+        if dev.get("email"):
+            contact_links.append(
+                f'<a class="ucl-ab-icon-btn" href="mailto:{escape(dev["email"])}" '
+                f'title="Email {escape(name)}" aria-label="Email {escape(name)}">{_mail_icon_svg()}</a>'
+            )
         dev_cards.append(
             '<div class="ucl-ab-dev-card">'
             '<div class="ucl-ab-dev-head">'
             f"{_avatar_html(name, badge_letters, photo=dev.get('photo'), is_lecturer=False)}"
-            f'<span class="ucl-ab-dev-id">{escape(dev["id_label"])}</span>'
+            '<span class="ucl-ab-dev-id">Tim Inti</span>'
             "</div>"
             f'<h3 class="ucl-ab-dev-name">{escape(name)}</h3>'
             '<div class="ucl-ab-role-wrap">'
             f'<span class="ucl-ab-role-pill">{escape(dev["role"])}</span>'
             "</div>"
-            f'<p class="ucl-ab-dev-desc">{escape(dev["description"])}</p>'
             '<div class="ucl-ab-dev-foot">'
             f'<span class="ucl-ab-cohort">{escape(dev["cohort"])}</span>'
             '<div class="ucl-ab-icon-group">'
-            f'<span class="ucl-ab-icon-btn" title="Modul: {modules_tip}">{_code_icon_svg()}</span>'
-            f'<span class="ucl-ab-icon-btn" title="{escape(name)}">{_mail_icon_svg()}</span>'
+            f'{"".join(contact_links)}'
             "</div></div></div>"
         )
 
     students_section = (
         '<div class="ucl-ab-sec-bar">'
         '<div class="ucl-ab-sec-left">'
-        '<h2 class="ucl-ab-sec-title">Mahasiswa Pengembang</h2>'
+        '<h2 class="ucl-ab-sec-title">Develover</h2>'
         f'<span class="ucl-ab-count">{len(developers)}</span>'
         "</div>"
         '<span class="ucl-ab-sec-sub">Perancangan dan Pengembangan Aplikasi</span>'
@@ -283,8 +307,8 @@ def about_cards_html(
         '<div class="ucl-ab-lec-foot">'
         f'<span class="ucl-ab-lec-dept">{escape(lecturer["department"])}</span>'
         '<div class="ucl-ab-lec-actions">'
-        f'<span class="ucl-ab-btn-light">{_mail_icon_svg()}<span>Email Akademik</span></span>'
-        f'<span class="ucl-ab-btn-dark"><span>Profil Akademik</span>{_external_icon_svg()}</span>'
+        f'<a class="ucl-ab-btn-light" href="mailto:{escape(lecturer["email"])}">{_mail_icon_svg()}<span>Email Akademik</span></a>'
+        f'<a class="ucl-ab-btn-dark" href="{escape(lecturer["linkedin"])}" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span>{_external_icon_svg()}</a>'
         "</div></div></div></div>"
     )
 
