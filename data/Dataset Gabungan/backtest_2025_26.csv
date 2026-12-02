@@ -1,0 +1,1336 @@
+date,home,away,home_goals,away_goals,competition,actual_home_goals,actual_away_goals
+2025-07-25 00:00:00,Antwerp,Union Saint-Gilloise,1,1,Pro League,1,1
+2025-07-26 00:00:00,Dender,Cercle Brugge,0,0,Pro League,0,0
+2025-07-26 00:00:00,RAAL La Louviere,Standard,0,2,Pro League,0,2
+2025-07-26 00:00:00,Waregem,Mechelen,1,1,Pro League,1,1
+2025-07-27 00:00:00,Anderlecht,Westerlo,5,2,Pro League,5,2
+2025-07-27 00:00:00,Club Brugge,Genk,2,1,Pro League,2,1
+2025-07-27 00:00:00,Oud-Heverlee Leuven,Charleroi,2,2,Pro League,2,2
+2025-07-27 00:00:00,St Truiden,Gent,3,1,Pro League,3,1
+2025-08-01 00:00:00,Mechelen,Club Brugge,2,1,Pro League,2,1
+2025-08-02 00:00:00,Gent,RAAL La Louviere,1,0,Pro League,1,0
+2025-08-02 00:00:00,Standard,Dender,1,1,Pro League,1,1
+2025-08-02 00:00:00,Westerlo,Waregem,3,1,Pro League,3,1
+2025-08-02 00:00:00,Kilmarnock,Livingston,2,2,Scottish Premiership,2,2
+2025-08-02 00:00:00,Motherwell,Rangers,1,1,Scottish Premiership,1,1
+2025-08-03 00:00:00,Cercle Brugge,Anderlecht,0,2,Pro League,0,2
+2025-08-03 00:00:00,Charleroi,St Truiden,1,1,Pro League,1,1
+2025-08-03 00:00:00,Genk,Antwerp,1,1,Pro League,1,1
+2025-08-03 00:00:00,Union Saint-Gilloise,Oud-Heverlee Leuven,5,0,Pro League,5,0
+2025-08-03 00:00:00,Celtic,St Mirren,1,0,Scottish Premiership,1,0
+2025-08-03 00:00:00,Dundee,Hibernian,1,2,Scottish Premiership,1,2
+2025-08-03 00:00:00,Falkirk,Dundee United,2,2,Scottish Premiership,2,2
+2025-08-04 00:00:00,Hearts,Aberdeen,2,0,Scottish Premiership,2,0
+2025-08-08 00:00:00,For Sittard,Go Ahead Eagles,2,2,Eredivisie,2,2
+2025-08-08 00:00:00,Casa Pia,Sporting CP,0,2,Primeira Liga,0,2
+2025-08-08 00:00:00,St Truiden,Dender,2,0,Pro League,2,0
+2025-08-08 00:00:00,Gaziantep,Galatasaray,0,3,Super Lig,0,3
+2025-08-09 00:00:00,Feyenoord,NAC Breda,2,0,Eredivisie,2,0
+2025-08-09 00:00:00,Heerenveen,Volendam,1,1,Eredivisie,1,1
+2025-08-09 00:00:00,Nijmegen,Excelsior,5,0,Eredivisie,5,0
+2025-08-09 00:00:00,PSV,Sparta Rotterdam,6,1,Eredivisie,6,1
+2025-08-09 00:00:00,Arouca,AVS,3,1,Primeira Liga,3,1
+2025-08-09 00:00:00,Nacional,Gil Vicente,0,2,Primeira Liga,0,2
+2025-08-09 00:00:00,Club Brugge,Cercle Brugge,2,0,Pro League,2,0
+2025-08-09 00:00:00,Gent,Union Saint-Gilloise,2,3,Pro League,2,3
+2025-08-09 00:00:00,Westerlo,Mechelen,0,1,Pro League,0,1
+2025-08-09 00:00:00,Livingston,Falkirk,3,1,Scottish Premiership,3,1
+2025-08-09 00:00:00,Rangers,Dundee,1,1,Scottish Premiership,1,1
+2025-08-09 00:00:00,St Mirren,Motherwell,0,0,Scottish Premiership,0,0
+2025-08-09 00:00:00,Antalyaspor,Kasimpasa,2,1,Super Lig,2,1
+2025-08-09 00:00:00,Samsunspor,Genclerbirligi,2,1,Super Lig,2,1
+2025-08-10 00:00:00,AZ Alkmaar,Groningen,4,1,Eredivisie,4,1
+2025-08-10 00:00:00,Ajax,Telstar,2,0,Eredivisie,2,0
+2025-08-10 00:00:00,Utrecht,Heracles,4,0,Eredivisie,4,0
+2025-08-10 00:00:00,Zwolle,Twente,1,0,Eredivisie,1,0
+2025-08-10 00:00:00,Braga,Tondela,3,0,Primeira Liga,3,0
+2025-08-10 00:00:00,Famalicao,Santa Clara,3,0,Primeira Liga,3,0
+2025-08-10 00:00:00,Moreirense,Alverca,2,1,Primeira Liga,2,1
+2025-08-10 00:00:00,Anderlecht,Waregem,2,3,Pro League,2,3
+2025-08-10 00:00:00,Antwerp,Oud-Heverlee Leuven,3,1,Pro League,3,1
+2025-08-10 00:00:00,RAAL La Louviere,Charleroi,1,0,Pro League,1,0
+2025-08-10 00:00:00,Standard,Genk,2,1,Pro League,2,1
+2025-08-10 00:00:00,Aberdeen,Celtic,0,2,Scottish Premiership,0,2
+2025-08-10 00:00:00,Dundee United,Hearts,2,3,Scottish Premiership,2,3
+2025-08-10 00:00:00,Hibernian,Kilmarnock,2,2,Scottish Premiership,2,2
+2025-08-10 00:00:00,Eyupspor,Konyaspor,1,4,Super Lig,1,4
+2025-08-10 00:00:00,Rizespor,Goztep,0,3,Super Lig,0,3
+2025-08-11 00:00:00,Estoril,Estrela,1,1,Primeira Liga,1,1
+2025-08-11 00:00:00,Porto,Guimaraes,3,0,Primeira Liga,3,0
+2025-08-11 00:00:00,Trabzonspor,Kocaelispor,1,0,Super Lig,1,0
+2025-08-15 00:00:00,Telstar,Zwolle,0,2,Eredivisie,0,2
+2025-08-15 00:00:00,Girona,Vallecano,1,3,La Liga,1,3
+2025-08-15 00:00:00,Villarreal,Oviedo,2,0,La Liga,2,0
+2025-08-15 00:00:00,Rennes,Marseille,1,0,Ligue 1,1,0
+2025-08-15 00:00:00,Liverpool,Bournemouth,4,2,Premier League,4,2
+2025-08-15 00:00:00,AVS,Casa Pia,0,2,Primeira Liga,0,2
+2025-08-15 00:00:00,Oud-Heverlee Leuven,Genk,1,2,Pro League,1,2
+2025-08-15 00:00:00,Galatasaray,Karagumruk,3,0,Super Lig,3,0
+2025-08-16 00:00:00,Excelsior,Feyenoord,1,2,Eredivisie,1,2
+2025-08-16 00:00:00,Groningen,Heerenveen,2,1,Eredivisie,2,1
+2025-08-16 00:00:00,Heracles,Nijmegen,1,4,Eredivisie,1,4
+2025-08-16 00:00:00,Alaves,Levante,2,1,La Liga,2,1
+2025-08-16 00:00:00,Mallorca,Barcelona,0,3,La Liga,0,3
+2025-08-16 00:00:00,Valencia,Sociedad,1,1,La Liga,1,1
+2025-08-16 00:00:00,Lens,Lyon,0,1,Ligue 1,0,1
+2025-08-16 00:00:00,Monaco,Le Havre,3,1,Ligue 1,3,1
+2025-08-16 00:00:00,Nice,Toulouse,0,1,Ligue 1,0,1
+2025-08-16 00:00:00,Aston Villa,Newcastle United,0,0,Premier League,0,0
+2025-08-16 00:00:00,Brighton,Fulham,1,1,Premier League,1,1
+2025-08-16 00:00:00,Sunderland,West Ham,3,0,Premier League,3,0
+2025-08-16 00:00:00,Tottenham Hotspur,Burnley,3,0,Premier League,3,0
+2025-08-16 00:00:00,Wolves,Manchester City,0,4,Premier League,0,4
+2025-08-16 00:00:00,Estrela,Benfica,0,1,Primeira Liga,0,1
+2025-08-16 00:00:00,Guimaraes,Estoril,3,2,Primeira Liga,3,2
+2025-08-16 00:00:00,Tondela,Famalicao,0,1,Primeira Liga,0,1
+2025-08-16 00:00:00,Mechelen,Gent,1,1,Pro League,1,1
+2025-08-16 00:00:00,Union Saint-Gilloise,Standard,3,0,Pro League,3,0
+2025-08-16 00:00:00,Waregem,Club Brugge,0,1,Pro League,0,1
+2025-08-16 00:00:00,Alanyaspor,Rizespor,0,0,Super Lig,0,0
+2025-08-16 00:00:00,Goztep,Fenerbahce,0,0,Super Lig,0,0
+2025-08-16 00:00:00,Kocaelispor,Samsunspor,0,1,Super Lig,0,1
+2025-08-17 00:00:00,Go Ahead Eagles,Ajax,2,2,Eredivisie,2,2
+2025-08-17 00:00:00,NAC Breda,For Sittard,2,1,Eredivisie,2,1
+2025-08-17 00:00:00,Sparta Rotterdam,Utrecht,2,1,Eredivisie,2,1
+2025-08-17 00:00:00,Twente,PSV,0,2,Eredivisie,0,2
+2025-08-17 00:00:00,Volendam,AZ Alkmaar,2,2,Eredivisie,2,2
+2025-08-17 00:00:00,Athletic Club,Sevilla,3,2,La Liga,3,2
+2025-08-17 00:00:00,Celta,Getafe,0,2,La Liga,0,2
+2025-08-17 00:00:00,Espanol,Atletico Madrid,2,1,La Liga,2,1
+2025-08-17 00:00:00,Angers,Paris FC,1,0,Ligue 1,1,0
+2025-08-17 00:00:00,Auxerre,Lorient,1,0,Ligue 1,1,0
+2025-08-17 00:00:00,Brest,Lille,3,3,Ligue 1,3,3
+2025-08-17 00:00:00,Metz,Strasbourg,0,1,Ligue 1,0,1
+2025-08-17 00:00:00,Nantes,Paris Saint-Germain,0,1,Ligue 1,0,1
+2025-08-17 00:00:00,Chelsea,Crystal Palace,0,0,Premier League,0,0
+2025-08-17 00:00:00,Manchester United,Arsenal,0,1,Premier League,0,1
+2025-08-17 00:00:00,Nottingham Forest,Brentford,3,1,Premier League,3,1
+2025-08-17 00:00:00,Alverca,Braga,0,3,Primeira Liga,0,3
+2025-08-17 00:00:00,Rio Ave,Nacional,1,1,Primeira Liga,1,1
+2025-08-17 00:00:00,Santa Clara,Moreirense,0,1,Primeira Liga,0,1
+2025-08-17 00:00:00,Sporting CP,Arouca,6,0,Primeira Liga,6,0
+2025-08-17 00:00:00,Cercle Brugge,Westerlo,4,1,Pro League,4,1
+2025-08-17 00:00:00,Charleroi,Antwerp,1,1,Pro League,1,1
+2025-08-17 00:00:00,Dender,Anderlecht,0,2,Pro League,0,2
+2025-08-17 00:00:00,St Truiden,RAAL La Louviere,2,1,Pro League,2,1
+2025-08-17 00:00:00,Besiktas,Eyupspor,2,1,Super Lig,2,1
+2025-08-17 00:00:00,Buyuksehyr,Kayserispor,1,1,Super Lig,1,1
+2025-08-17 00:00:00,Genclerbirligi,Antalyaspor,0,1,Super Lig,0,1
+2025-08-17 00:00:00,Konyaspor,Gaziantep,3,0,Super Lig,3,0
+2025-08-18 00:00:00,Elche,Real Betis,1,1,La Liga,1,1
+2025-08-18 00:00:00,Leeds,Everton,1,0,Premier League,1,0
+2025-08-18 00:00:00,Gil Vicente,Porto,0,2,Primeira Liga,0,2
+2025-08-18 00:00:00,Kasimpasa,Trabzonspor,0,1,Super Lig,0,1
+2025-08-19 00:00:00,Real Madrid,Osasuna,1,0,La Liga,1,0
+2025-08-22 00:00:00,Bayern Munich,RB Leipzig,6,0,Bundesliga,6,0
+2025-08-22 00:00:00,Real Betis,Alaves,1,0,La Liga,1,0
+2025-08-22 00:00:00,Paris Saint-Germain,Angers,1,0,Ligue 1,1,0
+2025-08-22 00:00:00,West Ham,Chelsea,1,5,Premier League,1,5
+2025-08-22 00:00:00,Karagumruk,Goztep,0,2,Super Lig,0,2
+2025-08-23 00:00:00,Bayer Leverkusen,Hoffenheim,1,2,Bundesliga,1,2
+2025-08-23 00:00:00,Eintracht Frankfurt,Werder Bremen,4,1,Bundesliga,4,1
+2025-08-23 00:00:00,Freiburg,Augsburg,1,3,Bundesliga,1,3
+2025-08-23 00:00:00,Heidenheim,Wolfsburg,1,3,Bundesliga,1,3
+2025-08-23 00:00:00,St Pauli,Borussia Dortmund,3,3,Bundesliga,3,3
+2025-08-23 00:00:00,Union Berlin,VfB Stuttgart,2,1,Bundesliga,2,1
+2025-08-23 00:00:00,Go Ahead Eagles,Sparta Rotterdam,0,3,Eredivisie,0,3
+2025-08-23 00:00:00,PSV,Groningen,4,2,Eredivisie,4,2
+2025-08-23 00:00:00,Telstar,Volendam,2,2,Eredivisie,2,2
+2025-08-23 00:00:00,Atletico Madrid,Elche,1,1,La Liga,1,1
+2025-08-23 00:00:00,Levante,Barcelona,2,3,La Liga,2,3
+2025-08-23 00:00:00,Mallorca,Celta,1,1,La Liga,1,1
+2025-08-23 00:00:00,Lyon,Metz,3,0,Ligue 1,3,0
+2025-08-23 00:00:00,Marseille,Paris FC,5,2,Ligue 1,5,2
+2025-08-23 00:00:00,Nice,Auxerre,3,1,Ligue 1,3,1
+2025-08-23 00:00:00,Arsenal,Leeds,5,0,Premier League,5,0
+2025-08-23 00:00:00,Bournemouth,Wolves,1,0,Premier League,1,0
+2025-08-23 00:00:00,Brentford,Aston Villa,1,0,Premier League,1,0
+2025-08-23 00:00:00,Burnley,Sunderland,2,0,Premier League,2,0
+2025-08-23 00:00:00,Manchester City,Tottenham Hotspur,0,2,Premier League,0,2
+2025-08-23 00:00:00,Arouca,Rio Ave,3,3,Primeira Liga,3,3
+2025-08-23 00:00:00,Benfica,Tondela,3,0,Primeira Liga,3,0
+2025-08-23 00:00:00,Moreirense,Guimaraes,2,0,Primeira Liga,2,0
+2025-08-23 00:00:00,Nacional,Sporting CP,1,4,Primeira Liga,1,4
+2025-08-23 00:00:00,Standard,Cercle Brugge,0,3,Pro League,0,3
+2025-08-23 00:00:00,Waregem,St Truiden,0,2,Pro League,0,2
+2025-08-23 00:00:00,Celtic,Livingston,3,0,Scottish Premiership,3,0
+2025-08-23 00:00:00,Hearts,Motherwell,3,3,Scottish Premiership,3,3
+2025-08-23 00:00:00,Kilmarnock,Dundee,0,0,Scottish Premiership,0,0
+2025-08-23 00:00:00,Genoa,Lecce,0,0,Serie A,0,0
+2025-08-23 00:00:00,Milan,Cremonese,1,2,Serie A,1,2
+2025-08-23 00:00:00,Roma,Bologna,1,0,Serie A,1,0
+2025-08-23 00:00:00,Sassuolo,Napoli,0,2,Serie A,0,2
+2025-08-23 00:00:00,Aris,Volos NFC,2,0,Super League Greece,2,0
+2025-08-23 00:00:00,Olympiacos,Asteras Tripolis,2,0,Super League Greece,2,0
+2025-08-23 00:00:00,Panetolikos,Atromitos,0,2,Super League Greece,0,2
+2025-08-23 00:00:00,Fenerbahce,Kocaelispor,3,1,Super Lig,3,1
+2025-08-23 00:00:00,Gaziantep,Genclerbirligi,2,1,Super Lig,2,1
+2025-08-24 00:00:00,M'gladbach,Hamburg,0,0,Bundesliga,0,0
+2025-08-24 00:00:00,Mainz,FC Koln,0,1,Bundesliga,0,1
+2025-08-24 00:00:00,Ajax,Heracles,2,0,Eredivisie,2,0
+2025-08-24 00:00:00,Heerenveen,Twente,1,2,Eredivisie,1,2
+2025-08-24 00:00:00,Nijmegen,NAC Breda,3,0,Eredivisie,3,0
+2025-08-24 00:00:00,Utrecht,Excelsior,4,1,Eredivisie,4,1
+2025-08-24 00:00:00,Osasuna,Valencia,1,0,La Liga,1,0
+2025-08-24 00:00:00,Oviedo,Real Madrid,0,3,La Liga,0,3
+2025-08-24 00:00:00,Sociedad,Espanol,2,2,La Liga,2,2
+2025-08-24 00:00:00,Villarreal,Girona,5,0,La Liga,5,0
+2025-08-24 00:00:00,Le Havre,Lens,1,2,Ligue 1,1,2
+2025-08-24 00:00:00,Lille,Monaco,1,0,Ligue 1,1,0
+2025-08-24 00:00:00,Lorient,Rennes,4,0,Ligue 1,4,0
+2025-08-24 00:00:00,Strasbourg,Nantes,1,0,Ligue 1,1,0
+2025-08-24 00:00:00,Toulouse,Brest,2,0,Ligue 1,2,0
+2025-08-24 00:00:00,Crystal Palace,Nottingham Forest,1,1,Premier League,1,1
+2025-08-24 00:00:00,Everton,Brighton,2,0,Premier League,2,0
+2025-08-24 00:00:00,Fulham,Manchester United,1,1,Premier League,1,1
+2025-08-24 00:00:00,Braga,AVS,2,2,Primeira Liga,2,2
+2025-08-24 00:00:00,Famalicao,Gil Vicente,0,0,Primeira Liga,0,0
+2025-08-24 00:00:00,Porto,Casa Pia,4,0,Primeira Liga,4,0
+2025-08-24 00:00:00,Antwerp,Mechelen,2,1,Pro League,2,1
+2025-08-24 00:00:00,Dender,Oud-Heverlee Leuven,0,1,Pro League,0,1
+2025-08-24 00:00:00,RAAL La Louviere,Union Saint-Gilloise,0,0,Pro League,0,0
+2025-08-24 00:00:00,St Mirren,Rangers,1,1,Scottish Premiership,1,1
+2025-08-24 00:00:00,Atalanta,Pisa,1,1,Serie A,1,1
+2025-08-24 00:00:00,Cagliari,Fiorentina,1,1,Serie A,1,1
+2025-08-24 00:00:00,Como,Lazio,2,0,Serie A,2,0
+2025-08-24 00:00:00,Juventus,Parma,2,0,Serie A,2,0
+2025-08-24 00:00:00,AEK Athens,Panserraikos,2,0,Super League Greece,2,0
+2025-08-24 00:00:00,PAOK,Larisa,1,0,Super League Greece,1,0
+2025-08-24 00:00:00,Kayserispor,Galatasaray,0,4,Super Lig,0,4
+2025-08-24 00:00:00,Trabzonspor,Antalyaspor,1,0,Super Lig,1,0
+2025-08-25 00:00:00,Athletic Club,Vallecano,1,0,La Liga,1,0
+2025-08-25 00:00:00,Sevilla,Getafe,1,2,La Liga,1,2
+2025-08-25 00:00:00,Newcastle United,Liverpool,2,3,Premier League,2,3
+2025-08-25 00:00:00,Estrela,Alverca,2,2,Primeira Liga,2,2
+2025-08-25 00:00:00,Inter,Torino,5,0,Serie A,5,0
+2025-08-25 00:00:00,Udinese,Verona,1,1,Serie A,1,1
+2025-08-25 00:00:00,Levadeiakos,Kifisia,3,2,Super League Greece,3,2
+2025-08-25 00:00:00,Eyupspor,Alanyaspor,2,1,Super Lig,2,1
+2025-08-27 00:00:00,Celta,Real Betis,1,1,La Liga,1,1
+2025-08-29 00:00:00,Hamburg,St Pauli,0,2,Bundesliga,0,2
+2025-08-29 00:00:00,Groningen,Heracles,4,0,Eredivisie,4,0
+2025-08-29 00:00:00,Elche,Levante,2,0,La Liga,2,0
+2025-08-29 00:00:00,Valencia,Getafe,3,0,La Liga,3,0
+2025-08-29 00:00:00,Lens,Brest,3,1,Ligue 1,3,1
+2025-08-29 00:00:00,Gil Vicente,Moreirense,2,0,Primeira Liga,2,0
+2025-08-29 00:00:00,Cercle Brugge,St Truiden,1,1,Pro League,1,1
+2025-08-29 00:00:00,Cremonese,Sassuolo,3,2,Serie A,3,2
+2025-08-29 00:00:00,Lecce,Milan,0,2,Serie A,0,2
+2025-08-29 00:00:00,Goztep,Konyaspor,1,1,Super Lig,1,1
+2025-08-30 00:00:00,Augsburg,Bayern Munich,2,3,Bundesliga,2,3
+2025-08-30 00:00:00,Hoffenheim,Eintracht Frankfurt,1,3,Bundesliga,1,3
+2025-08-30 00:00:00,RB Leipzig,Heidenheim,2,0,Bundesliga,2,0
+2025-08-30 00:00:00,VfB Stuttgart,M'gladbach,1,0,Bundesliga,1,0
+2025-08-30 00:00:00,Werder Bremen,Bayer Leverkusen,3,3,Bundesliga,3,3
+2025-08-30 00:00:00,Excelsior,Twente,1,0,Eredivisie,1,0
+2025-08-30 00:00:00,Heerenveen,Go Ahead Eagles,2,2,Eredivisie,2,2
+2025-08-30 00:00:00,PSV,Telstar,0,2,Eredivisie,0,2
+2025-08-30 00:00:00,Volendam,Ajax,1,1,Eredivisie,1,1
+2025-08-30 00:00:00,Alaves,Atletico Madrid,1,1,La Liga,1,1
+2025-08-30 00:00:00,Girona,Sevilla,0,2,La Liga,0,2
+2025-08-30 00:00:00,Oviedo,Sociedad,1,0,La Liga,1,0
+2025-08-30 00:00:00,Real Madrid,Mallorca,2,1,La Liga,2,1
+2025-08-30 00:00:00,Lorient,Lille,1,7,Ligue 1,1,7
+2025-08-30 00:00:00,Nantes,Auxerre,1,0,Ligue 1,1,0
+2025-08-30 00:00:00,Toulouse,Paris Saint-Germain,3,6,Ligue 1,3,6
+2025-08-30 00:00:00,Chelsea,Fulham,2,0,Premier League,2,0
+2025-08-30 00:00:00,Leeds,Newcastle United,0,0,Premier League,0,0
+2025-08-30 00:00:00,Manchester United,Burnley,3,2,Premier League,3,2
+2025-08-30 00:00:00,Sunderland,Brentford,2,1,Premier League,2,1
+2025-08-30 00:00:00,Tottenham Hotspur,Bournemouth,0,1,Premier League,0,1
+2025-08-30 00:00:00,Wolves,Everton,2,3,Premier League,2,3
+2025-08-30 00:00:00,AVS,Famalicao,0,1,Primeira Liga,0,1
+2025-08-30 00:00:00,Casa Pia,Nacional,0,2,Primeira Liga,0,2
+2025-08-30 00:00:00,Guimaraes,Arouca,1,1,Primeira Liga,1,1
+2025-08-30 00:00:00,Sporting CP,Porto,1,2,Primeira Liga,1,2
+2025-08-30 00:00:00,Charleroi,Dender,3,1,Pro League,3,1
+2025-08-30 00:00:00,Mechelen,RAAL La Louviere,3,2,Pro League,3,2
+2025-08-30 00:00:00,Westerlo,Antwerp,2,0,Pro League,2,0
+2025-08-30 00:00:00,Livingston,Hearts,1,2,Scottish Premiership,1,2
+2025-08-30 00:00:00,Motherwell,Kilmarnock,2,2,Scottish Premiership,2,2
+2025-08-30 00:00:00,Bologna,Como,1,0,Serie A,1,0
+2025-08-30 00:00:00,Napoli,Cagliari,1,0,Serie A,1,0
+2025-08-30 00:00:00,Parma,Atalanta,1,1,Serie A,1,1
+2025-08-30 00:00:00,Pisa,Roma,0,1,Serie A,0,1
+2025-08-30 00:00:00,Aris,Panetolikos,0,2,Super League Greece,0,2
+2025-08-30 00:00:00,Larisa,Kifisia,1,1,Super League Greece,1,1
+2025-08-30 00:00:00,Panserraikos,OFI Crete,0,1,Super League Greece,0,1
+2025-08-30 00:00:00,Volos NFC,Olympiacos,0,2,Super League Greece,0,2
+2025-08-30 00:00:00,Antalyaspor,Karagumruk,1,2,Super Lig,1,2
+2025-08-30 00:00:00,Galatasaray,Rizespor,3,1,Super Lig,3,1
+2025-08-30 00:00:00,Kasimpasa,Gaziantep,2,3,Super Lig,2,3
+2025-08-30 00:00:00,Kocaelispor,Kayserispor,1,1,Super Lig,1,1
+2025-08-31 00:00:00,Borussia Dortmund,Union Berlin,3,0,Bundesliga,3,0
+2025-08-31 00:00:00,FC Koln,Freiburg,4,1,Bundesliga,4,1
+2025-08-31 00:00:00,Wolfsburg,Mainz,1,1,Bundesliga,1,1
+2025-08-31 00:00:00,For Sittard,Nijmegen,3,2,Eredivisie,3,2
+2025-08-31 00:00:00,NAC Breda,AZ Alkmaar,0,1,Eredivisie,0,1
+2025-08-31 00:00:00,Sparta Rotterdam,Feyenoord,0,4,Eredivisie,0,4
+2025-08-31 00:00:00,Zwolle,Utrecht,0,2,Eredivisie,0,2
+2025-08-31 00:00:00,Celta,Villarreal,1,1,La Liga,1,1
+2025-08-31 00:00:00,Espanol,Osasuna,1,0,La Liga,1,0
+2025-08-31 00:00:00,Real Betis,Athletic Club,1,2,La Liga,1,2
+2025-08-31 00:00:00,Vallecano,Barcelona,1,1,La Liga,1,1
+2025-08-31 00:00:00,Angers,Rennes,1,1,Ligue 1,1,1
+2025-08-31 00:00:00,Le Havre,Nice,3,1,Ligue 1,3,1
+2025-08-31 00:00:00,Lyon,Marseille,1,0,Ligue 1,1,0
+2025-08-31 00:00:00,Monaco,Strasbourg,3,2,Ligue 1,3,2
+2025-08-31 00:00:00,Paris FC,Metz,3,2,Ligue 1,3,2
+2025-08-31 00:00:00,Aston Villa,Crystal Palace,0,3,Premier League,0,3
+2025-08-31 00:00:00,Brighton,Manchester City,2,1,Premier League,2,1
+2025-08-31 00:00:00,Liverpool,Arsenal,1,0,Premier League,1,0
+2025-08-31 00:00:00,Nottingham Forest,West Ham,0,3,Premier League,0,3
+2025-08-31 00:00:00,Alverca,Benfica,1,2,Primeira Liga,1,2
+2025-08-31 00:00:00,Rio Ave,Braga,2,2,Primeira Liga,2,2
+2025-08-31 00:00:00,Santa Clara,Estrela,0,0,Primeira Liga,0,0
+2025-08-31 00:00:00,Tondela,Estoril,2,2,Primeira Liga,2,2
+2025-08-31 00:00:00,Genk,Waregem,3,2,Pro League,3,2
+2025-08-31 00:00:00,Gent,Club Brugge,1,1,Pro League,1,1
+2025-08-31 00:00:00,Oud-Heverlee Leuven,Standard,1,0,Pro League,1,0
+2025-08-31 00:00:00,Union Saint-Gilloise,Anderlecht,2,0,Pro League,2,0
+2025-08-31 00:00:00,Aberdeen,Falkirk,0,1,Scottish Premiership,0,1
+2025-08-31 00:00:00,Dundee,Dundee United,0,2,Scottish Premiership,0,2
+2025-08-31 00:00:00,Hibernian,St Mirren,1,1,Scottish Premiership,1,1
+2025-08-31 00:00:00,Rangers,Celtic,0,0,Scottish Premiership,0,0
+2025-08-31 00:00:00,Genoa,Juventus,0,1,Serie A,0,1
+2025-08-31 00:00:00,Inter,Udinese,1,2,Serie A,1,2
+2025-08-31 00:00:00,Lazio,Verona,4,0,Serie A,4,0
+2025-08-31 00:00:00,Torino,Fiorentina,0,0,Serie A,0,0
+2025-08-31 00:00:00,AEK Athens,Asteras Tripolis,1,0,Super League Greece,1,0
+2025-08-31 00:00:00,PAOK,Atromitos,1,0,Super League Greece,1,0
+2025-08-31 00:00:00,Panathinaikos,Levadeiakos,1,1,Super League Greece,1,1
+2025-08-31 00:00:00,Alanyaspor,Besiktas,2,0,Super Lig,2,0
+2025-08-31 00:00:00,Buyuksehyr,Eyupspor,0,0,Super Lig,0,0
+2025-08-31 00:00:00,Genclerbirligi,Fenerbahce,1,3,Super Lig,1,3
+2025-08-31 00:00:00,Trabzonspor,Samsunspor,1,1,Super Lig,1,1
+2025-09-06 00:00:00,Estoril,Santa Clara,0,1,Primeira Liga,0,1
+2025-09-12 00:00:00,Bayer Leverkusen,Eintracht Frankfurt,3,1,Bundesliga,3,1
+2025-09-12 00:00:00,Sevilla,Elche,2,2,La Liga,2,2
+2025-09-12 00:00:00,Marseille,Lorient,4,0,Ligue 1,4,0
+2025-09-12 00:00:00,Alverca,Tondela,1,0,Primeira Liga,1,0
+2025-09-12 00:00:00,Benfica,Santa Clara,1,1,Primeira Liga,1,1
+2025-09-12 00:00:00,Standard,Mechelen,1,1,Pro League,1,1
+2025-09-13 00:00:00,Bayern Munich,Hamburg,5,0,Bundesliga,5,0
+2025-09-13 00:00:00,Freiburg,VfB Stuttgart,3,1,Bundesliga,3,1
+2025-09-13 00:00:00,Heidenheim,Borussia Dortmund,0,2,Bundesliga,0,2
+2025-09-13 00:00:00,Mainz,RB Leipzig,0,1,Bundesliga,0,1
+2025-09-13 00:00:00,Union Berlin,Hoffenheim,2,4,Bundesliga,2,4
+2025-09-13 00:00:00,Wolfsburg,FC Koln,3,3,Bundesliga,3,3
+2025-09-13 00:00:00,Ajax,Zwolle,3,1,Eredivisie,3,1
+2025-09-13 00:00:00,Feyenoord,Heerenveen,1,0,Eredivisie,1,0
+2025-09-13 00:00:00,Go Ahead Eagles,Volendam,3,0,Eredivisie,3,0
+2025-09-13 00:00:00,Nijmegen,PSV,3,5,Eredivisie,3,5
+2025-09-13 00:00:00,Twente,NAC Breda,2,2,Eredivisie,2,2
+2025-09-13 00:00:00,Athletic Club,Alaves,0,1,La Liga,0,1
+2025-09-13 00:00:00,Atletico Madrid,Villarreal,2,0,La Liga,2,0
+2025-09-13 00:00:00,Getafe,Oviedo,2,0,La Liga,2,0
+2025-09-13 00:00:00,Sociedad,Real Madrid,1,2,La Liga,1,2
+2025-09-13 00:00:00,Auxerre,Monaco,1,2,Ligue 1,1,2
+2025-09-13 00:00:00,Nice,Nantes,1,0,Ligue 1,1,0
+2025-09-13 00:00:00,Arsenal,Nottingham Forest,3,0,Premier League,3,0
+2025-09-13 00:00:00,Bournemouth,Brighton,2,1,Premier League,2,1
+2025-09-13 00:00:00,Brentford,Chelsea,2,2,Premier League,2,2
+2025-09-13 00:00:00,Crystal Palace,Sunderland,0,0,Premier League,0,0
+2025-09-13 00:00:00,Everton,Aston Villa,0,0,Premier League,0,0
+2025-09-13 00:00:00,Fulham,Leeds,1,0,Premier League,1,0
+2025-09-13 00:00:00,Newcastle United,Wolves,1,0,Premier League,1,0
+2025-09-13 00:00:00,West Ham,Tottenham Hotspur,0,3,Premier League,0,3
+2025-09-13 00:00:00,Estoril,AVS,3,1,Primeira Liga,3,1
+2025-09-13 00:00:00,Famalicao,Sporting CP,1,2,Primeira Liga,1,2
+2025-09-13 00:00:00,Moreirense,Rio Ave,3,1,Primeira Liga,3,1
+2025-09-13 00:00:00,Porto,Nacional,1,0,Primeira Liga,1,0
+2025-09-13 00:00:00,Dender,Union Saint-Gilloise,0,1,Pro League,0,1
+2025-09-13 00:00:00,RAAL La Louviere,Club Brugge,1,0,Pro League,1,0
+2025-09-13 00:00:00,Waregem,Oud-Heverlee Leuven,2,0,Pro League,2,0
+2025-09-13 00:00:00,Aberdeen,Livingston,0,0,Scottish Premiership,0,0
+2025-09-13 00:00:00,Dundee,Motherwell,1,1,Scottish Premiership,1,1
+2025-09-13 00:00:00,Falkirk,St Mirren,1,2,Scottish Premiership,1,2
+2025-09-13 00:00:00,Hibernian,Dundee United,3,3,Scottish Premiership,3,3
+2025-09-13 00:00:00,Rangers,Hearts,0,2,Scottish Premiership,0,2
+2025-09-13 00:00:00,Cagliari,Parma,2,0,Serie A,2,0
+2025-09-13 00:00:00,Fiorentina,Napoli,1,3,Serie A,1,3
+2025-09-13 00:00:00,Juventus,Inter,4,3,Serie A,4,3
+2025-09-13 00:00:00,Atromitos,Aris,1,2,Super League Greece,1,2
+2025-09-13 00:00:00,Olympiacos,Panserraikos,5,0,Super League Greece,5,0
+2025-09-13 00:00:00,Panetolikos,Volos NFC,1,2,Super League Greece,1,2
+2025-09-13 00:00:00,Besiktas,Buyuksehyr,2,1,Super Lig,2,1
+2025-09-13 00:00:00,Eyupspor,Galatasaray,0,2,Super Lig,0,2
+2025-09-13 00:00:00,Karagumruk,Kasimpasa,0,1,Super Lig,0,1
+2025-09-13 00:00:00,Konyaspor,Alanyaspor,1,2,Super Lig,1,2
+2025-09-13 00:00:00,Samsunspor,Antalyaspor,1,2,Super Lig,1,2
+2025-09-14 00:00:00,M'gladbach,Werder Bremen,0,4,Bundesliga,0,4
+2025-09-14 00:00:00,St Pauli,Augsburg,2,1,Bundesliga,2,1
+2025-09-14 00:00:00,Excelsior,Sparta Rotterdam,0,1,Eredivisie,0,1
+2025-09-14 00:00:00,Heracles,AZ Alkmaar,1,2,Eredivisie,1,2
+2025-09-14 00:00:00,Telstar,For Sittard,1,3,Eredivisie,1,3
+2025-09-14 00:00:00,Utrecht,Groningen,0,1,Eredivisie,0,1
+2025-09-14 00:00:00,Barcelona,Valencia,6,0,La Liga,6,0
+2025-09-14 00:00:00,Celta,Girona,1,1,La Liga,1,1
+2025-09-14 00:00:00,Levante,Real Betis,2,2,La Liga,2,2
+2025-09-14 00:00:00,Osasuna,Vallecano,2,0,La Liga,2,0
+2025-09-14 00:00:00,Brest,Paris FC,1,2,Ligue 1,1,2
+2025-09-14 00:00:00,Lille,Toulouse,2,1,Ligue 1,2,1
+2025-09-14 00:00:00,Metz,Angers,1,1,Ligue 1,1,1
+2025-09-14 00:00:00,Paris Saint-Germain,Lens,2,0,Ligue 1,2,0
+2025-09-14 00:00:00,Rennes,Lyon,3,1,Ligue 1,3,1
+2025-09-14 00:00:00,Strasbourg,Le Havre,1,0,Ligue 1,1,0
+2025-09-14 00:00:00,Burnley,Liverpool,0,1,Premier League,0,1
+2025-09-14 00:00:00,Manchester City,Manchester United,3,0,Premier League,3,0
+2025-09-14 00:00:00,Arouca,Casa Pia,0,2,Primeira Liga,0,2
+2025-09-14 00:00:00,Braga,Gil Vicente,0,1,Primeira Liga,0,1
+2025-09-14 00:00:00,Estrela,Guimaraes,0,2,Primeira Liga,0,2
+2025-09-14 00:00:00,Anderlecht,Genk,1,1,Pro League,1,1
+2025-09-14 00:00:00,Antwerp,Gent,1,2,Pro League,1,2
+2025-09-14 00:00:00,Cercle Brugge,Charleroi,2,3,Pro League,2,3
+2025-09-14 00:00:00,St Truiden,Westerlo,0,3,Pro League,0,3
+2025-09-14 00:00:00,Kilmarnock,Celtic,1,2,Scottish Premiership,1,2
+2025-09-14 00:00:00,Atalanta,Lecce,4,1,Serie A,4,1
+2025-09-14 00:00:00,Milan,Bologna,1,0,Serie A,1,0
+2025-09-14 00:00:00,Pisa,Udinese,0,1,Serie A,0,1
+2025-09-14 00:00:00,Roma,Torino,0,1,Serie A,0,1
+2025-09-14 00:00:00,Sassuolo,Lazio,1,0,Serie A,1,0
+2025-09-14 00:00:00,Asteras Tripolis,Larisa,2,2,Super League Greece,2,2
+2025-09-14 00:00:00,Kifisia,Panathinaikos,3,2,Super League Greece,3,2
+2025-09-14 00:00:00,Levadeiakos,AEK Athens,0,1,Super League Greece,0,1
+2025-09-14 00:00:00,OFI Crete,PAOK,1,2,Super League Greece,1,2
+2025-09-14 00:00:00,Fenerbahce,Trabzonspor,1,0,Super Lig,1,0
+2025-09-14 00:00:00,Gaziantep,Kocaelispor,2,0,Super Lig,2,0
+2025-09-14 00:00:00,Kayserispor,Goztep,1,1,Super Lig,1,1
+2025-09-15 00:00:00,Espanol,Mallorca,3,2,La Liga,3,2
+2025-09-15 00:00:00,Como,Genoa,1,1,Serie A,1,1
+2025-09-15 00:00:00,Verona,Cremonese,0,0,Serie A,0,0
+2025-09-15 00:00:00,Rizespor,Genclerbirligi,1,0,Super Lig,1,0
+2025-09-16 16:45:00,Athletic Club,Arsenal,0,2,UCL,0,2
+2025-09-16 16:45:00,PSV,Union Saint-Gilloise,1,3,UCL,1,3
+2025-09-16 19:00:00,Benfica,Qarabag,2,3,UCL,2,3
+2025-09-16 19:00:00,Juventus,Borussia Dortmund,4,4,UCL,4,4
+2025-09-16 19:00:00,Real Madrid,Marseille,2,1,UCL,2,1
+2025-09-16 19:00:00,Tottenham Hotspur,Villarreal,1,0,UCL,1,0
+2025-09-17 00:00:00,Feyenoord,For Sittard,2,0,Eredivisie,2,0
+2025-09-17 00:00:00,Genk,Charleroi,0,1,Pro League,0,1
+2025-09-17 00:00:00,Fenerbahce,Alanyaspor,2,2,Super Lig,2,2
+2025-09-17 00:00:00,Karagumruk,Buyuksehyr,0,2,Super Lig,0,2
+2025-09-17 00:00:00,Samsunspor,Kasimpasa,0,0,Super Lig,0,0
+2025-09-17 16:45:00,Olympiacos,Pafos,0,0,UCL,0,0
+2025-09-17 16:45:00,Slavia Praha,Bodo/Glimt,2,2,UCL,2,2
+2025-09-17 19:00:00,Ajax,Inter,0,2,UCL,0,2
+2025-09-17 19:00:00,Bayern Munich,Chelsea,3,1,UCL,3,1
+2025-09-17 19:00:00,Liverpool,Atletico Madrid,3,2,UCL,3,2
+2025-09-17 19:00:00,Paris Saint-Germain,Atalanta,4,0,UCL,4,0
+2025-09-18 16:45:00,Club Brugge,Monaco,4,1,UCL,4,1
+2025-09-18 16:45:00,FC Copenhagen,Bayer Leverkusen,2,2,UCL,2,2
+2025-09-18 19:00:00,Eintracht Frankfurt,Galatasaray,5,1,UCL,5,1
+2025-09-18 19:00:00,Manchester City,Napoli,2,0,UCL,2,0
+2025-09-18 19:00:00,Newcastle United,Barcelona,1,2,UCL,1,2
+2025-09-18 19:00:00,Sporting CP,Kairat Almaty,4,1,UCL,4,1
+2025-09-19 00:00:00,VfB Stuttgart,St Pauli,2,0,Bundesliga,2,0
+2025-09-19 00:00:00,Sparta Rotterdam,Twente,1,5,Eredivisie,1,5
+2025-09-19 00:00:00,Real Betis,Sociedad,3,1,La Liga,3,1
+2025-09-19 00:00:00,Lyon,Angers,1,0,Ligue 1,1,0
+2025-09-19 00:00:00,Rio Ave,Porto,0,3,Primeira Liga,0,3
+2025-09-19 00:00:00,Gent,Dender,3,0,Pro League,3,0
+2025-09-19 00:00:00,Lecce,Cagliari,1,2,Serie A,1,2
+2025-09-19 00:00:00,Goztep,Besiktas,3,0,Super Lig,3,0
+2025-09-20 00:00:00,Augsburg,Mainz,1,4,Bundesliga,1,4
+2025-09-20 00:00:00,Hamburg,Heidenheim,2,1,Bundesliga,2,1
+2025-09-20 00:00:00,Hoffenheim,Bayern Munich,1,4,Bundesliga,1,4
+2025-09-20 00:00:00,RB Leipzig,FC Koln,3,1,Bundesliga,3,1
+2025-09-20 00:00:00,Werder Bremen,Freiburg,0,3,Bundesliga,0,3
+2025-09-20 00:00:00,For Sittard,Utrecht,1,0,Eredivisie,1,0
+2025-09-20 00:00:00,Groningen,Telstar,2,0,Eredivisie,2,0
+2025-09-20 00:00:00,NAC Breda,Heracles,2,1,Eredivisie,2,1
+2025-09-20 00:00:00,Volendam,Excelsior,1,2,Eredivisie,1,2
+2025-09-20 00:00:00,Alaves,Sevilla,1,2,La Liga,1,2
+2025-09-20 00:00:00,Girona,Levante,0,4,La Liga,0,4
+2025-09-20 00:00:00,Real Madrid,Espanol,2,0,La Liga,2,0
+2025-09-20 00:00:00,Valencia,Athletic Club,2,0,La Liga,2,0
+2025-09-20 00:00:00,Villarreal,Osasuna,2,1,La Liga,2,1
+2025-09-20 00:00:00,Brest,Nice,4,1,Ligue 1,4,1
+2025-09-20 00:00:00,Lens,Lille,3,0,Ligue 1,3,0
+2025-09-20 00:00:00,Nantes,Rennes,2,2,Ligue 1,2,2
+2025-09-20 00:00:00,Brighton,Tottenham Hotspur,2,2,Premier League,2,2
+2025-09-20 00:00:00,Burnley,Nottingham Forest,1,1,Premier League,1,1
+2025-09-20 00:00:00,Fulham,Brentford,3,1,Premier League,3,1
+2025-09-20 00:00:00,Liverpool,Everton,2,1,Premier League,2,1
+2025-09-20 00:00:00,Manchester United,Chelsea,2,1,Premier League,2,1
+2025-09-20 00:00:00,West Ham,Crystal Palace,1,2,Premier League,1,2
+2025-09-20 00:00:00,Wolves,Leeds,1,3,Premier League,1,3
+2025-09-20 00:00:00,AVS,Benfica,0,3,Primeira Liga,0,3
+2025-09-20 00:00:00,Guimaraes,Braga,1,1,Primeira Liga,1,1
+2025-09-20 00:00:00,Nacional,Arouca,1,2,Primeira Liga,1,2
+2025-09-20 00:00:00,Santa Clara,Alverca,2,1,Primeira Liga,2,1
+2025-09-20 00:00:00,Anderlecht,Antwerp,0,0,Pro League,0,0
+2025-09-20 00:00:00,Charleroi,Waregem,1,2,Pro League,1,2
+2025-09-20 00:00:00,Oud-Heverlee Leuven,RAAL La Louviere,1,2,Pro League,1,2
+2025-09-20 00:00:00,Dundee,Livingston,3,2,Scottish Premiership,3,2
+2025-09-20 00:00:00,Bologna,Genoa,2,1,Serie A,2,1
+2025-09-20 00:00:00,Udinese,Milan,0,3,Serie A,0,3
+2025-09-20 00:00:00,Verona,Juventus,1,1,Serie A,1,1
+2025-09-20 00:00:00,Kifisia,Aris,0,1,Super League Greece,0,1
+2025-09-20 00:00:00,PAOK,Panetolikos,0,0,Super League Greece,0,0
+2025-09-20 00:00:00,Panserraikos,Atromitos,1,1,Super League Greece,1,1
+2025-09-20 00:00:00,Volos NFC,Asteras Tripolis,2,1,Super League Greece,2,1
+2025-09-20 00:00:00,Antalyaspor,Kayserispor,1,1,Super Lig,1,1
+2025-09-20 00:00:00,Genclerbirligi,Eyupspor,1,0,Super Lig,1,0
+2025-09-20 00:00:00,Trabzonspor,Gaziantep,1,1,Super Lig,1,1
+2025-09-21 00:00:00,Bayer Leverkusen,M'gladbach,1,1,Bundesliga,1,1
+2025-09-21 00:00:00,Borussia Dortmund,Wolfsburg,1,0,Bundesliga,1,0
+2025-09-21 00:00:00,Eintracht Frankfurt,Union Berlin,3,4,Bundesliga,3,4
+2025-09-21 00:00:00,AZ Alkmaar,Feyenoord,3,3,Eredivisie,3,3
+2025-09-21 00:00:00,Heerenveen,Nijmegen,3,2,Eredivisie,3,2
+2025-09-21 00:00:00,PSV,Ajax,2,2,Eredivisie,2,2
+2025-09-21 00:00:00,Zwolle,Go Ahead Eagles,0,2,Eredivisie,0,2
+2025-09-21 00:00:00,Barcelona,Getafe,3,0,La Liga,3,0
+2025-09-21 00:00:00,Elche,Oviedo,1,0,La Liga,1,0
+2025-09-21 00:00:00,Mallorca,Atletico Madrid,1,1,La Liga,1,1
+2025-09-21 00:00:00,Vallecano,Celta,1,1,La Liga,1,1
+2025-09-21 00:00:00,Auxerre,Toulouse,1,0,Ligue 1,1,0
+2025-09-21 00:00:00,Le Havre,Lorient,1,1,Ligue 1,1,1
+2025-09-21 00:00:00,Monaco,Metz,5,2,Ligue 1,5,2
+2025-09-21 00:00:00,Paris FC,Strasbourg,2,3,Ligue 1,2,3
+2025-09-21 00:00:00,Arsenal,Manchester City,1,1,Premier League,1,1
+2025-09-21 00:00:00,Bournemouth,Newcastle United,0,0,Premier League,0,0
+2025-09-21 00:00:00,Sunderland,Aston Villa,1,1,Premier League,1,1
+2025-09-21 00:00:00,Casa Pia,Famalicao,1,1,Primeira Liga,1,1
+2025-09-21 00:00:00,Gil Vicente,Estoril,2,0,Primeira Liga,2,0
+2025-09-21 00:00:00,Tondela,Estrela,0,0,Primeira Liga,0,0
+2025-09-21 00:00:00,Club Brugge,St Truiden,2,0,Pro League,2,0
+2025-09-21 00:00:00,Genk,Union Saint-Gilloise,1,2,Pro League,1,2
+2025-09-21 00:00:00,Mechelen,Cercle Brugge,0,0,Pro League,0,0
+2025-09-21 00:00:00,Westerlo,Standard,0,2,Pro League,0,2
+2025-09-21 00:00:00,Cremonese,Parma,0,0,Serie A,0,0
+2025-09-21 00:00:00,Fiorentina,Como,1,2,Serie A,1,2
+2025-09-21 00:00:00,Inter,Sassuolo,2,1,Serie A,2,1
+2025-09-21 00:00:00,Lazio,Roma,0,1,Serie A,0,1
+2025-09-21 00:00:00,Torino,Atalanta,0,3,Serie A,0,3
+2025-09-21 00:00:00,Larisa,AEK Athens,1,1,Super League Greece,1,1
+2025-09-21 00:00:00,Levadeiakos,OFI Crete,4,0,Super League Greece,4,0
+2025-09-21 00:00:00,Panathinaikos,Olympiacos,1,1,Super League Greece,1,1
+2025-09-21 00:00:00,Buyuksehyr,Alanyaspor,1,1,Super Lig,1,1
+2025-09-21 00:00:00,Kasimpasa,Fenerbahce,1,1,Super Lig,1,1
+2025-09-21 00:00:00,Kocaelispor,Rizespor,1,1,Super Lig,1,1
+2025-09-21 00:00:00,Samsunspor,Karagumruk,3,2,Super Lig,3,2
+2025-09-22 00:00:00,Marseille,Paris Saint-Germain,1,0,Ligue 1,1,0
+2025-09-22 00:00:00,Sporting CP,Moreirense,3,0,Primeira Liga,3,0
+2025-09-22 00:00:00,Napoli,Pisa,3,2,Serie A,3,2
+2025-09-22 00:00:00,Galatasaray,Konyaspor,3,1,Super Lig,3,1
+2025-09-23 00:00:00,Athletic Club,Girona,1,1,La Liga,1,1
+2025-09-23 00:00:00,Espanol,Valencia,2,2,La Liga,2,2
+2025-09-23 00:00:00,Levante,Real Madrid,1,4,La Liga,1,4
+2025-09-23 00:00:00,Sevilla,Villarreal,1,2,La Liga,1,2
+2025-09-23 00:00:00,Benfica,Rio Ave,1,1,Primeira Liga,1,1
+2025-09-23 00:00:00,Anderlecht,Gent,1,0,Pro League,1,0
+2025-09-23 00:00:00,Dundee United,Aberdeen,2,0,Scottish Premiership,2,0
+2025-09-23 00:00:00,Falkirk,Hibernian,2,2,Scottish Premiership,2,2
+2025-09-24 00:00:00,AZ Alkmaar,Zwolle,2,2,Eredivisie,2,2
+2025-09-24 00:00:00,Atletico Madrid,Vallecano,3,2,La Liga,3,2
+2025-09-24 00:00:00,Getafe,Alaves,1,1,La Liga,1,1
+2025-09-24 00:00:00,Sociedad,Mallorca,1,0,La Liga,1,0
+2025-09-24 00:00:00,Club Brugge,Westerlo,5,5,Pro League,5,5
+2025-09-24 00:00:00,Kayserispor,Besiktas,0,4,Super Lig,0,4
+2025-09-25 00:00:00,Osasuna,Elche,1,1,La Liga,1,1
+2025-09-25 00:00:00,Oviedo,Barcelona,1,3,La Liga,1,3
+2025-09-26 00:00:00,Bayern Munich,Werder Bremen,4,0,Bundesliga,4,0
+2025-09-26 00:00:00,Twente,For Sittard,3,2,Eredivisie,3,2
+2025-09-26 00:00:00,Girona,Espanol,0,0,La Liga,0,0
+2025-09-26 00:00:00,Strasbourg,Marseille,1,2,Ligue 1,1,2
+2025-09-26 00:00:00,Benfica,Gil Vicente,2,1,Primeira Liga,2,1
+2025-09-26 00:00:00,Oud-Heverlee Leuven,Anderlecht,1,1,Pro League,1,1
+2025-09-26 00:00:00,Alanyaspor,Galatasaray,0,1,Super Lig,0,1
+2025-09-27 00:00:00,Heidenheim,Augsburg,2,1,Bundesliga,2,1
+2025-09-27 00:00:00,M'gladbach,Eintracht Frankfurt,4,6,Bundesliga,4,6
+2025-09-27 00:00:00,Mainz,Borussia Dortmund,0,2,Bundesliga,0,2
+2025-09-27 00:00:00,St Pauli,Bayer Leverkusen,1,2,Bundesliga,1,2
+2025-09-27 00:00:00,Wolfsburg,RB Leipzig,0,1,Bundesliga,0,1
+2025-09-27 00:00:00,Ajax,NAC Breda,2,1,Eredivisie,2,1
+2025-09-27 00:00:00,Excelsior,PSV,1,2,Eredivisie,1,2
+2025-09-27 00:00:00,Heracles,Sparta Rotterdam,3,0,Eredivisie,3,0
+2025-09-27 00:00:00,Volendam,Zwolle,2,1,Eredivisie,2,1
+2025-09-27 00:00:00,Atletico Madrid,Real Madrid,5,2,La Liga,5,2
+2025-09-27 00:00:00,Getafe,Levante,1,1,La Liga,1,1
+2025-09-27 00:00:00,Mallorca,Alaves,1,0,La Liga,1,0
+2025-09-27 00:00:00,Villarreal,Athletic Club,1,0,La Liga,1,0
+2025-09-27 00:00:00,Lorient,Monaco,3,1,Ligue 1,3,1
+2025-09-27 00:00:00,Paris Saint-Germain,Auxerre,2,0,Ligue 1,2,0
+2025-09-27 00:00:00,Toulouse,Nantes,2,2,Ligue 1,2,2
+2025-09-27 00:00:00,Brentford,Manchester United,3,1,Premier League,3,1
+2025-09-27 00:00:00,Chelsea,Brighton,1,3,Premier League,1,3
+2025-09-27 00:00:00,Crystal Palace,Liverpool,2,1,Premier League,2,1
+2025-09-27 00:00:00,Leeds,Bournemouth,2,2,Premier League,2,2
+2025-09-27 00:00:00,Manchester City,Burnley,5,1,Premier League,5,1
+2025-09-27 00:00:00,Nottingham Forest,Sunderland,0,1,Premier League,0,1
+2025-09-27 00:00:00,Tottenham Hotspur,Wolves,1,1,Premier League,1,1
+2025-09-27 00:00:00,Estoril,Sporting CP,0,1,Primeira Liga,0,1
+2025-09-27 00:00:00,Estrela,AVS,3,0,Primeira Liga,3,0
+2025-09-27 00:00:00,Moreirense,Casa Pia,2,1,Primeira Liga,2,1
+2025-09-27 00:00:00,Santa Clara,Tondela,1,2,Primeira Liga,1,2
+2025-09-27 00:00:00,Standard,Club Brugge,1,2,Pro League,1,2
+2025-09-27 00:00:00,Union Saint-Gilloise,Westerlo,2,0,Pro League,2,0
+2025-09-27 00:00:00,Waregem,Antwerp,2,0,Pro League,2,0
+2025-09-27 00:00:00,Celtic,Hibernian,0,0,Scottish Premiership,0,0
+2025-09-27 00:00:00,Dundee United,Kilmarnock,0,2,Scottish Premiership,0,2
+2025-09-27 00:00:00,Hearts,Falkirk,3,0,Scottish Premiership,3,0
+2025-09-27 00:00:00,Motherwell,Aberdeen,2,0,Scottish Premiership,2,0
+2025-09-27 00:00:00,St Mirren,Dundee,1,0,Scottish Premiership,1,0
+2025-09-27 00:00:00,Cagliari,Inter,0,2,Serie A,0,2
+2025-09-27 00:00:00,Como,Cremonese,1,1,Serie A,1,1
+2025-09-27 00:00:00,Juventus,Atalanta,1,1,Serie A,1,1
+2025-09-27 00:00:00,Aris,Panserraikos,1,1,Super League Greece,1,1
+2025-09-27 00:00:00,Olympiacos,Levadeiakos,3,2,Super League Greece,3,2
+2025-09-27 00:00:00,Eyupspor,Goztep,0,0,Super Lig,0,0
+2025-09-27 00:00:00,Gaziantep,Samsunspor,2,2,Super Lig,2,2
+2025-09-27 00:00:00,Karagumruk,Trabzonspor,3,4,Super Lig,3,4
+2025-09-28 00:00:00,FC Koln,VfB Stuttgart,1,2,Bundesliga,1,2
+2025-09-28 00:00:00,Freiburg,Hoffenheim,1,1,Bundesliga,1,1
+2025-09-28 00:00:00,Union Berlin,Hamburg,0,0,Bundesliga,0,0
+2025-09-28 00:00:00,Groningen,Feyenoord,0,1,Eredivisie,0,1
+2025-09-28 00:00:00,Nijmegen,AZ Alkmaar,2,1,Eredivisie,2,1
+2025-09-28 00:00:00,Telstar,Go Ahead Eagles,4,2,Eredivisie,4,2
+2025-09-28 00:00:00,Utrecht,Heerenveen,2,2,Eredivisie,2,2
+2025-09-28 00:00:00,Barcelona,Sociedad,2,1,La Liga,2,1
+2025-09-28 00:00:00,Elche,Celta,2,1,La Liga,2,1
+2025-09-28 00:00:00,Real Betis,Osasuna,2,0,La Liga,2,0
+2025-09-28 00:00:00,Vallecano,Sevilla,0,1,La Liga,0,1
+2025-09-28 00:00:00,Angers,Brest,0,2,Ligue 1,0,2
+2025-09-28 00:00:00,Lille,Lyon,0,1,Ligue 1,0,1
+2025-09-28 00:00:00,Metz,Le Havre,0,0,Ligue 1,0,0
+2025-09-28 00:00:00,Nice,Paris FC,1,1,Ligue 1,1,1
+2025-09-28 00:00:00,Rennes,Lens,0,0,Ligue 1,0,0
+2025-09-28 00:00:00,Aston Villa,Fulham,3,1,Premier League,3,1
+2025-09-28 00:00:00,Newcastle United,Arsenal,1,2,Premier League,1,2
+2025-09-28 00:00:00,Alverca,Guimaraes,2,0,Primeira Liga,2,0
+2025-09-28 00:00:00,Braga,Nacional,0,1,Primeira Liga,0,1
+2025-09-28 00:00:00,Famalicao,Rio Ave,0,0,Primeira Liga,0,0
+2025-09-28 00:00:00,Cercle Brugge,Gent,2,4,Pro League,2,4
+2025-09-28 00:00:00,Charleroi,Mechelen,0,2,Pro League,0,2
+2025-09-28 00:00:00,Dender,RAAL La Louviere,0,0,Pro League,0,0
+2025-09-28 00:00:00,St Truiden,Genk,1,2,Pro League,1,2
+2025-09-28 00:00:00,Livingston,Rangers,1,2,Scottish Premiership,1,2
+2025-09-28 00:00:00,Lecce,Bologna,2,2,Serie A,2,2
+2025-09-28 00:00:00,Milan,Napoli,2,1,Serie A,2,1
+2025-09-28 00:00:00,Pisa,Fiorentina,0,0,Serie A,0,0
+2025-09-28 00:00:00,Roma,Verona,2,0,Serie A,2,0
+2025-09-28 00:00:00,Sassuolo,Udinese,3,1,Serie A,3,1
+2025-09-28 00:00:00,AEK Athens,Volos NFC,1,0,Super League Greece,1,0
+2025-09-28 00:00:00,Asteras Tripolis,PAOK,3,3,Super League Greece,3,3
+2025-09-28 00:00:00,OFI Crete,Kifisia,1,3,Super League Greece,1,3
+2025-09-28 00:00:00,Panetolikos,Panathinaikos,1,2,Super League Greece,1,2
+2025-09-28 00:00:00,Fenerbahce,Antalyaspor,2,0,Super Lig,2,0
+2025-09-28 00:00:00,Kayserispor,Genclerbirligi,1,1,Super Lig,1,1
+2025-09-28 00:00:00,Konyaspor,Buyuksehyr,2,1,Super Lig,2,1
+2025-09-28 00:00:00,Rizespor,Kasimpasa,1,2,Super Lig,1,2
+2025-09-29 00:00:00,Everton,West Ham,1,1,Premier League,1,1
+2025-09-29 00:00:00,Arouca,Porto,0,4,Primeira Liga,0,4
+2025-09-29 00:00:00,Genoa,Lazio,0,3,Serie A,0,3
+2025-09-29 00:00:00,Parma,Torino,2,1,Serie A,2,1
+2025-09-29 00:00:00,Atromitos,Larisa,1,1,Super League Greece,1,1
+2025-09-29 00:00:00,Besiktas,Kocaelispor,3,1,Super Lig,3,1
+2025-09-30 00:00:00,Valencia,Oviedo,1,2,La Liga,1,2
+2025-09-30 16:45:00,Atalanta,Club Brugge,2,1,UCL,2,1
+2025-09-30 16:45:00,Kairat Almaty,Real Madrid,0,5,UCL,0,5
+2025-09-30 19:00:00,Atletico Madrid,Eintracht Frankfurt,5,1,UCL,5,1
+2025-09-30 19:00:00,Bodo/Glimt,Tottenham Hotspur,2,2,UCL,2,2
+2025-09-30 19:00:00,Chelsea,Benfica,1,0,UCL,1,0
+2025-09-30 19:00:00,Galatasaray,Liverpool,1,0,UCL,1,0
+2025-09-30 19:00:00,Inter,Slavia Praha,3,0,UCL,3,0
+2025-09-30 19:00:00,Marseille,Ajax,4,0,UCL,4,0
+2025-09-30 19:00:00,Pafos,Bayern Munich,1,5,UCL,1,5
+2025-10-01 16:45:00,Qarabag,FC Copenhagen,2,0,UCL,2,0
+2025-10-01 16:45:00,Union Saint-Gilloise,Newcastle United,0,4,UCL,0,4
+2025-10-01 19:00:00,Arsenal,Olympiacos,2,0,UCL,2,0
+2025-10-01 19:00:00,Barcelona,Paris Saint-Germain,1,2,UCL,1,2
+2025-10-01 19:00:00,Bayer Leverkusen,PSV,1,1,UCL,1,1
+2025-10-01 19:00:00,Borussia Dortmund,Athletic Club,4,1,UCL,4,1
+2025-10-01 19:00:00,Monaco,Manchester City,2,2,UCL,2,2
+2025-10-01 19:00:00,Napoli,Sporting CP,2,1,UCL,2,1
+2025-10-01 19:00:00,Villarreal,Juventus,2,2,UCL,2,2
+2025-10-03 00:00:00,Hoffenheim,FC Koln,0,1,Bundesliga,0,1
+2025-10-03 00:00:00,NAC Breda,Groningen,1,2,Eredivisie,1,2
+2025-10-03 00:00:00,Osasuna,Getafe,2,1,La Liga,2,1
+2025-10-03 00:00:00,Paris FC,Lorient,2,0,Ligue 1,2,0
+2025-10-03 00:00:00,Bournemouth,Fulham,3,1,Premier League,3,1
+2025-10-03 00:00:00,Casa Pia,Estoril,2,2,Primeira Liga,2,2
+2025-10-03 00:00:00,Gent,Charleroi,2,1,Pro League,2,1
+2025-10-03 00:00:00,Verona,Sassuolo,0,1,Serie A,0,1
+2025-10-03 00:00:00,Antalyaspor,Rizespor,2,5,Super Lig,2,5
+2025-10-03 00:00:00,Trabzonspor,Kayserispor,4,0,Super Lig,4,0
+2025-10-04 00:00:00,Augsburg,Wolfsburg,3,1,Bundesliga,3,1
+2025-10-04 00:00:00,Bayer Leverkusen,Union Berlin,2,0,Bundesliga,2,0
+2025-10-04 00:00:00,Borussia Dortmund,RB Leipzig,1,1,Bundesliga,1,1
+2025-10-04 00:00:00,Eintracht Frankfurt,Bayern Munich,0,3,Bundesliga,0,3
+2025-10-04 00:00:00,Werder Bremen,St Pauli,1,0,Bundesliga,1,0
+2025-10-04 00:00:00,For Sittard,Volendam,1,0,Eredivisie,1,0
+2025-10-04 00:00:00,Heerenveen,Excelsior,2,1,Eredivisie,2,1
+2025-10-04 00:00:00,Sparta Rotterdam,Ajax,3,3,Eredivisie,3,3
+2025-10-04 00:00:00,Zwolle,PSV,0,4,Eredivisie,0,4
+2025-10-04 00:00:00,Athletic Club,Mallorca,2,1,La Liga,2,1
+2025-10-04 00:00:00,Girona,Valencia,2,1,La Liga,2,1
+2025-10-04 00:00:00,Oviedo,Levante,0,2,La Liga,0,2
+2025-10-04 00:00:00,Real Madrid,Villarreal,3,1,La Liga,3,1
+2025-10-04 00:00:00,Auxerre,Lens,1,2,Ligue 1,1,2
+2025-10-04 00:00:00,Brest,Nantes,0,0,Ligue 1,0,0
+2025-10-04 00:00:00,Metz,Marseille,0,3,Ligue 1,0,3
+2025-10-04 00:00:00,Arsenal,West Ham,2,0,Premier League,2,0
+2025-10-04 00:00:00,Chelsea,Liverpool,2,1,Premier League,2,1
+2025-10-04 00:00:00,Leeds,Tottenham Hotspur,1,2,Premier League,1,2
+2025-10-04 00:00:00,Manchester United,Sunderland,2,0,Premier League,2,0
+2025-10-04 00:00:00,AVS,Alverca,1,3,Primeira Liga,1,3
+2025-10-04 00:00:00,Gil Vicente,Estrela,2,0,Primeira Liga,2,0
+2025-10-04 00:00:00,Guimaraes,Santa Clara,2,1,Primeira Liga,2,1
+2025-10-04 00:00:00,Nacional,Moreirense,3,2,Primeira Liga,3,2
+2025-10-04 00:00:00,Antwerp,Cercle Brugge,1,1,Pro League,1,1
+2025-10-04 00:00:00,Mechelen,St Truiden,1,3,Pro League,1,3
+2025-10-04 00:00:00,RAAL La Louviere,Waregem,0,0,Pro League,0,0
+2025-10-04 00:00:00,Dundee United,Livingston,1,1,Scottish Premiership,1,1
+2025-10-04 00:00:00,Hearts,Hibernian,1,0,Scottish Premiership,1,0
+2025-10-04 00:00:00,Kilmarnock,St Mirren,2,0,Scottish Premiership,2,0
+2025-10-04 00:00:00,Atalanta,Como,1,1,Serie A,1,1
+2025-10-04 00:00:00,Inter,Cremonese,4,1,Serie A,4,1
+2025-10-04 00:00:00,Lazio,Torino,3,3,Serie A,3,3
+2025-10-04 00:00:00,Parma,Lecce,0,1,Serie A,0,1
+2025-10-04 00:00:00,Larisa,Volos NFC,2,5,Super League Greece,2,5
+2025-10-04 00:00:00,OFI Crete,Aris,3,0,Super League Greece,3,0
+2025-10-04 00:00:00,Panserraikos,Asteras Tripolis,2,1,Super League Greece,2,1
+2025-10-04 00:00:00,Galatasaray,Besiktas,1,1,Super Lig,1,1
+2025-10-04 00:00:00,Genclerbirligi,Alanyaspor,2,2,Super Lig,2,2
+2025-10-04 00:00:00,Kocaelispor,Eyupspor,1,0,Super Lig,1,0
+2025-10-05 00:00:00,Hamburg,Mainz,4,0,Bundesliga,4,0
+2025-10-05 00:00:00,M'gladbach,Freiburg,0,0,Bundesliga,0,0
+2025-10-05 00:00:00,VfB Stuttgart,Heidenheim,1,0,Bundesliga,1,0
+2025-10-05 00:00:00,AZ Alkmaar,Telstar,2,1,Eredivisie,2,1
+2025-10-05 00:00:00,Feyenoord,Utrecht,3,2,Eredivisie,3,2
+2025-10-05 00:00:00,Go Ahead Eagles,Nijmegen,1,1,Eredivisie,1,1
+2025-10-05 00:00:00,Twente,Heracles,2,1,Eredivisie,2,1
+2025-10-05 00:00:00,Alaves,Elche,3,1,La Liga,3,1
+2025-10-05 00:00:00,Celta,Atletico Madrid,1,1,La Liga,1,1
+2025-10-05 00:00:00,Espanol,Real Betis,1,2,La Liga,1,2
+2025-10-05 00:00:00,Sevilla,Barcelona,4,1,La Liga,4,1
+2025-10-05 00:00:00,Sociedad,Vallecano,0,1,La Liga,0,1
+2025-10-05 00:00:00,Le Havre,Rennes,2,2,Ligue 1,2,2
+2025-10-05 00:00:00,Lille,Paris Saint-Germain,1,1,Ligue 1,1,1
+2025-10-05 00:00:00,Lyon,Toulouse,1,2,Ligue 1,1,2
+2025-10-05 00:00:00,Monaco,Nice,2,2,Ligue 1,2,2
+2025-10-05 00:00:00,Strasbourg,Angers,5,0,Ligue 1,5,0
+2025-10-05 00:00:00,Aston Villa,Burnley,2,1,Premier League,2,1
+2025-10-05 00:00:00,Brentford,Manchester City,0,1,Premier League,0,1
+2025-10-05 00:00:00,Everton,Crystal Palace,2,1,Premier League,2,1
+2025-10-05 00:00:00,Newcastle United,Nottingham Forest,2,0,Premier League,2,0
+2025-10-05 00:00:00,Wolves,Brighton,1,1,Premier League,1,1
+2025-10-05 00:00:00,Arouca,Famalicao,1,1,Primeira Liga,1,1
+2025-10-05 00:00:00,Porto,Benfica,0,0,Primeira Liga,0,0
+2025-10-05 00:00:00,Rio Ave,Tondela,3,0,Primeira Liga,3,0
+2025-10-05 00:00:00,Sporting CP,Braga,1,1,Primeira Liga,1,1
+2025-10-05 00:00:00,Anderlecht,Standard,1,0,Pro League,1,0
+2025-10-05 00:00:00,Club Brugge,Union Saint-Gilloise,1,0,Pro League,1,0
+2025-10-05 00:00:00,Genk,Dender,2,1,Pro League,2,1
+2025-10-05 00:00:00,Westerlo,Oud-Heverlee Leuven,2,0,Pro League,2,0
+2025-10-05 00:00:00,Aberdeen,Dundee,4,0,Scottish Premiership,4,0
+2025-10-05 00:00:00,Celtic,Motherwell,3,2,Scottish Premiership,3,2
+2025-10-05 00:00:00,Falkirk,Rangers,1,1,Scottish Premiership,1,1
+2025-10-05 00:00:00,Bologna,Pisa,4,0,Serie A,4,0
+2025-10-05 00:00:00,Fiorentina,Roma,1,2,Serie A,1,2
+2025-10-05 00:00:00,Juventus,Milan,0,0,Serie A,0,0
+2025-10-05 00:00:00,Napoli,Genoa,2,1,Serie A,2,1
+2025-10-05 00:00:00,Udinese,Cagliari,1,1,Serie A,1,1
+2025-10-05 00:00:00,Kifisia,AEK Athens,2,3,Super League Greece,2,3
+2025-10-05 00:00:00,Levadeiakos,Panetolikos,6,0,Super League Greece,6,0
+2025-10-05 00:00:00,PAOK,Olympiacos,2,1,Super League Greece,2,1
+2025-10-05 00:00:00,Panathinaikos,Atromitos,1,0,Super League Greece,1,0
+2025-10-05 00:00:00,Goztep,Buyuksehyr,1,0,Super Lig,1,0
+2025-10-05 00:00:00,Karagumruk,Gaziantep,0,2,Super Lig,0,2
+2025-10-05 00:00:00,Kasimpasa,Konyaspor,1,1,Super Lig,1,1
+2025-10-05 00:00:00,Samsunspor,Fenerbahce,0,0,Super Lig,0,0
+2025-10-17 00:00:00,Union Berlin,M'gladbach,3,1,Bundesliga,3,1
+2025-10-17 00:00:00,Oviedo,Espanol,0,2,La Liga,0,2
+2025-10-17 00:00:00,Paris Saint-Germain,Strasbourg,3,3,Ligue 1,3,3
+2025-10-18 00:00:00,Bayern Munich,Borussia Dortmund,2,1,Bundesliga,2,1
+2025-10-18 00:00:00,FC Koln,Augsburg,1,1,Bundesliga,1,1
+2025-10-18 00:00:00,Heidenheim,Werder Bremen,2,2,Bundesliga,2,2
+2025-10-18 00:00:00,Mainz,Bayer Leverkusen,3,4,Bundesliga,3,4
+2025-10-18 00:00:00,RB Leipzig,Hamburg,2,1,Bundesliga,2,1
+2025-10-18 00:00:00,Wolfsburg,VfB Stuttgart,0,3,Bundesliga,0,3
+2025-10-18 00:00:00,Ajax,AZ Alkmaar,0,2,Eredivisie,0,2
+2025-10-18 00:00:00,NAC Breda,Zwolle,2,2,Eredivisie,2,2
+2025-10-18 00:00:00,Nijmegen,Twente,3,3,Eredivisie,3,3
+2025-10-18 00:00:00,PSV,Go Ahead Eagles,2,1,Eredivisie,2,1
+2025-10-18 00:00:00,Utrecht,Volendam,3,1,Eredivisie,3,1
+2025-10-18 00:00:00,Atletico Madrid,Osasuna,1,0,La Liga,1,0
+2025-10-18 00:00:00,Barcelona,Girona,2,1,La Liga,2,1
+2025-10-18 00:00:00,Sevilla,Mallorca,1,3,La Liga,1,3
+2025-10-18 00:00:00,Villarreal,Real Betis,2,2,La Liga,2,2
+2025-10-18 00:00:00,Angers,Monaco,1,1,Ligue 1,1,1
+2025-10-18 00:00:00,Marseille,Le Havre,6,2,Ligue 1,6,2
+2025-10-18 00:00:00,Nice,Lyon,3,2,Ligue 1,3,2
+2025-10-18 00:00:00,Brighton,Newcastle United,2,1,Premier League,2,1
+2025-10-18 00:00:00,Burnley,Leeds,2,0,Premier League,2,0
+2025-10-18 00:00:00,Crystal Palace,Bournemouth,3,3,Premier League,3,3
+2025-10-18 00:00:00,Fulham,Arsenal,0,1,Premier League,0,1
+2025-10-18 00:00:00,Manchester City,Everton,2,0,Premier League,2,0
+2025-10-18 00:00:00,Nottingham Forest,Chelsea,0,3,Premier League,0,3
+2025-10-18 00:00:00,Sunderland,Wolves,2,0,Premier League,2,0
+2025-10-18 00:00:00,Oud-Heverlee Leuven,Club Brugge,0,1,Pro League,0,1
+2025-10-18 00:00:00,RAAL La Louviere,Westerlo,0,0,Pro League,0,0
+2025-10-18 00:00:00,Union Saint-Gilloise,Charleroi,3,1,Pro League,3,1
+2025-10-18 00:00:00,Hibernian,Livingston,4,0,Scottish Premiership,4,0
+2025-10-18 00:00:00,Kilmarnock,Hearts,0,3,Scottish Premiership,0,3
+2025-10-18 00:00:00,Motherwell,Falkirk,1,2,Scottish Premiership,1,2
+2025-10-18 00:00:00,Rangers,Dundee United,2,2,Scottish Premiership,2,2
+2025-10-18 00:00:00,St Mirren,Aberdeen,0,1,Scottish Premiership,0,1
+2025-10-18 00:00:00,Lecce,Sassuolo,0,0,Serie A,0,0
+2025-10-18 00:00:00,Pisa,Verona,0,0,Serie A,0,0
+2025-10-18 00:00:00,Roma,Inter,0,1,Serie A,0,1
+2025-10-18 00:00:00,Torino,Napoli,1,0,Serie A,1,0
+2025-10-18 00:00:00,Atromitos,Levadeiakos,2,2,Super League Greece,2,2
+2025-10-18 00:00:00,Larisa,Olympiacos,0,2,Super League Greece,0,2
+2025-10-18 00:00:00,Panetolikos,OFI Crete,4,2,Super League Greece,4,2
+2025-10-18 00:00:00,Besiktas,Genclerbirligi,1,2,Super Lig,1,2
+2025-10-18 00:00:00,Buyuksehyr,Galatasaray,1,2,Super Lig,1,2
+2025-10-18 00:00:00,Konyaspor,Kocaelispor,2,3,Super Lig,2,3
+2025-10-18 00:00:00,Rizespor,Trabzonspor,1,2,Super Lig,1,2
+2025-10-19 00:00:00,Freiburg,Eintracht Frankfurt,2,2,Bundesliga,2,2
+2025-10-19 00:00:00,St Pauli,Hoffenheim,0,3,Bundesliga,0,3
+2025-10-19 00:00:00,Excelsior,For Sittard,1,0,Eredivisie,1,0
+2025-10-19 00:00:00,Groningen,Sparta Rotterdam,0,2,Eredivisie,0,2
+2025-10-19 00:00:00,Heracles,Feyenoord,0,7,Eredivisie,0,7
+2025-10-19 00:00:00,Telstar,Heerenveen,2,3,Eredivisie,2,3
+2025-10-19 00:00:00,Celta,Sociedad,1,1,La Liga,1,1
+2025-10-19 00:00:00,Elche,Athletic Club,0,0,La Liga,0,0
+2025-10-19 00:00:00,Getafe,Real Madrid,0,1,La Liga,0,1
+2025-10-19 00:00:00,Levante,Vallecano,0,3,La Liga,0,3
+2025-10-19 00:00:00,Lens,Paris FC,2,1,Ligue 1,2,1
+2025-10-19 00:00:00,Lorient,Brest,3,3,Ligue 1,3,3
+2025-10-19 00:00:00,Nantes,Lille,0,2,Ligue 1,0,2
+2025-10-19 00:00:00,Rennes,Auxerre,2,2,Ligue 1,2,2
+2025-10-19 00:00:00,Toulouse,Metz,4,0,Ligue 1,4,0
+2025-10-19 00:00:00,Liverpool,Manchester United,1,2,Premier League,1,2
+2025-10-19 00:00:00,Tottenham Hotspur,Aston Villa,1,2,Premier League,1,2
+2025-10-19 00:00:00,Cercle Brugge,Genk,2,2,Pro League,2,2
+2025-10-19 00:00:00,Dender,Mechelen,1,3,Pro League,1,3
+2025-10-19 00:00:00,St Truiden,Anderlecht,2,2,Pro League,2,2
+2025-10-19 00:00:00,Waregem,Gent,4,1,Pro League,4,1
+2025-10-19 00:00:00,Dundee,Celtic,2,0,Scottish Premiership,2,0
+2025-10-19 00:00:00,Atalanta,Lazio,0,0,Serie A,0,0
+2025-10-19 00:00:00,Cagliari,Bologna,0,2,Serie A,0,2
+2025-10-19 00:00:00,Como,Juventus,2,0,Serie A,2,0
+2025-10-19 00:00:00,Genoa,Parma,0,0,Serie A,0,0
+2025-10-19 00:00:00,Milan,Fiorentina,2,1,Serie A,2,1
+2025-10-19 00:00:00,AEK Athens,PAOK,0,2,Super League Greece,0,2
+2025-10-19 00:00:00,Aris,Panathinaikos,1,1,Super League Greece,1,1
+2025-10-19 00:00:00,Asteras Tripolis,Kifisia,2,2,Super League Greece,2,2
+2025-10-19 00:00:00,Volos NFC,Panserraikos,2,1,Super League Greece,2,1
+2025-10-19 00:00:00,Alanyaspor,Goztep,1,0,Super Lig,1,0
+2025-10-19 00:00:00,Fenerbahce,Karagumruk,2,1,Super Lig,2,1
+2025-10-19 00:00:00,Gaziantep,Antalyaspor,3,2,Super Lig,3,2
+2025-10-19 00:00:00,Kayserispor,Samsunspor,1,3,Super Lig,1,3
+2025-10-20 00:00:00,Alaves,Valencia,0,0,La Liga,0,0
+2025-10-20 00:00:00,West Ham,Brentford,0,2,Premier League,0,2
+2025-10-20 00:00:00,Standard,Antwerp,1,0,Pro League,1,0
+2025-10-20 00:00:00,Cremonese,Udinese,1,1,Serie A,1,1
+2025-10-20 00:00:00,Eyupspor,Kasimpasa,2,0,Super Lig,2,0
+2025-10-21 16:45:00,Barcelona,Olympiacos,6,1,UCL,6,1
+2025-10-21 16:45:00,Kairat Almaty,Pafos,0,0,UCL,0,0
+2025-10-21 19:00:00,Arsenal,Atletico Madrid,4,0,UCL,4,0
+2025-10-21 19:00:00,Bayer Leverkusen,Paris Saint-Germain,2,7,UCL,2,7
+2025-10-21 19:00:00,FC Copenhagen,Borussia Dortmund,2,4,UCL,2,4
+2025-10-21 19:00:00,Newcastle United,Benfica,3,0,UCL,3,0
+2025-10-21 19:00:00,PSV,Napoli,6,2,UCL,6,2
+2025-10-21 19:00:00,Union Saint-Gilloise,Inter,0,4,UCL,0,4
+2025-10-21 19:00:00,Villarreal,Manchester City,0,2,UCL,0,2
+2025-10-22 00:00:00,Konyaspor,Besiktas,0,2,Super Lig,0,2
+2025-10-22 00:00:00,Rizespor,Buyuksehyr,0,0,Super Lig,0,0
+2025-10-22 16:45:00,Athletic Club,Qarabag,3,1,UCL,3,1
+2025-10-22 16:45:00,Galatasaray,Bodo/Glimt,3,1,UCL,3,1
+2025-10-22 19:00:00,Atalanta,Slavia Praha,0,0,UCL,0,0
+2025-10-22 19:00:00,Bayern Munich,Club Brugge,4,0,UCL,4,0
+2025-10-22 19:00:00,Chelsea,Ajax,5,1,UCL,5,1
+2025-10-22 19:00:00,Eintracht Frankfurt,Liverpool,1,5,UCL,1,5
+2025-10-22 19:00:00,Monaco,Tottenham Hotspur,0,0,UCL,0,0
+2025-10-22 19:00:00,Real Madrid,Juventus,1,0,UCL,1,0
+2025-10-22 19:00:00,Sporting CP,Marseille,2,1,UCL,2,1
+2025-10-24 00:00:00,Werder Bremen,Union Berlin,1,0,Bundesliga,1,0
+2025-10-24 00:00:00,Heerenveen,NAC Breda,3,3,Eredivisie,3,3
+2025-10-24 00:00:00,Sociedad,Sevilla,2,1,La Liga,2,1
+2025-10-24 00:00:00,Paris FC,Nantes,1,2,Ligue 1,1,2
+2025-10-24 00:00:00,Leeds,West Ham,2,1,Premier League,2,1
+2025-10-24 00:00:00,Alverca,Gil Vicente,0,4,Primeira Liga,0,4
+2025-10-24 00:00:00,Charleroi,Anderlecht,1,0,Pro League,1,0
+2025-10-24 00:00:00,Milan,Pisa,2,2,Serie A,2,2
+2025-10-24 00:00:00,Karagumruk,Kayserispor,2,2,Super Lig,2,2
+2025-10-25 00:00:00,Augsburg,RB Leipzig,0,6,Bundesliga,0,6
+2025-10-25 00:00:00,Borussia Dortmund,FC Koln,1,0,Bundesliga,1,0
+2025-10-25 00:00:00,Eintracht Frankfurt,St Pauli,2,0,Bundesliga,2,0
+2025-10-25 00:00:00,Hamburg,Wolfsburg,0,1,Bundesliga,0,1
+2025-10-25 00:00:00,Hoffenheim,Heidenheim,3,1,Bundesliga,3,1
+2025-10-25 00:00:00,M'gladbach,Bayern Munich,0,3,Bundesliga,0,3
+2025-10-25 00:00:00,For Sittard,Groningen,1,2,Eredivisie,1,2
+2025-10-25 00:00:00,Sparta Rotterdam,Telstar,1,0,Eredivisie,1,0
+2025-10-25 00:00:00,Volendam,Heracles,3,0,Eredivisie,3,0
+2025-10-25 00:00:00,Zwolle,Nijmegen,2,2,Eredivisie,2,2
+2025-10-25 00:00:00,Athletic Club,Getafe,0,1,La Liga,0,1
+2025-10-25 00:00:00,Espanol,Elche,1,0,La Liga,1,0
+2025-10-25 00:00:00,Girona,Oviedo,3,3,La Liga,3,3
+2025-10-25 00:00:00,Valencia,Villarreal,0,2,La Liga,0,2
+2025-10-25 00:00:00,Brest,Paris Saint-Germain,0,3,Ligue 1,0,3
+2025-10-25 00:00:00,Lens,Marseille,2,1,Ligue 1,2,1
+2025-10-25 00:00:00,Monaco,Toulouse,1,0,Ligue 1,1,0
+2025-10-25 00:00:00,Brentford,Liverpool,3,2,Premier League,3,2
+2025-10-25 00:00:00,Chelsea,Sunderland,1,2,Premier League,1,2
+2025-10-25 00:00:00,Manchester United,Brighton,4,2,Premier League,4,2
+2025-10-25 00:00:00,Newcastle United,Fulham,2,1,Premier League,2,1
+2025-10-25 00:00:00,Benfica,Arouca,5,0,Primeira Liga,5,0
+2025-10-25 00:00:00,Estrela,Rio Ave,1,2,Primeira Liga,1,2
+2025-10-25 00:00:00,Santa Clara,AVS,2,0,Primeira Liga,2,0
+2025-10-25 00:00:00,Gent,Standard,4,0,Pro League,4,0
+2025-10-25 00:00:00,Mechelen,Oud-Heverlee Leuven,1,1,Pro League,1,1
+2025-10-25 00:00:00,Westerlo,Dender,1,1,Pro League,1,1
+2025-10-25 00:00:00,Dundee United,St Mirren,3,1,Scottish Premiership,3,1
+2025-10-25 00:00:00,Falkirk,Dundee,2,1,Scottish Premiership,2,1
+2025-10-25 00:00:00,Livingston,Motherwell,1,2,Scottish Premiership,1,2
+2025-10-25 00:00:00,Cremonese,Atalanta,1,1,Serie A,1,1
+2025-10-25 00:00:00,Napoli,Inter,3,1,Serie A,3,1
+2025-10-25 00:00:00,Parma,Como,0,0,Serie A,0,0
+2025-10-25 00:00:00,Udinese,Lecce,3,2,Serie A,3,2
+2025-10-25 00:00:00,Kifisia,Panetolikos,1,1,Super League Greece,1,1
+2025-10-25 00:00:00,OFI Crete,Atromitos,1,3,Super League Greece,1,3
+2025-10-25 00:00:00,Panserraikos,Larisa,0,2,Super League Greece,0,2
+2025-10-25 00:00:00,Kocaelispor,Alanyaspor,2,0,Super Lig,2,0
+2025-10-25 00:00:00,Trabzonspor,Eyupspor,2,0,Super Lig,2,0
+2025-10-26 00:00:00,Bayer Leverkusen,Freiburg,2,0,Bundesliga,2,0
+2025-10-26 00:00:00,VfB Stuttgart,Mainz,2,1,Bundesliga,2,1
+2025-10-26 00:00:00,AZ Alkmaar,Utrecht,4,1,Eredivisie,4,1
+2025-10-26 00:00:00,Feyenoord,PSV,2,3,Eredivisie,2,3
+2025-10-26 00:00:00,Go Ahead Eagles,Excelsior,2,0,Eredivisie,2,0
+2025-10-26 00:00:00,Twente,Ajax,2,3,Eredivisie,2,3
+2025-10-26 00:00:00,Mallorca,Levante,1,1,La Liga,1,1
+2025-10-26 00:00:00,Osasuna,Celta,2,3,La Liga,2,3
+2025-10-26 00:00:00,Real Madrid,Barcelona,2,1,La Liga,2,1
+2025-10-26 00:00:00,Vallecano,Alaves,1,0,La Liga,1,0
+2025-10-26 00:00:00,Angers,Lorient,2,0,Ligue 1,2,0
+2025-10-26 00:00:00,Auxerre,Le Havre,0,1,Ligue 1,0,1
+2025-10-26 00:00:00,Lille,Metz,6,1,Ligue 1,6,1
+2025-10-26 00:00:00,Lyon,Strasbourg,2,1,Ligue 1,2,1
+2025-10-26 00:00:00,Rennes,Nice,1,2,Ligue 1,1,2
+2025-10-26 00:00:00,Arsenal,Crystal Palace,1,0,Premier League,1,0
+2025-10-26 00:00:00,Aston Villa,Manchester City,1,0,Premier League,1,0
+2025-10-26 00:00:00,Bournemouth,Nottingham Forest,2,0,Premier League,2,0
+2025-10-26 00:00:00,Everton,Tottenham Hotspur,0,3,Premier League,0,3
+2025-10-26 00:00:00,Wolves,Burnley,2,3,Premier League,2,3
+2025-10-26 00:00:00,Braga,Casa Pia,4,0,Primeira Liga,4,0
+2025-10-26 00:00:00,Estoril,Nacional,1,1,Primeira Liga,1,1
+2025-10-26 00:00:00,Famalicao,Guimaraes,2,0,Primeira Liga,2,0
+2025-10-26 00:00:00,Tondela,Sporting CP,0,3,Primeira Liga,0,3
+2025-10-26 00:00:00,Antwerp,Club Brugge,0,1,Pro League,0,1
+2025-10-26 00:00:00,Cercle Brugge,Waregem,1,1,Pro League,1,1
+2025-10-26 00:00:00,Genk,RAAL La Louviere,1,1,Pro League,1,1
+2025-10-26 00:00:00,Union Saint-Gilloise,St Truiden,2,0,Pro League,2,0
+2025-10-26 00:00:00,Aberdeen,Hibernian,1,2,Scottish Premiership,1,2
+2025-10-26 00:00:00,Hearts,Celtic,3,1,Scottish Premiership,3,1
+2025-10-26 00:00:00,Rangers,Kilmarnock,3,1,Scottish Premiership,3,1
+2025-10-26 00:00:00,Fiorentina,Bologna,2,2,Serie A,2,2
+2025-10-26 00:00:00,Lazio,Juventus,1,0,Serie A,1,0
+2025-10-26 00:00:00,Sassuolo,Roma,0,1,Serie A,0,1
+2025-10-26 00:00:00,Torino,Genoa,2,1,Serie A,2,1
+2025-10-26 00:00:00,Verona,Cagliari,2,2,Serie A,2,2
+2025-10-26 00:00:00,Levadeiakos,Aris,1,1,Super League Greece,1,1
+2025-10-26 00:00:00,Olympiacos,AEK Athens,2,0,Super League Greece,2,0
+2025-10-26 00:00:00,PAOK,Volos NFC,3,0,Super League Greece,3,0
+2025-10-26 00:00:00,Panathinaikos,Asteras Tripolis,2,0,Super League Greece,2,0
+2025-10-26 00:00:00,Antalyaspor,Buyuksehyr,0,4,Super Lig,0,4
+2025-10-26 00:00:00,Galatasaray,Goztep,3,1,Super Lig,3,1
+2025-10-26 00:00:00,Genclerbirligi,Konyaspor,1,2,Super Lig,1,2
+2025-10-26 00:00:00,Kasimpasa,Besiktas,1,1,Super Lig,1,1
+2025-10-27 00:00:00,Real Betis,Atletico Madrid,0,2,La Liga,0,2
+2025-10-27 00:00:00,Moreirense,Porto,1,2,Primeira Liga,1,2
+2025-10-27 00:00:00,Gaziantep,Fenerbahce,0,4,Super Lig,0,4
+2025-10-27 00:00:00,Samsunspor,Rizespor,1,1,Super Lig,1,1
+2025-10-28 00:00:00,Atalanta,Milan,1,1,Serie A,1,1
+2025-10-28 00:00:00,Lecce,Napoli,0,1,Serie A,0,1
+2025-10-29 00:00:00,Le Havre,Brest,1,0,Ligue 1,1,0
+2025-10-29 00:00:00,Lorient,Paris Saint-Germain,1,1,Ligue 1,1,1
+2025-10-29 00:00:00,Marseille,Angers,2,2,Ligue 1,2,2
+2025-10-29 00:00:00,Metz,Lens,2,0,Ligue 1,2,0
+2025-10-29 00:00:00,Nantes,Monaco,3,5,Ligue 1,3,5
+2025-10-29 00:00:00,Nice,Lille,2,0,Ligue 1,2,0
+2025-10-29 00:00:00,Paris FC,Lyon,3,3,Ligue 1,3,3
+2025-10-29 00:00:00,Strasbourg,Auxerre,3,0,Ligue 1,3,0
+2025-10-29 00:00:00,Toulouse,Rennes,2,2,Ligue 1,2,2
+2025-10-29 00:00:00,Celtic,Falkirk,4,0,Scottish Premiership,4,0
+2025-10-29 00:00:00,Hibernian,Rangers,0,1,Scottish Premiership,0,1
+2025-10-29 00:00:00,Kilmarnock,Aberdeen,0,1,Scottish Premiership,0,1
+2025-10-29 00:00:00,Motherwell,Dundee United,2,0,Scottish Premiership,2,0
+2025-10-29 00:00:00,St Mirren,Hearts,2,2,Scottish Premiership,2,2
+2025-10-29 00:00:00,Bologna,Torino,0,0,Serie A,0,0
+2025-10-29 00:00:00,Como,Verona,3,1,Serie A,3,1
+2025-10-29 00:00:00,Genoa,Cremonese,0,2,Serie A,0,2
+2025-10-29 00:00:00,Inter,Fiorentina,3,0,Serie A,3,0
+2025-10-29 00:00:00,Juventus,Udinese,3,1,Serie A,3,1
+2025-10-29 00:00:00,Roma,Parma,2,1,Serie A,2,1
+2025-10-30 00:00:00,Cagliari,Sassuolo,1,2,Serie A,1,2
+2025-10-30 00:00:00,Pisa,Lazio,0,0,Serie A,0,0
+2025-10-31 00:00:00,Augsburg,Borussia Dortmund,0,1,Bundesliga,0,1
+2025-10-31 00:00:00,PSV,For Sittard,5,2,Eredivisie,5,2
+2025-10-31 00:00:00,Getafe,Girona,2,1,La Liga,2,1
+2025-10-31 00:00:00,Sporting CP,Alverca,2,0,Primeira Liga,2,0
+2025-10-31 00:00:00,Standard,Charleroi,3,1,Pro League,3,1
+2025-10-31 00:00:00,Buyuksehyr,Kocaelispor,1,0,Super Lig,1,0
+2025-11-01 00:00:00,Bayern Munich,Bayer Leverkusen,3,0,Bundesliga,3,0
+2025-11-01 00:00:00,Heidenheim,Eintracht Frankfurt,1,1,Bundesliga,1,1
+2025-11-01 00:00:00,Mainz,Werder Bremen,1,1,Bundesliga,1,1
+2025-11-01 00:00:00,RB Leipzig,VfB Stuttgart,3,1,Bundesliga,3,1
+2025-11-01 00:00:00,St Pauli,M'gladbach,0,4,Bundesliga,0,4
+2025-11-01 00:00:00,Union Berlin,Freiburg,0,0,Bundesliga,0,0
+2025-11-01 00:00:00,Ajax,Heerenveen,1,1,Eredivisie,1,1
+2025-11-01 00:00:00,Feyenoord,Volendam,3,1,Eredivisie,3,1
+2025-11-01 00:00:00,NAC Breda,Go Ahead Eagles,1,0,Eredivisie,1,0
+2025-11-01 00:00:00,Telstar,Excelsior,2,2,Eredivisie,2,2
+2025-11-01 00:00:00,Atletico Madrid,Sevilla,3,0,La Liga,3,0
+2025-11-01 00:00:00,Real Madrid,Valencia,4,0,La Liga,4,0
+2025-11-01 00:00:00,Sociedad,Athletic Club,3,2,La Liga,3,2
+2025-11-01 00:00:00,Villarreal,Vallecano,4,0,La Liga,4,0
+2025-11-01 00:00:00,Auxerre,Marseille,0,1,Ligue 1,0,1
+2025-11-01 00:00:00,Monaco,Paris FC,0,1,Ligue 1,0,1
+2025-11-01 00:00:00,Paris Saint-Germain,Nice,1,0,Ligue 1,1,0
+2025-11-01 00:00:00,Brighton,Leeds,3,0,Premier League,3,0
+2025-11-01 00:00:00,Burnley,Arsenal,0,2,Premier League,0,2
+2025-11-01 00:00:00,Crystal Palace,Brentford,2,0,Premier League,2,0
+2025-11-01 00:00:00,Fulham,Wolves,3,0,Premier League,3,0
+2025-11-01 00:00:00,Liverpool,Aston Villa,2,0,Premier League,2,0
+2025-11-01 00:00:00,Nottingham Forest,Manchester United,2,2,Premier League,2,2
+2025-11-01 00:00:00,Tottenham Hotspur,Chelsea,0,1,Premier League,0,1
+2025-11-01 00:00:00,Casa Pia,Estrela,3,5,Primeira Liga,3,5
+2025-11-01 00:00:00,Guimaraes,Benfica,0,3,Primeira Liga,0,3
+2025-11-01 00:00:00,Nacional,Famalicao,0,1,Primeira Liga,0,1
+2025-11-01 00:00:00,Rio Ave,Estoril,0,4,Primeira Liga,0,4
+2025-11-01 00:00:00,Anderlecht,Mechelen,3,1,Pro League,3,1
+2025-11-01 00:00:00,Club Brugge,Dender,2,1,Pro League,2,1
+2025-11-01 00:00:00,Waregem,Union Saint-Gilloise,1,4,Pro League,1,4
+2025-11-01 00:00:00,Falkirk,Kilmarnock,3,1,Scottish Premiership,3,1
+2025-11-01 00:00:00,Hearts,Dundee,4,0,Scottish Premiership,4,0
+2025-11-01 00:00:00,Livingston,Hibernian,2,2,Scottish Premiership,2,2
+2025-11-01 00:00:00,Cremonese,Juventus,1,2,Serie A,1,2
+2025-11-01 00:00:00,Napoli,Como,0,0,Serie A,0,0
+2025-11-01 00:00:00,Udinese,Atalanta,1,0,Serie A,1,0
+2025-11-01 00:00:00,Atromitos,Kifisia,1,2,Super League Greece,1,2
+2025-11-01 00:00:00,Olympiacos,Aris,2,1,Super League Greece,2,1
+2025-11-01 00:00:00,Volos NFC,Panathinaikos,1,0,Super League Greece,1,0
+2025-11-01 00:00:00,Galatasaray,Trabzonspor,0,0,Super Lig,0,0
+2025-11-01 00:00:00,Goztep,Genclerbirligi,1,0,Super Lig,1,0
+2025-11-02 00:00:00,FC Koln,Hamburg,4,1,Bundesliga,4,1
+2025-11-02 00:00:00,Wolfsburg,Hoffenheim,2,3,Bundesliga,2,3
+2025-11-02 00:00:00,Groningen,Twente,1,1,Eredivisie,1,1
+2025-11-02 00:00:00,Heracles,Zwolle,8,2,Eredivisie,8,2
+2025-11-02 00:00:00,Sparta Rotterdam,AZ Alkmaar,0,1,Eredivisie,0,1
+2025-11-02 00:00:00,Utrecht,Nijmegen,1,0,Eredivisie,1,0
+2025-11-02 00:00:00,Alaves,Espanol,2,1,La Liga,2,1
+2025-11-02 00:00:00,Barcelona,Elche,3,1,La Liga,3,1
+2025-11-02 00:00:00,Levante,Celta,1,2,La Liga,1,2
+2025-11-02 00:00:00,Real Betis,Mallorca,3,0,La Liga,3,0
+2025-11-02 00:00:00,Brest,Lyon,0,0,Ligue 1,0,0
+2025-11-02 00:00:00,Lens,Lorient,3,0,Ligue 1,3,0
+2025-11-02 00:00:00,Lille,Angers,1,0,Ligue 1,1,0
+2025-11-02 00:00:00,Nantes,Metz,0,2,Ligue 1,0,2
+2025-11-02 00:00:00,Rennes,Strasbourg,4,1,Ligue 1,4,1
+2025-11-02 00:00:00,Toulouse,Le Havre,0,0,Ligue 1,0,0
+2025-11-02 00:00:00,Manchester City,Bournemouth,3,1,Premier League,3,1
+2025-11-02 00:00:00,West Ham,Newcastle United,3,1,Premier League,3,1
+2025-11-02 00:00:00,AVS,Tondela,2,2,Primeira Liga,2,2
+2025-11-02 00:00:00,Arouca,Moreirense,0,2,Primeira Liga,0,2
+2025-11-02 00:00:00,Porto,Braga,2,1,Primeira Liga,2,1
+2025-11-02 00:00:00,Oud-Heverlee Leuven,Gent,4,0,Pro League,4,0
+2025-11-02 00:00:00,RAAL La Louviere,Cercle Brugge,2,1,Pro League,2,1
+2025-11-02 00:00:00,St Truiden,Antwerp,1,0,Pro League,1,0
+2025-11-02 00:00:00,Westerlo,Genk,0,1,Pro League,0,1
+2025-11-02 00:00:00,Fiorentina,Lecce,0,1,Serie A,0,1
+2025-11-02 00:00:00,Milan,Roma,1,0,Serie A,1,0
+2025-11-02 00:00:00,Parma,Bologna,1,3,Serie A,1,3
+2025-11-02 00:00:00,Torino,Pisa,2,2,Serie A,2,2
+2025-11-02 00:00:00,Verona,Inter,1,2,Serie A,1,2
+2025-11-02 00:00:00,AEK Athens,Panetolikos,1,0,Super League Greece,1,0
+2025-11-02 00:00:00,Larisa,Levadeiakos,0,2,Super League Greece,0,2
+2025-11-02 00:00:00,Panserraikos,PAOK,0,5,Super League Greece,0,5
+2025-11-02 00:00:00,Besiktas,Fenerbahce,2,3,Super Lig,2,3
+2025-11-02 00:00:00,Kayserispor,Kasimpasa,3,2,Super Lig,3,2
+2025-11-02 00:00:00,Konyaspor,Samsunspor,1,3,Super Lig,1,3
+2025-11-03 00:00:00,Oviedo,Osasuna,0,0,La Liga,0,0
+2025-11-03 00:00:00,Sunderland,Everton,1,1,Premier League,1,1
+2025-11-03 00:00:00,Gil Vicente,Santa Clara,1,0,Primeira Liga,1,0
+2025-11-03 00:00:00,Lazio,Cagliari,2,0,Serie A,2,0
+2025-11-03 00:00:00,Sassuolo,Genoa,1,2,Serie A,1,2
+2025-11-03 00:00:00,Asteras Tripolis,OFI Crete,3,0,Super League Greece,3,0
+2025-11-03 00:00:00,Alanyaspor,Gaziantep,0,0,Super Lig,0,0
+2025-11-03 00:00:00,Eyupspor,Antalyaspor,0,1,Super Lig,0,1
+2025-11-03 00:00:00,Rizespor,Karagumruk,1,0,Super Lig,1,0
+2025-11-04 17:45:00,Napoli,Eintracht Frankfurt,0,0,UCL,0,0
+2025-11-04 17:45:00,Slavia Praha,Arsenal,0,3,UCL,0,3
+2025-11-04 20:00:00,Atletico Madrid,Union Saint-Gilloise,3,1,UCL,3,1
+2025-11-04 20:00:00,Bodo/Glimt,Monaco,0,1,UCL,0,1
+2025-11-04 20:00:00,Juventus,Sporting CP,1,1,UCL,1,1
+2025-11-04 20:00:00,Liverpool,Real Madrid,1,0,UCL,1,0
+2025-11-04 20:00:00,Olympiacos,PSV,1,1,UCL,1,1
+2025-11-04 20:00:00,Paris Saint-Germain,Bayern Munich,1,2,UCL,1,2
+2025-11-04 20:00:00,Tottenham Hotspur,FC Copenhagen,4,0,UCL,4,0
+2025-11-05 17:45:00,Pafos,Villarreal,1,0,UCL,1,0
+2025-11-05 17:45:00,Qarabag,Chelsea,2,2,UCL,2,2
+2025-11-05 20:00:00,Ajax,Galatasaray,0,3,UCL,0,3
+2025-11-05 20:00:00,Benfica,Bayer Leverkusen,0,1,UCL,0,1
+2025-11-05 20:00:00,Club Brugge,Barcelona,3,3,UCL,3,3
+2025-11-05 20:00:00,Inter,Kairat Almaty,2,1,UCL,2,1
+2025-11-05 20:00:00,Manchester City,Borussia Dortmund,4,1,UCL,4,1
+2025-11-05 20:00:00,Marseille,Atalanta,0,1,UCL,0,1
+2025-11-05 20:00:00,Newcastle United,Athletic Club,2,0,UCL,2,0
+2025-11-07 00:00:00,Werder Bremen,Wolfsburg,2,1,Bundesliga,2,1
+2025-11-07 00:00:00,Twente,Telstar,0,0,Eredivisie,0,0
+2025-11-07 00:00:00,Elche,Sociedad,1,1,La Liga,1,1
+2025-11-07 00:00:00,Paris FC,Rennes,0,1,Ligue 1,0,1
+2025-11-07 00:00:00,Estoril,Arouca,4,3,Primeira Liga,4,3
+2025-11-07 00:00:00,Dender,Waregem,2,2,Pro League,2,2
+2025-11-07 00:00:00,Pisa,Cremonese,1,0,Serie A,1,0
+2025-11-07 00:00:00,Genclerbirligi,Buyuksehyr,2,1,Super Lig,2,1
+2025-11-08 00:00:00,Bayer Leverkusen,Heidenheim,6,0,Bundesliga,6,0
+2025-11-08 00:00:00,Hamburg,Borussia Dortmund,1,1,Bundesliga,1,1
+2025-11-08 00:00:00,Hoffenheim,RB Leipzig,3,1,Bundesliga,3,1
+2025-11-08 00:00:00,M'gladbach,FC Koln,3,1,Bundesliga,3,1
+2025-11-08 00:00:00,Union Berlin,Bayern Munich,2,2,Bundesliga,2,2
+2025-11-08 00:00:00,Excelsior,Heracles,1,2,Eredivisie,1,2
+2025-11-08 00:00:00,For Sittard,Heerenveen,2,0,Eredivisie,2,0
+2025-11-08 00:00:00,Volendam,NAC Breda,2,1,Eredivisie,2,1
+2025-11-08 00:00:00,Zwolle,Sparta Rotterdam,1,0,Eredivisie,1,0
+2025-11-08 00:00:00,Atletico Madrid,Levante,3,1,La Liga,3,1
+2025-11-08 00:00:00,Espanol,Villarreal,0,2,La Liga,0,2
+2025-11-08 00:00:00,Girona,Alaves,1,0,La Liga,1,0
+2025-11-08 00:00:00,Sevilla,Osasuna,1,0,La Liga,1,0
+2025-11-08 00:00:00,Le Havre,Nantes,1,1,Ligue 1,1,1
+2025-11-08 00:00:00,Marseille,Brest,3,0,Ligue 1,3,0
+2025-11-08 00:00:00,Monaco,Lens,1,4,Ligue 1,1,4
+2025-11-08 00:00:00,Chelsea,Wolves,3,0,Premier League,3,0
+2025-11-08 00:00:00,Everton,Fulham,2,0,Premier League,2,0
+2025-11-08 00:00:00,Sunderland,Arsenal,2,2,Premier League,2,2
+2025-11-08 00:00:00,Tottenham Hotspur,Manchester United,2,2,Premier League,2,2
+2025-11-08 00:00:00,West Ham,Burnley,3,2,Premier League,3,2
+2025-11-08 00:00:00,Alverca,Rio Ave,1,1,Primeira Liga,1,1
+2025-11-08 00:00:00,Santa Clara,Sporting CP,1,2,Primeira Liga,1,2
+2025-11-08 00:00:00,Tondela,Guimaraes,0,1,Primeira Liga,0,1
+2025-11-08 00:00:00,Antwerp,RAAL La Louviere,3,1,Pro League,3,1
+2025-11-08 00:00:00,Cercle Brugge,Oud-Heverlee Leuven,1,2,Pro League,1,2
+2025-11-08 00:00:00,Charleroi,Westerlo,2,0,Pro League,2,0
+2025-11-08 00:00:00,Falkirk,Livingston,1,1,Scottish Premiership,1,1
+2025-11-08 00:00:00,St Mirren,Hibernian,0,3,Scottish Premiership,0,3
+2025-11-08 00:00:00,Como,Cagliari,0,0,Serie A,0,0
+2025-11-08 00:00:00,Juventus,Torino,0,0,Serie A,0,0
+2025-11-08 00:00:00,Lecce,Verona,0,0,Serie A,0,0
+2025-11-08 00:00:00,Parma,Milan,2,2,Serie A,2,2
+2025-11-08 00:00:00,Panetolikos,Larisa,3,0,Super League Greece,3,0
+2025-11-08 00:00:00,Antalyaspor,Besiktas,1,3,Super Lig,1,3
+2025-11-08 00:00:00,Gaziantep,Rizespor,2,2,Super Lig,2,2
+2025-11-08 00:00:00,Kasimpasa,Goztep,0,2,Super Lig,0,2
+2025-11-08 00:00:00,Trabzonspor,Alanyaspor,1,1,Super Lig,1,1
+2025-11-09 00:00:00,Eintracht Frankfurt,Mainz,1,0,Bundesliga,1,0
+2025-11-09 00:00:00,Freiburg,St Pauli,2,1,Bundesliga,2,1
+2025-11-09 00:00:00,VfB Stuttgart,Augsburg,3,2,Bundesliga,3,2
+2025-11-09 00:00:00,AZ Alkmaar,PSV,1,5,Eredivisie,1,5
+2025-11-09 00:00:00,Go Ahead Eagles,Feyenoord,2,1,Eredivisie,2,1
+2025-11-09 00:00:00,Nijmegen,Groningen,2,0,Eredivisie,2,0
+2025-11-09 00:00:00,Utrecht,Ajax,2,1,Eredivisie,2,1
+2025-11-09 00:00:00,Athletic Club,Oviedo,1,0,La Liga,1,0
+2025-11-09 00:00:00,Celta,Barcelona,2,4,La Liga,2,4
+2025-11-09 00:00:00,Mallorca,Getafe,1,0,La Liga,1,0
+2025-11-09 00:00:00,Valencia,Real Betis,1,1,La Liga,1,1
+2025-11-09 00:00:00,Vallecano,Real Madrid,0,0,La Liga,0,0
+2025-11-09 00:00:00,Angers,Auxerre,2,0,Ligue 1,2,0
+2025-11-09 00:00:00,Lorient,Toulouse,1,1,Ligue 1,1,1
+2025-11-09 00:00:00,Lyon,Paris Saint-Germain,2,3,Ligue 1,2,3
+2025-11-09 00:00:00,Metz,Nice,2,1,Ligue 1,2,1
+2025-11-09 00:00:00,Strasbourg,Lille,2,0,Ligue 1,2,0
+2025-11-09 00:00:00,Aston Villa,Bournemouth,4,0,Premier League,4,0
+2025-11-09 00:00:00,Brentford,Newcastle United,3,1,Premier League,3,1
+2025-11-09 00:00:00,Crystal Palace,Brighton,0,0,Premier League,0,0
+2025-11-09 00:00:00,Manchester City,Liverpool,3,0,Premier League,3,0
+2025-11-09 00:00:00,Nottingham Forest,Leeds,3,1,Premier League,3,1
+2025-11-09 00:00:00,AVS,Gil Vicente,1,1,Primeira Liga,1,1
+2025-11-09 00:00:00,Benfica,Casa Pia,2,2,Primeira Liga,2,2
+2025-11-09 00:00:00,Braga,Moreirense,2,1,Primeira Liga,2,1
+2025-11-09 00:00:00,Estrela,Nacional,1,1,Primeira Liga,1,1
+2025-11-09 00:00:00,Famalicao,Porto,0,1,Primeira Liga,0,1
+2025-11-09 00:00:00,Anderlecht,Club Brugge,1,0,Pro League,1,0
+2025-11-09 00:00:00,Gent,Genk,1,1,Pro League,1,1
+2025-11-09 00:00:00,Mechelen,Union Saint-Gilloise,1,1,Pro League,1,1
+2025-11-09 00:00:00,St Truiden,Standard,1,0,Pro League,1,0
+2025-11-09 00:00:00,Aberdeen,Motherwell,1,1,Scottish Premiership,1,1
+2025-11-09 00:00:00,Celtic,Kilmarnock,4,0,Scottish Premiership,4,0
+2025-11-09 00:00:00,Dundee,Rangers,0,3,Scottish Premiership,0,3
+2025-11-09 00:00:00,Hearts,Dundee United,1,1,Scottish Premiership,1,1
+2025-11-09 00:00:00,Atalanta,Sassuolo,0,3,Serie A,0,3
+2025-11-09 00:00:00,Bologna,Napoli,2,0,Serie A,2,0
+2025-11-09 00:00:00,Genoa,Fiorentina,2,2,Serie A,2,2
+2025-11-09 00:00:00,Inter,Lazio,2,0,Serie A,2,0
+2025-11-09 00:00:00,Roma,Udinese,2,0,Serie A,2,0
+2025-11-09 00:00:00,Aris,Asteras Tripolis,0,0,Super League Greece,0,0
+2025-11-09 00:00:00,Atromitos,Volos NFC,0,1,Super League Greece,0,1
+2025-11-09 00:00:00,Kifisia,Olympiacos,1,3,Super League Greece,1,3
+2025-11-09 00:00:00,Levadeiakos,Panserraikos,5,2,Super League Greece,5,2
+2025-11-09 00:00:00,OFI Crete,AEK Athens,0,1,Super League Greece,0,1
+2025-11-09 00:00:00,Panathinaikos,PAOK,2,1,Super League Greece,2,1
+2025-11-09 00:00:00,Fenerbahce,Kayserispor,4,2,Super Lig,4,2
+2025-11-09 00:00:00,Karagumruk,Konyaspor,2,0,Super Lig,2,0
+2025-11-09 00:00:00,Kocaelispor,Galatasaray,1,0,Super Lig,1,0
+2025-11-09 00:00:00,Samsunspor,Eyupspor,1,0,Super Lig,1,0
+2025-11-21 00:00:00,Mainz,Hoffenheim,1,1,Bundesliga,1,1
+2025-11-21 00:00:00,Valencia,Levante,1,0,La Liga,1,0
+2025-11-21 00:00:00,Nice,Marseille,1,5,Ligue 1,1,5
+2025-11-21 00:00:00,Standard,Waregem,0,0,Pro League,0,0
+2025-11-22 00:00:00,Augsburg,Hamburg,1,0,Bundesliga,1,0
+2025-11-22 00:00:00,Bayern Munich,Freiburg,6,2,Bundesliga,6,2
+2025-11-22 00:00:00,Borussia Dortmund,VfB Stuttgart,3,3,Bundesliga,3,3
+2025-11-22 00:00:00,FC Koln,Eintracht Frankfurt,3,4,Bundesliga,3,4
+2025-11-22 00:00:00,Heidenheim,M'gladbach,0,3,Bundesliga,0,3
+2025-11-22 00:00:00,Wolfsburg,Bayer Leverkusen,1,3,Bundesliga,1,3
+2025-11-22 00:00:00,Ajax,Excelsior,1,2,Eredivisie,1,2
+2025-11-22 00:00:00,Heracles,Go Ahead Eagles,4,2,Eredivisie,4,2
+2025-11-22 00:00:00,NAC Breda,PSV,0,1,Eredivisie,0,1
+2025-11-22 00:00:00,Sparta Rotterdam,For Sittard,1,1,Eredivisie,1,1
+2025-11-22 00:00:00,Volendam,Twente,1,1,Eredivisie,1,1
+2025-11-22 00:00:00,Alaves,Celta,0,1,La Liga,0,1
+2025-11-22 00:00:00,Barcelona,Athletic Club,4,0,La Liga,4,0
+2025-11-22 00:00:00,Osasuna,Sociedad,1,3,La Liga,1,3
+2025-11-22 00:00:00,Villarreal,Mallorca,2,1,La Liga,2,1
+2025-11-22 00:00:00,Lens,Strasbourg,1,0,Ligue 1,1,0
+2025-11-22 00:00:00,Paris Saint-Germain,Le Havre,3,0,Ligue 1,3,0
+2025-11-22 00:00:00,Rennes,Monaco,4,1,Ligue 1,4,1
+2025-11-22 00:00:00,Bournemouth,West Ham,2,2,Premier League,2,2
+2025-11-22 00:00:00,Brighton,Brentford,2,1,Premier League,2,1
+2025-11-22 00:00:00,Burnley,Chelsea,0,2,Premier League,0,2
+2025-11-22 00:00:00,Fulham,Sunderland,1,0,Premier League,1,0
+2025-11-22 00:00:00,Liverpool,Nottingham Forest,0,3,Premier League,0,3
+2025-11-22 00:00:00,Newcastle United,Manchester City,2,1,Premier League,2,1
+2025-11-22 00:00:00,Wolves,Crystal Palace,0,2,Premier League,0,2
+2025-11-22 00:00:00,Club Brugge,Charleroi,1,0,Pro League,1,0
+2025-11-22 00:00:00,Union Saint-Gilloise,Cercle Brugge,2,0,Pro League,2,0
+2025-11-22 00:00:00,Westerlo,Gent,0,0,Pro League,0,0
+2025-11-22 00:00:00,Dundee United,Falkirk,0,3,Scottish Premiership,0,3
+2025-11-22 00:00:00,Hibernian,Dundee,2,0,Scottish Premiership,2,0
+2025-11-22 00:00:00,Kilmarnock,Motherwell,1,3,Scottish Premiership,1,3
+2025-11-22 00:00:00,Rangers,Livingston,2,1,Scottish Premiership,2,1
+2025-11-22 00:00:00,St Mirren,Celtic,0,1,Scottish Premiership,0,1
+2025-11-22 00:00:00,Cagliari,Genoa,3,3,Serie A,3,3
+2025-11-22 00:00:00,Fiorentina,Juventus,1,1,Serie A,1,1
+2025-11-22 00:00:00,Napoli,Atalanta,3,1,Serie A,3,1
+2025-11-22 00:00:00,Udinese,Bologna,0,3,Serie A,0,3
+2025-11-22 00:00:00,Asteras Tripolis,Panetolikos,1,1,Super League Greece,1,1
+2025-11-22 00:00:00,Olympiacos,Atromitos,3,0,Super League Greece,3,0
+2025-11-22 00:00:00,Eyupspor,Karagumruk,1,1,Super Lig,1,1
+2025-11-22 00:00:00,Galatasaray,Genclerbirligi,3,2,Super Lig,3,2
+2025-11-22 00:00:00,Kayserispor,Gaziantep,0,3,Super Lig,0,3
+2025-11-23 00:00:00,RB Leipzig,Werder Bremen,2,0,Bundesliga,2,0
+2025-11-23 00:00:00,St Pauli,Union Berlin,0,1,Bundesliga,0,1
+2025-11-23 00:00:00,Feyenoord,Nijmegen,2,4,Eredivisie,2,4
+2025-11-23 00:00:00,Groningen,Zwolle,2,2,Eredivisie,2,2
+2025-11-23 00:00:00,Heerenveen,AZ Alkmaar,3,1,Eredivisie,3,1
+2025-11-23 00:00:00,Telstar,Utrecht,1,1,Eredivisie,1,1
+2025-11-23 00:00:00,Elche,Real Madrid,2,2,La Liga,2,2
+2025-11-23 00:00:00,Getafe,Atletico Madrid,0,1,La Liga,0,1
+2025-11-23 00:00:00,Oviedo,Vallecano,0,0,La Liga,0,0
+2025-11-23 00:00:00,Real Betis,Girona,1,1,La Liga,1,1
+2025-11-23 00:00:00,Auxerre,Lyon,0,0,Ligue 1,0,0
+2025-11-23 00:00:00,Brest,Metz,3,2,Ligue 1,3,2
+2025-11-23 00:00:00,Lille,Paris FC,4,2,Ligue 1,4,2
+2025-11-23 00:00:00,Nantes,Lorient,1,1,Ligue 1,1,1
+2025-11-23 00:00:00,Toulouse,Angers,0,1,Ligue 1,0,1
+2025-11-23 00:00:00,Arsenal,Tottenham Hotspur,4,1,Premier League,4,1
+2025-11-23 00:00:00,Leeds,Aston Villa,1,2,Premier League,1,2
+2025-11-23 00:00:00,Antwerp,Dender,1,2,Pro League,1,2
+2025-11-23 00:00:00,Genk,Mechelen,0,1,Pro League,0,1
+2025-11-23 00:00:00,Oud-Heverlee Leuven,St Truiden,1,2,Pro League,1,2
+2025-11-23 00:00:00,RAAL La Louviere,Anderlecht,0,1,Pro League,0,1
+2025-11-23 00:00:00,Aberdeen,Hearts,1,0,Scottish Premiership,1,0
+2025-11-23 00:00:00,Cremonese,Roma,1,3,Serie A,1,3
+2025-11-23 00:00:00,Inter,Milan,0,1,Serie A,0,1
+2025-11-23 00:00:00,Lazio,Lecce,2,0,Serie A,2,0
+2025-11-23 00:00:00,Verona,Parma,1,2,Serie A,1,2
+2025-11-23 00:00:00,AEK Athens,Aris,1,0,Super League Greece,1,0
+2025-11-23 00:00:00,PAOK,Kifisia,3,0,Super League Greece,3,0
+2025-11-23 00:00:00,Panserraikos,Panathinaikos,0,3,Super League Greece,0,3
+2025-11-23 00:00:00,Alanyaspor,Kasimpasa,1,2,Super Lig,1,2
+2025-11-23 00:00:00,Besiktas,Samsunspor,1,1,Super Lig,1,1
+2025-11-23 00:00:00,Goztep,Kocaelispor,0,0,Super Lig,0,0
+2025-11-23 00:00:00,Rizespor,Fenerbahce,2,5,Super Lig,2,5
+2025-11-24 00:00:00,Espanol,Sevilla,2,1,La Liga,2,1
+2025-11-24 00:00:00,Manchester United,Everton,0,1,Premier League,0,1
+2025-11-24 00:00:00,Sassuolo,Pisa,2,2,Serie A,2,2
+2025-11-24 00:00:00,Torino,Como,1,5,Serie A,1,5
+2025-11-24 00:00:00,Larisa,OFI Crete,1,2,Super League Greece,1,2
+2025-11-24 00:00:00,Volos NFC,Levadeiakos,1,2,Super League Greece,1,2
+2025-11-24 00:00:00,Buyuksehyr,Trabzonspor,3,4,Super Lig,3,4
+2025-11-24 00:00:00,Konyaspor,Antalyaspor,0,0,Super Lig,0,0
+2025-11-25 00:00:00,Motherwell,Hibernian,2,0,Scottish Premiership,2,0
+2025-11-25 17:45:00,Ajax,Benfica,0,2,UCL,0,2
+2025-11-25 17:45:00,Galatasaray,Union Saint-Gilloise,0,1,UCL,0,1
+2025-11-25 20:00:00,Bodo/Glimt,Juventus,2,3,UCL,2,3
+2025-11-25 20:00:00,Borussia Dortmund,Villarreal,4,0,UCL,4,0
+2025-11-25 20:00:00,Chelsea,Barcelona,3,0,UCL,3,0
+2025-11-25 20:00:00,Manchester City,Bayer Leverkusen,0,2,UCL,0,2
+2025-11-25 20:00:00,Marseille,Newcastle United,2,1,UCL,2,1
+2025-11-25 20:00:00,Napoli,Qarabag,2,0,UCL,2,0
+2025-11-25 20:00:00,Slavia Praha,Athletic Club,0,0,UCL,0,0
+2025-11-26 17:45:00,FC Copenhagen,Kairat Almaty,3,2,UCL,3,2
+2025-11-26 17:45:00,Pafos,Monaco,2,2,UCL,2,2
+2025-11-26 20:00:00,Arsenal,Bayern Munich,3,1,UCL,3,1
+2025-11-26 20:00:00,Atletico Madrid,Inter,2,1,UCL,2,1
+2025-11-26 20:00:00,Eintracht Frankfurt,Atalanta,0,3,UCL,0,3
+2025-11-26 20:00:00,Liverpool,PSV,1,4,UCL,1,4
+2025-11-26 20:00:00,Olympiacos,Real Madrid,3,4,UCL,3,4
+2025-11-26 20:00:00,Paris Saint-Germain,Tottenham Hotspur,5,3,UCL,5,3
+2025-11-26 20:00:00,Sporting CP,Club Brugge,3,0,UCL,3,0
+2025-12-09 15:30:00,Kairat Almaty,Olympiacos,,,UCL,0,1
+2025-12-09 17:45:00,Bayern Munich,Sporting CP,,,UCL,3,1
+2025-12-09 20:00:00,Atalanta,Chelsea,,,UCL,2,1
+2025-12-09 20:00:00,Barcelona,Eintracht Frankfurt,,,UCL,2,1
+2025-12-09 20:00:00,Inter,Liverpool,,,UCL,0,1
+2025-12-09 20:00:00,Monaco,Galatasaray,,,UCL,1,0
+2025-12-09 20:00:00,PSV,Atletico Madrid,,,UCL,2,3
+2025-12-09 20:00:00,Tottenham Hotspur,Slavia Praha,,,UCL,3,0
+2025-12-09 20:00:00,Union Saint-Gilloise,Marseille,,,UCL,2,3
+2025-12-10 17:45:00,Qarabag,Ajax,,,UCL,2,4
+2025-12-10 17:45:00,Villarreal,FC Copenhagen,,,UCL,2,3
+2025-12-10 20:00:00,Athletic Club,Paris Saint-Germain,,,UCL,0,0
+2025-12-10 20:00:00,Bayer Leverkusen,Newcastle United,,,UCL,2,2
+2025-12-10 20:00:00,Benfica,Napoli,,,UCL,2,0
+2025-12-10 20:00:00,Borussia Dortmund,Bodo/Glimt,,,UCL,2,2
+2025-12-10 20:00:00,Club Brugge,Arsenal,,,UCL,0,3
+2025-12-10 20:00:00,Juventus,Pafos,,,UCL,2,0
+2025-12-10 20:00:00,Real Madrid,Manchester City,,,UCL,1,2
+2026-01-20 15:30:00,Kairat Almaty,Club Brugge,,,UCL,1,4
+2026-01-20 17:45:00,Bodo/Glimt,Manchester City,,,UCL,3,1
+2026-01-20 20:00:00,FC Copenhagen,Napoli,,,UCL,1,1
+2026-01-20 20:00:00,Inter,Arsenal,,,UCL,1,3
+2026-01-20 20:00:00,Olympiacos,Bayer Leverkusen,,,UCL,2,0
+2026-01-20 20:00:00,Real Madrid,Monaco,,,UCL,6,1
+2026-01-20 20:00:00,Sporting CP,Paris Saint-Germain,,,UCL,2,1
+2026-01-20 20:00:00,Tottenham Hotspur,Borussia Dortmund,,,UCL,2,0
+2026-01-20 20:00:00,Villarreal,Ajax,,,UCL,1,2
+2026-01-21 17:45:00,Galatasaray,Atletico Madrid,,,UCL,1,1
+2026-01-21 17:45:00,Qarabag,Eintracht Frankfurt,,,UCL,3,2
+2026-01-21 20:00:00,Atalanta,Athletic Club,,,UCL,2,3
+2026-01-21 20:00:00,Bayern Munich,Union Saint-Gilloise,,,UCL,2,0
+2026-01-21 20:00:00,Chelsea,Pafos,,,UCL,1,0
+2026-01-21 20:00:00,Juventus,Benfica,,,UCL,2,0
+2026-01-21 20:00:00,Marseille,Liverpool,,,UCL,0,3
+2026-01-21 20:00:00,Newcastle United,PSV,,,UCL,3,0
+2026-01-21 20:00:00,Slavia Praha,Barcelona,,,UCL,2,4
+2026-01-28 20:00:00,Ajax,Olympiacos,,,UCL,1,2
+2026-01-28 20:00:00,Arsenal,Kairat Almaty,,,UCL,3,2
+2026-01-28 20:00:00,Athletic Club,Sporting CP,,,UCL,2,3
+2026-01-28 20:00:00,Atletico Madrid,Bodo/Glimt,,,UCL,1,2
+2026-01-28 20:00:00,Barcelona,FC Copenhagen,,,UCL,4,1
+2026-01-28 20:00:00,Bayer Leverkusen,Villarreal,,,UCL,3,0
+2026-01-28 20:00:00,Benfica,Real Madrid,,,UCL,4,2
+2026-01-28 20:00:00,Borussia Dortmund,Inter,,,UCL,0,2
+2026-01-28 20:00:00,Club Brugge,Marseille,,,UCL,3,0
+2026-01-28 20:00:00,Eintracht Frankfurt,Tottenham Hotspur,,,UCL,0,2
+2026-01-28 20:00:00,Liverpool,Qarabag,,,UCL,6,0
+2026-01-28 20:00:00,Manchester City,Galatasaray,,,UCL,2,0
+2026-01-28 20:00:00,Monaco,Juventus,,,UCL,0,0
+2026-01-28 20:00:00,Napoli,Chelsea,,,UCL,2,3
+2026-01-28 20:00:00,PSV,Bayern Munich,,,UCL,1,2
+2026-01-28 20:00:00,Pafos,Slavia Praha,,,UCL,4,1
+2026-01-28 20:00:00,Paris Saint-Germain,Newcastle United,,,UCL,1,1
+2026-01-28 20:00:00,Union Saint-Gilloise,Atalanta,,,UCL,1,0

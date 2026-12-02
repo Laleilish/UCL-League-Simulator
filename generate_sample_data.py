@@ -8,7 +8,7 @@ remaining three left empty so the simulator has something to simulate.
 
 Usage:
     python generate_sample_data.py
-    python generate_sample_data.py --out data/matches_sample.csv --seed 7
+    python generate_sample_data.py --out "data/Dataset Gabungan/matches_sample.csv" --seed 7
 """
 
 from __future__ import annotations
@@ -338,7 +338,7 @@ def build_ucl(rng: np.random.Generator) -> list[dict[str, object]]:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
-        "--out", default="data/matches_sample.csv", help="Output CSV path"
+        "--out", default="data/Dataset Gabungan/matches_sample.csv", help="Output CSV path"
     )
     parser.add_argument("--seed", type=int, default=7, help="Random seed")
     args = parser.parse_args()

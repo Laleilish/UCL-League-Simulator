@@ -184,7 +184,7 @@ Struktur proyek:
 - `core/ratings.py`: estimasi kekuatan tim dan bobot form.
 - `core/simulate.py`: mesin Monte Carlo dan bracket.
 - `core/stats.py`: CI, konvergensi, Chi-square, Brier score, head-to-head.
-- `data/matches.csv`: dataset laga.
+- `data/Dataset Gabungan/matches.csv`: dataset laga.
 - `.streamlit/config.toml`: tema kuning.
 - `generate_sample_data.py`: pembuat data sintetis untuk uji coba.
 

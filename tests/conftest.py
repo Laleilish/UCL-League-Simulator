@@ -6,7 +6,7 @@ import pytest
 
 from core.pipeline import Settings, load_matches, run_pipeline
 
-DATA_PATH = Path(__file__).resolve().parents[1] / "data" / "matches.csv"
+DATA_PATH = Path(__file__).resolve().parents[1] / "data" / "Dataset Gabungan" / "matches.csv"
 
 
 @pytest.fixture(scope="session")

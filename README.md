@@ -33,15 +33,15 @@ streamlit run app.py
 
 Buka alamat yang ditampilkan Streamlit (biasanya `http://localhost:8501`).
 
-Dataset gabungan sudah tersedia di `data/matches.csv`. Untuk membuat ulang dari
+Dataset gabungan sudah tersedia di `data/Dataset Gabungan/matches.csv`. Untuk membuat ulang dari
 11 file liga domestik, histori UCL 2025/26, dan daftar 36 tim UCL 2026/27 di
-`data/`:
+subfolder `data/`:
 
 ```bash
 python build_dataset.py
 ```
 
-Dataset contoh lama tetap tersimpan di `data/matches_sample.csv` dan bisa
+Dataset contoh lama tetap tersimpan di `data/Dataset Gabungan/matches_sample.csv` dan bisa
 dibuat ulang dengan `python generate_sample_data.py`.
 
 ### Pengujian
@@ -71,9 +71,9 @@ Aturan validasi:
 - Gol kandang dan tandang diisi keduanya atau dikosongkan keduanya.
 - Laga UCL yang belum dimainkan dianggap sisa jadwal yang akan disimulasikan.
 
-`data/matches.csv` berisi **1.540 laga**:
+`data/Dataset Gabungan/matches.csv` berisi **1.554 laga**:
 
-- **1.207 laga domestik** dari 11 liga 2026/27 (`English Premier League 2026-2027.csv`,
+- **1.221 laga domestik** dari 11 liga 2026/27 (`English Premier League 2026-2027.csv`,
   `Spanish La Liga 2026-2027.csv`, `German Bundesliga 2026-2027.csv`,
   `Italian Serie A 2026-2027.csv`, `French Ligue 1 2026-2027.csv`,
   `Dutch Eredivisie 2026-2027.csv`, `Belgian Pro League 2026-2027.csv`,
@@ -81,7 +81,7 @@ Aturan validasi:
   `Greek Super League 2026-2027.csv`, `Scottish Premiership 2026-2027.csv`),
 - **189 laga UCL 2025/26** (league phase sampai final) sebagai histori rating,
   dengan label kompetisi `UCL 2025/26`,
-- **144 laga UCL 2026/27** untuk 36 klub dari `ucl_2026_27_teams.csv`, semuanya
+- **144 laga UCL 2026/27** untuk 36 klub dari `UCL/ucl_2026_27_teams.csv`, semuanya
   belum dimainkan sehingga seluruh league phase diproyeksikan.
 
 `build_dataset.py` menyamakan nama klub, memakai hasil UCL 2025/26 untuk
@@ -90,6 +90,19 @@ Lima klub tidak punya data domestik maupun histori UCL (LASK, Sabah, Shakhtar
 Donetsk, Slovan Bratislava, Viking), jadi ratingnya bertumpu pada shrinkage dan
 ditampilkan dengan jumlah laga 0. Ganti dengan dataset lain lewat halaman
 Simulator. Tanggal data terakhir selalu ditampilkan di aplikasi.
+
+## Dataset backtest 2025/26
+
+`build_dataset.py` juga menulis `data/Dataset Gabungan/backtest_2025_26.csv`, terpisah dari
+`matches.csv`. Dataset 2026/27 dipakai untuk simulator musim berjalan, sedangkan
+dataset 2025/26 hanya dipakai untuk menguji model (tab **Statistik → Backtest
+2025/26**):
+
+- Model berpura-pura berada setelah MD5 (cut-off 26 Nov 2025).
+- Laga domestik 2025/26 (`data/Liga Domestik 2025-2026/<Liga> 2025-2026.csv`) dipotong pada
+  tanggal cut-off; UCL MD1–MD5 memuat skor, MD6–MD8 dikosongkan.
+- Skor aktual MD6–MD8 hanya ada di kolom `actual_*` dan dipakai sebagai
+  pembanding setelah prediksi selesai (Top 8, Top 24, Spearman, Brier).
 
 ## Struktur proyek
 
@@ -101,11 +114,10 @@ core/ratings.py            estimasi attack/defence/mu/home advantage
 core/simulate.py           mesin Monte Carlo dan bracket knockout
 core/stats.py              Wilson CI, konvergensi, Chi-square, Brier, H2H
 core/pipeline.py           validasi data dan alur data -> rating -> simulasi
-data/matches.csv           dataset bawaan hasil build_dataset.py
-data/matches_sample.csv    dataset contoh sintetis
-data/ucl_2025_26.csv       histori UCL 2025/26
-data/ucl_2026_27_teams.csv 36 peserta UCL 2026/27
-data/*.csv                 file liga domestik (football-data.co.uk)
+data/Dataset Gabungan/     hasil build: matches.csv, backtest_2025_26.csv, matches_sample.csv
+data/Liga Domestik 2026-2027/  11 file liga domestik musim berjalan (football-data.co.uk)
+data/Liga Domestik 2025-2026/  11 file liga domestik untuk backtest
+data/UCL/                  ucl_2025_26.csv (histori) dan ucl_2026_27_teams.csv (36 peserta)
 views/                     satu file satu halaman
 ui/theme.py                CSS tema kuning dan tema Plotly
 ui/navbar.py               navbar tanpa sidebar

@@ -67,7 +67,7 @@ def test_season_label():
 
 
 def test_all_ucl_teams_have_local_png_logos():
-    teams_csv = Path(__file__).resolve().parent.parent / "data" / "ucl_2026_27_teams.csv"
+    teams_csv = Path(__file__).resolve().parent.parent / "data" / "UCL" / "ucl_2026_27_teams.csv"
     with teams_csv.open(encoding="utf-8") as handle:
         teams = [row["team_name"] for row in csv.DictReader(handle)]
 
@@ -190,8 +190,8 @@ def test_footer_renders_data_and_formula_credits():
     # Sumber data
     assert "Football-Data.co.uk" in html_with_date
     assert "https://www.football-data.co.uk/" in html_with_date
-    assert "ucl_2025_26.csv" in html_with_date
-    assert "ucl_2026_27_teams.csv" in html_with_date
+    assert "Histori UCL 2025/26" in html_with_date
+    assert "Peserta &amp; Jadwal UCL 2026/27" in html_with_date
 
     # Sumber rumus & referensi
     assert "Maher (1982)" in html_with_date
