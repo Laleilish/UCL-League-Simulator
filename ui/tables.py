@@ -259,3 +259,99 @@ def ratings_table_html(ratings_df: pd.DataFrame) -> str:
 
 def render_ratings_table(ratings_df: pd.DataFrame) -> None:
     st.markdown(ratings_table_html(ratings_df), unsafe_allow_html=True)
+
+
+def _hit_cell(probability: float, actual: bool, tone: str) -> str:
+    """Predicted probability meter plus a hit/miss pill (p >= 50% counts as 'in')."""
+    correct = (probability >= 0.5) == actual
+    pill_cls = "ucl-hit is-hit" if correct else "ucl-hit is-miss"
+    symbol = "✓" if correct else "✗"
+    label = "Masuk" if actual else "Tidak"
+    return (
+        '<div class="ucl-hit-cell">'
+        f"{_meter_cell(probability * 100.0, 0, tone, 100.0)}"
+        f'<span class="{pill_cls}" title="Aktual: {label}">{symbol}</span>'
+        "</div>"
+    )
+
+
+def backtest_table_html(table: pd.DataFrame) -> str:
+    """Predicted vs actual league-phase table for the 2025/26 backtest."""
+    frame = table.sort_values("actual_position").reset_index(drop=True)
+
+    header = (
+        "<thead><tr>"
+        '<th class="col-rank">#</th>'
+        '<th class="col-team">Klub</th>'
+        '<th class="col-num is-sorted">Poin aktual</th>'
+        '<th class="col-num">Poin prediksi</th>'
+        '<th class="col-ci">Selisih</th>'
+        '<th class="col-num">Posisi prediksi</th>'
+        '<th class="col-bar">P(Top 8)</th>'
+        '<th class="col-bar">P(Top 24)</th>'
+        "</tr></thead>"
+    )
+
+    rows_html: list[str] = []
+    for _, row in frame.iterrows():
+        pos = int(row["actual_position"])
+        team = str(row["team"])
+        if pos <= 8:
+            zone_cls, pos_cls = "zone-top8", "ucl-pos top8"
+            tag = '<span class="ucl-zone-tag tag-top8">Top 8 aktual</span>'
+        elif pos <= 24:
+            zone_cls, pos_cls = "zone-playoff", "ucl-pos playoff"
+            tag = '<span class="ucl-zone-tag tag-playoff">Playoff aktual</span>'
+        else:
+            zone_cls, pos_cls = "zone-out", "ucl-pos out"
+            tag = '<span class="ucl-zone-tag tag-out">Tersingkir aktual</span>'
+        cutoff = " zone-cutoff" if pos in (8, 24) else ""
+
+        predicted = float(row["avg_points"])
+        actual = float(row["actual_points"])
+        diff = predicted - actual
+        if abs(diff) < 1.0:
+            delta_cls, delta_text = "ucl-delta", f"{diff:+.1f}"
+        elif diff > 0:
+            delta_cls, delta_text = "ucl-delta is-down", f"{diff:+.1f}"
+        else:
+            delta_cls, delta_text = "ucl-delta is-up", f"{diff:+.1f}"
+        delta_text = delta_text.replace(".", ",").replace("-", "−")
+
+        rows_html.append(
+            f'<tr class="{zone_cls}{cutoff}">'
+            f'<td class="col-rank"><span class="{pos_cls}">{pos}</span></td>'
+            f'<td class="col-team">{_team_cell(team, tag)}</td>'
+            f'<td class="col-num is-bold">{int(actual)}</td>'
+            f'<td class="col-num is-muted">{number(predicted, 1)}</td>'
+            f'<td class="col-ci"><span class="{delta_cls}">{delta_text}</span></td>'
+            f'<td class="col-num is-muted">{number(float(row["avg_position"]), 1)}</td>'
+            f'<td class="col-bar">{_hit_cell(float(row["pred_top8"]), bool(row["actual_top8"]), "ink")}</td>'
+            f'<td class="col-bar">{_hit_cell(float(row["pred_top24"]), bool(row["actual_top24"]), "green")}</td>'
+            "</tr>"
+        )
+
+    legend = (
+        '<div class="ucl-table-legend">'
+        '<div class="ucl-zone-pills">'
+        '<span class="ucl-zone-item"><i class="dot dot-top8"></i>1–8 Top 8 aktual</span>'
+        '<span class="ucl-zone-item"><i class="dot dot-playoff"></i>9–24 Playoff aktual</span>'
+        '<span class="ucl-zone-item"><i class="dot dot-out"></i>25–36 Tersingkir aktual</span>'
+        '<span class="ucl-zone-item"><span class="ucl-hit is-hit">✓</span>prediksi tepat (P ≥ 50%)</span>'
+        '<span class="ucl-zone-item"><span class="ucl-hit is-miss">✗</span>meleset</span>'
+        "</div>"
+        f'<span class="ucl-table-meta">{len(frame)} tim · diurutkan dari klasemen aktual</span>'
+        "</div>"
+    )
+
+    return (
+        '<div class="ucl-table-card">'
+        f"{legend}"
+        '<div class="ucl-table-wrap">'
+        f'<table class="ucl-table">{header}<tbody>{"".join(rows_html)}</tbody></table>'
+        "</div></div>"
+    )
+
+
+def render_backtest_table(table: pd.DataFrame) -> None:
+    st.markdown(backtest_table_html(table), unsafe_allow_html=True)

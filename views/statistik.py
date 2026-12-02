@@ -18,6 +18,7 @@ from ui.components import (
     pct,
     section_header,
 )
+from ui.tables import render_backtest_table
 from ui.theme import INK, PLOTLY_CONFIG, YELLOW, style_fig
 
 
@@ -297,45 +298,7 @@ def _backtest_tab(model: ModelRun) -> None:
         "Titik di dekat garis putus-putus berarti prediksi mendekati hasil aktual."
     )
 
-    view = bt.table[
-        [
-            "team",
-            "avg_position",
-            "actual_position",
-            "pred_top8",
-            "actual_top8",
-            "pred_top24",
-            "actual_top24",
-            "avg_points",
-            "actual_points",
-        ]
-    ].copy()
-    view["pred_top8"] = view["pred_top8"] * 100
-    view["pred_top24"] = view["pred_top24"] * 100
-    view["actual_top8"] = view["actual_top8"].map({1.0: "✓", 0.0: "–"})
-    view["actual_top24"] = view["actual_top24"].map({1.0: "✓", 0.0: "–"})
-    view.columns = [
-        "Tim",
-        "Posisi prediksi",
-        "Posisi aktual",
-        "P(Top 8) %",
-        "Top 8 aktual",
-        "P(Top 24) %",
-        "Top 24 aktual",
-        "Poin prediksi",
-        "Poin aktual",
-    ]
-    st.dataframe(
-        view,
-        hide_index=True,
-        width="stretch",
-        column_config={
-            "Posisi prediksi": st.column_config.NumberColumn(format="%.1f"),
-            "P(Top 8) %": st.column_config.NumberColumn(format="%.1f"),
-            "P(Top 24) %": st.column_config.NumberColumn(format="%.1f"),
-            "Poin prediksi": st.column_config.NumberColumn(format="%.1f"),
-        },
-    )
+    render_backtest_table(bt.table)
     note(
         "Tanpa kebocoran data: skor MD6–MD8 dan laga domestik setelah cut-off "
         "tidak dipakai saat mengestimasi rating. Klasemen aktual memakai urutan "

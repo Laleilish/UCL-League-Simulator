@@ -741,6 +741,24 @@ table.ucl-table td.is-muted { color: var(--muted); font-weight: 600; }
   background: rgba(224, 158, 0, 0.16); color: #8A5B00;
 }
 
+.ucl-delta {
+  display: inline-block; min-width: 46px; text-align: center;
+  padding: 0.16rem 0.5rem; border-radius: 999px;
+  background: #F4EFE2; border: 1px solid #E7DFC9;
+  font-size: 0.74rem; font-weight: 800; color: var(--muted);
+}
+.ucl-delta.is-up { background: rgba(14, 123, 79, 0.12); border-color: rgba(14, 123, 79, 0.28); color: #0E7B4F; }
+.ucl-delta.is-down { background: rgba(190, 70, 40, 0.10); border-color: rgba(190, 70, 40, 0.26); color: #A03A1C; }
+.ucl-hit-cell { display: flex; align-items: center; justify-content: flex-end; gap: 0.5rem; }
+.ucl-hit {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 24px; height: 24px; border-radius: 8px;
+  font-size: 0.78rem; font-weight: 800; flex: 0 0 auto;
+}
+.ucl-hit.is-hit { background: #0E7B4F; color: #FFFFFF; }
+.ucl-hit.is-miss { background: rgba(190, 70, 40, 0.14); color: #A03A1C; border: 1px solid rgba(190, 70, 40, 0.30); }
+.ucl-hit-label { font-size: 0.66rem; font-weight: 700; color: var(--muted); letter-spacing: 0.03em; white-space: nowrap; }
+
 /* Style plain Markdown tables (Simulator CSV schema & Metodologi) to match theme */
 [data-testid="stMarkdownContainer"] table:not(.ucl-table) {
   width: 100%; border-collapse: separate; border-spacing: 0;
