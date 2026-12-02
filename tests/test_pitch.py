@@ -28,7 +28,7 @@ def test_stadium_pitch_svg():
 
 
 def test_render_ps2_matchup_html_escapes_and_contains_hud():
-    matches = load_matches("data/matches.csv")
+    matches = load_matches("data/Dataset Gabungan/matches.csv")
     model = run_pipeline(matches, Settings(n_sims=20))
     res = head_to_head(model.ratings, "Arsenal", "Real Madrid")
 

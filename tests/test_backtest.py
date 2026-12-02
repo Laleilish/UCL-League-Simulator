@@ -6,7 +6,7 @@ import pytest
 from core.backtest import actual_table, load_backtest_frame, run_backtest, split_backtest
 from core.pipeline import Settings
 
-BACKTEST_PATH = Path(__file__).resolve().parents[1] / "data" / "backtest_2025_26.csv"
+BACKTEST_PATH = Path(__file__).resolve().parents[1] / "data" / "Dataset Gabungan" / "backtest_2025_26.csv"
 
 pytestmark = pytest.mark.skipif(
     not BACKTEST_PATH.exists(), reason="backtest_2025_26.csv belum dibangun"

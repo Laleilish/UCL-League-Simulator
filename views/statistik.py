@@ -202,7 +202,7 @@ def _backtest_tab(model: ModelRun) -> None:
         bt = _cached_backtest(model.settings)
     except FileNotFoundError:
         st.warning(
-            "File data/backtest_2025_26.csv belum ada. Jalankan `python build_dataset.py`."
+            "File data/Dataset Gabungan/backtest_2025_26.csv belum ada. Jalankan `python build_dataset.py`."
         )
         return
     except Exception as exc:  # noqa: BLE001 - tampilkan pesan ramah ke pengguna

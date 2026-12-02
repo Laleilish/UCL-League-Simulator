@@ -1,22 +1,23 @@
 """Build the app dataset from the domestic and UCL source CSVs.
 
-Sources in ``data/``:
+Sources in ``data/`` (subfolders):
 
-- 11 domestic league files from football-data.co.uk with 2026/27 results
-  (e.g. ``English Premier League 2026-2027.csv`` ... ``Scottish Premiership 2026-2027.csv``;
+- ``Liga Domestik 2026-2027/``: 11 domestic league files from football-data.co.uk
+  with 2026/27 results (e.g. ``English Premier League 2026-2027.csv`` ... ``Scottish Premiership 2026-2027.csv``;
   legacy code filenames ``E0.csv`` ... ``SC0.csv`` are also accepted as fallback),
-- ``ucl_2025_26.csv`` with the complete 2025/26 UCL (used as history for the
+- ``UCL/ucl_2025_26.csv`` with the complete 2025/26 UCL (used as history for the
   rating model),
-- ``ucl_2026_27_teams.csv`` with the 36 clubs in the 2026/27 UCL.
+- ``UCL/ucl_2026_27_teams.csv`` with the 36 clubs in the 2026/27 UCL.
 
 The script maps club names to one spelling, attaches the historical UCL
 results, and generates the 2026/27 UCL league phase for the new 36-team field.
 Those 144 fixtures are left without goals, so the app forecasts the whole
-league phase. The combined dataset is written to ``data/matches.csv``.
+league phase. The combined dataset is written to
+``data/Dataset Gabungan/matches.csv``. ``Liga Domestik 2025-2026/`` feeds the backtest.
 
 Usage:
     python build_dataset.py
-    python build_dataset.py --out data/matches.csv --seed 20262027
+    python build_dataset.py --seed 20262027
 """
 
 from __future__ import annotations
@@ -96,6 +97,9 @@ ALIASES: dict[str, str] = {
 }
 
 UCL_HISTORY = "UCL 2025/26"
+DOMESTIC_DIR = "Liga Domestik 2026-2027"
+UCL_DIR = "UCL"
+OUTPUT_DIR = "Dataset Gabungan"
 UCL_HISTORY_FILE = "ucl_2025_26.csv"
 UCL_TEAMS_FILE = "ucl_2026_27_teams.csv"
 UCL_TEAM_COUNT = 36
@@ -200,9 +204,9 @@ def build_ucl_schedule(teams: list[str], seed: int) -> pd.DataFrame:
 def build(data_dir: Path, seed: int) -> pd.DataFrame:
     frames: list[pd.DataFrame] = []
     for code, competition in LEAGUES.items():
-        path = data_dir / LEAGUE_FILES[code]
+        path = data_dir / DOMESTIC_DIR / LEAGUE_FILES[code]
         if not path.exists():
-            legacy_path = data_dir / f"{code}.csv"
+            legacy_path = data_dir / DOMESTIC_DIR / f"{code}.csv"
             if legacy_path.exists():
                 path = legacy_path
             else:
@@ -211,8 +215,8 @@ def build(data_dir: Path, seed: int) -> pd.DataFrame:
                 )
         frames.append(load_league(path, competition))
 
-    history_path = data_dir / UCL_HISTORY_FILE
-    teams_path = data_dir / UCL_TEAMS_FILE
+    history_path = data_dir / UCL_DIR / UCL_HISTORY_FILE
+    teams_path = data_dir / UCL_DIR / UCL_TEAMS_FILE
     if not history_path.exists():
         raise SystemExit(f"File histori UCL tidak ditemukan: {history_path}")
     if not teams_path.exists():
@@ -227,7 +231,7 @@ def build(data_dir: Path, seed: int) -> pd.DataFrame:
     )
 
 
-BACKTEST_DIR = "backtest"
+BACKTEST_DIR = "Liga Domestik 2025-2026"
 BACKTEST_OUT = "backtest_2025_26.csv"
 BACKTEST_KNOWN_MATCHDAYS = 5
 BACKTEST_COLUMNS = OUTPUT_COLUMNS + ["actual_home_goals", "actual_away_goals"]
@@ -241,7 +245,7 @@ def build_backtest(data_dir: Path) -> tuple[pd.DataFrame, pd.Timestamp]:
       disimulasikan. Skor aktualnya disimpan terpisah di kolom ``actual_*``
       hanya untuk pembanding setelah prediksi selesai.
     """
-    history = pd.read_csv(data_dir / UCL_HISTORY_FILE, encoding="utf-8-sig")
+    history = pd.read_csv(data_dir / UCL_DIR / UCL_HISTORY_FILE, encoding="utf-8-sig")
     history.columns = [str(column).strip() for column in history.columns]
     history["round"] = pd.to_numeric(history["Round Number"], errors="coerce")
     history = history[history["round"].between(1, 8)].copy()
@@ -278,13 +282,13 @@ def build_backtest(data_dir: Path) -> tuple[pd.DataFrame, pd.Timestamp]:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data-dir", default="data", help="Folder dataset")
-    parser.add_argument("--out", default="data/matches.csv", help="Output CSV")
+    parser.add_argument("--out", default="data/Dataset Gabungan/matches.csv", help="Output CSV")
     parser.add_argument("--seed", type=int, default=20262027, help="Seed jadwal UCL")
     args = parser.parse_args()
 
     data_dir = Path(args.data_dir)
     out = Path(args.out)
-    backup = data_dir / "matches_sample.csv"
+    backup = out.parent / "matches_sample.csv"
 
     if out.exists() and not backup.exists():
         shutil.copy2(out, backup)
@@ -329,7 +333,7 @@ def main() -> None:
         )
 
     backtest, cutoff = build_backtest(data_dir)
-    backtest_out = data_dir / BACKTEST_OUT
+    backtest_out = out.parent / BACKTEST_OUT
     backtest.to_csv(backtest_out, index=False, na_rep="")
     bt_ucl = backtest[backtest["competition"].eq("UCL")]
     bt_known = bt_ucl.dropna(subset=["home_goals", "away_goals"])

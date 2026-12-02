@@ -167,7 +167,7 @@ kekuatan antarliga; seluruh laga UCL 2026/27 belum dimainkan, sehingga prediksi
 bersifat pra-turnamen. Lima klub (LASK, Sabah, Shakhtar Donetsk, Slovan
 Bratislava, Viking) tidak punya data domestik maupun histori UCL, jadi
 ratingnya tetap di nilai awal 1 dan sangat tidak pasti. Dataset dibangun ulang
-dengan `build_dataset.py` dari file di folder `data/`.
+dengan `build_dataset.py` dari file di subfolder `data/` (Liga Domestik, UCL).
         """
     )
     note(
