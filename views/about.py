@@ -33,19 +33,14 @@ LECTURER_INFO: dict[str, str] = {
         "dan interpretasi hasil agar sesuai dengan prinsip probabilitas dan statistika."
     ),
     "department": "Program Studi Teknik Informatika · Fakultas Ilmu Komputer",
-    "photo": "",
+    "photo": "pembimbing.png",
 }
 
 DEVELOPERS: tuple[dict[str, str], ...] = (
     {
         "name": "Febriansyah Nugraha",
-        "id_label": "TIM INTI · 01",
-        "role": "Simulasi & Pemodelan Statistik",
-        "description": (
-            "Mengembangkan model kekuatan serangan dan pertahanan tim serta "
-            "simulasi Monte Carlo. Mengolah performa terkini tim dan memeriksa "
-            "konsistensi data pertandingan sebagai dasar perhitungan."
-        ),
+        "id_label": "Developer",
+        "role": "Analisis & Pemodelan Statistik",
         "cohort": "Probabilitas & Statistika",
         "modules": "core/ratings.py · core/simulate.py · core/pipeline.py",
         "accent": "#FFB800",
@@ -55,13 +50,8 @@ DEVELOPERS: tuple[dict[str, str], ...] = (
     },
     {
         "name": "Ilyassa Putra",
-        "id_label": "TIM INTI · 02",
-        "role": "Desain Antarmuka & Pengalaman Pengguna",
-        "description": (
-            "Merancang tampilan bertema Liga Champions dengan navigasi yang "
-            "mudah digunakan. Mengembangkan tabel, kartu kandidat juara, dan "
-            "pengaturan simulasi agar informasi lebih mudah dipahami."
-        ),
+        "id_label": "Developer",
+        "role": "Simulasi & Pemodelan Statistik",
         "cohort": "Probabilitas & Statistika",
         "modules": "views/dashboard.py · views/tabel.py · views/simulator.py · ui/",
         "accent": "#E09E00",
@@ -71,13 +61,8 @@ DEVELOPERS: tuple[dict[str, str], ...] = (
     },
     {
         "name": "Raden Hamizan Rizky Kusuma",
-        "id_label": "TIM INTI · 03",
+        "id_label": "Developer",
         "role": "Analisis & Validasi Model",
-        "description": (
-            "Mengembangkan analisis pertemuan antartim dan mengevaluasi hasil "
-            "simulasi melalui hukum bilangan besar, uji chi-square, dan skor Brier. "
-            "Menyusun dokumentasi metode agar proses perhitungan mudah diikuti."
-        ),
         "cohort": "Probabilitas & Statistika",
         "modules": "views/head_to_head.py · views/statistik.py · views/metodologi.py · core/stats.py",
         "accent": "#C68A00",
@@ -260,7 +245,7 @@ def about_cards_html(
             '<div class="ucl-ab-dev-card">'
             '<div class="ucl-ab-dev-head">'
             f"{_avatar_html(name, badge_letters, photo=dev.get('photo'), is_lecturer=False)}"
-            '<span class="ucl-ab-dev-id">Tim Inti</span>'
+            f'<span class="ucl-ab-dev-id">{escape(dev.get("id_label", "Developer"))}</span>'
             "</div>"
             f'<h3 class="ucl-ab-dev-name">{escape(name)}</h3>'
             '<div class="ucl-ab-role-wrap">'

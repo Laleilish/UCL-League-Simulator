@@ -120,8 +120,8 @@ def test_about_page_contains_developers_and_lecturer():
     assert html.index("Mahasiswa Pengembang") < html.index("Dosen Pengampu")
     assert "\n    " not in html
     assert html.count('<div class="ucl-ab-dev-photo"><img') == 3
-    assert html.count('src="data:image/png;base64,') == 3
-    assert '<div class="ucl-ab-lec-photo" aria-hidden="true"><svg' in html
+    assert html.count('src="data:image/png;base64,') == 4
+    assert '<div class="ucl-ab-lec-photo"><img' in html
 
 
 def test_about_page_falls_back_to_svg_when_photo_missing():

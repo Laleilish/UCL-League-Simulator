@@ -1262,18 +1262,16 @@ table.ucl-table td.is-muted { color: var(--muted); font-weight: 600; }
   flex: 0 0 152px;
   width: 152px;
   height: 164px;
-  border-radius: 16px;
+  background: transparent;
   overflow: hidden;
-  border: 1px solid rgba(26, 20, 0, 0.12);
-  box-shadow: 0 8px 20px rgba(26, 20, 0, 0.10);
 }
 .ucl-ab-lec-photo svg,
 .ucl-ab-lec-photo img {
   width: 100%;
   height: 100%;
   display: block;
-  object-fit: cover;
-  object-position: center top;
+  object-fit: contain;
+  object-position: center bottom;
 }
 .ucl-ab-lec-body {
   flex: 1 1 0;
