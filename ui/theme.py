@@ -979,13 +979,15 @@ table.ucl-table td.is-muted { color: var(--muted); font-weight: 600; }
 .ucl-ab-dev-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.1rem;
+  gap: 1rem;
+  width: 100%;
 }
 .ucl-ab-dev-card {
-  background: var(--card);
-  border: 1px solid var(--line);
+  background: #FFFFFF;
+  border: 1px solid rgba(255, 184, 0, 0.08);
   border-radius: 18px;
-  padding: 1.35rem 1.35rem 1.15rem;
+  padding: 0.85rem 0.85rem 0.9rem;
+  overflow: hidden;
   box-shadow: 0 12px 28px rgba(26, 20, 0, 0.045);
   display: flex;
   flex-direction: column;
@@ -996,66 +998,58 @@ table.ucl-table td.is-muted { color: var(--muted); font-weight: 600; }
   box-shadow: 0 16px 34px rgba(26, 20, 0, 0.08);
 }
 .ucl-ab-dev-head {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 0.75rem;
+  position: relative;
 }
 .ucl-ab-dev-photo {
-  width: 64px;
-  height: 64px;
-  border-radius: 14px;
+  width: 100%;
+  height: clamp(190px, 18vw, 250px);
+  background: transparent;
   overflow: hidden;
-  flex: 0 0 64px;
-  border: 1px solid rgba(26, 20, 0, 0.10);
-  box-shadow: 0 4px 10px rgba(26, 20, 0, 0.07);
 }
 .ucl-ab-dev-photo svg,
 .ucl-ab-dev-photo img {
   width: 100%;
   height: 100%;
   display: block;
-  object-fit: cover;
-  object-position: center top;
+  object-fit: contain;
+  object-position: center bottom;
 }
 .ucl-ab-dev-id {
-  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  position: absolute;
+  top: 0.15rem;
+  left: 0.15rem;
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  background: #FFEDB5;
   font-size: 0.73rem;
-  font-weight: 600;
-  color: var(--muted);
-  letter-spacing: 0.03em;
-  margin-top: 2px;
+  font-weight: 700;
+  color: var(--ink);
 }
 .ucl-ab-dev-name {
-  margin: 0.95rem 0 0.4rem !important;
+  margin: 0.75rem 0 0.5rem !important;
+  text-align: center;
   font-size: 1.12rem !important;
   font-weight: 800 !important;
   color: var(--ink) !important;
   line-height: 1.22;
 }
 .ucl-ab-role-wrap {
-  margin-bottom: 0.75rem;
+  margin-bottom: 1rem;
+  text-align: center;
 }
 .ucl-ab-role-pill {
   display: inline-block;
-  padding: 0.2rem 0.65rem;
+  padding: 0.45rem 0.9rem;
   border-radius: 999px;
-  background: rgba(255, 184, 0, 0.18);
-  border: 1px solid rgba(224, 158, 0, 0.32);
-  color: #7A5200;
-  font-size: 0.71rem;
-  font-weight: 700;
-}
-.ucl-ab-dev-desc {
-  margin: 0 0 1.15rem;
-  font-size: 0.81rem;
-  line-height: 1.6;
-  color: var(--muted);
-  flex: 1 1 auto;
+  background: #FFEDB5;
+  color: var(--ink);
+  font-size: 0.8rem;
+  font-weight: 500;
+  line-height: 1.4;
 }
 .ucl-ab-dev-foot {
-  border-top: 1px solid #EFE9D8;
-  padding-top: 0.8rem;
+  margin-top: auto;
+  padding-top: 0.25rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -1063,7 +1057,7 @@ table.ucl-table td.is-muted { color: var(--muted); font-weight: 600; }
 }
 .ucl-ab-cohort {
   font-size: 0.74rem;
-  font-weight: 600;
+  font-weight: 400;
   color: var(--muted);
 }
 .ucl-ab-icon-group {
@@ -1078,9 +1072,9 @@ table.ucl-table td.is-muted { color: var(--muted); font-weight: 600; }
   width: 30px;
   height: 30px;
   border-radius: 8px;
-  border: 1px solid var(--line);
-  background: #FAF7EE;
-  color: var(--muted);
+  border: 1px solid #F6E7B9;
+  background: #FFFCF3;
+  color: var(--ink);
   transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
 }
 .ucl-ab-icon-btn:hover {
@@ -1207,6 +1201,18 @@ table.ucl-table td.is-muted { color: var(--muted); font-weight: 600; }
   border: 1px solid var(--ink);
   color: var(--ucl-yellow);
 }
+.ucl-ab-wrap a.ucl-ab-icon-btn,
+.ucl-ab-wrap a.ucl-ab-btn-light {
+  color: var(--ink) !important;
+  text-decoration: none !important;
+}
+.ucl-ab-wrap a.ucl-ab-btn-dark {
+  color: var(--ucl-yellow) !important;
+  text-decoration: none !important;
+}
+.ucl-ab-wrap a.ucl-ab-icon-btn:hover {
+  color: var(--ucl-yellow) !important;
+}
 
 /* TEKNOLOGI & LISENSI BANNER */
 .ucl-ab-tech-bar {
@@ -1235,9 +1241,11 @@ table.ucl-table td.is-muted { color: var(--muted); font-weight: 600; }
 }
 
 @media (max-width: 980px) {
-  .ucl-ab-dev-grid { grid-template-columns: 1fr; }
+  .ucl-ab-dev-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 720px) {
+  .ucl-ab-dev-grid { grid-template-columns: 1fr; }
+  .ucl-ab-dev-photo { height: 230px; }
   .ucl-ab-lec-card {
     flex-direction: column;
     align-items: flex-start;
@@ -1250,7 +1258,7 @@ table.ucl-table td.is-muted { color: var(--muted); font-weight: 600; }
     flex-basis: auto;
   }
   .ucl-ab-lec-name { font-size: 1.24rem !important; }
-  .ucl-ab-dev-card { padding: 1.1rem 1.1rem 1rem; }
+  .ucl-ab-dev-card { padding: 0.85rem 0.85rem 0.9rem; }
   .ucl-ab-tech-bar { padding: 1.05rem 1.1rem; }
 }
 
