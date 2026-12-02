@@ -30,6 +30,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
+from core.aliases import TEAM_ALIASES as ALIASES, canonicalize_series
 from core.pipeline import dataset_summary, validate_matches
 from generate_sample_data import balance_home_games, circle_rounds
 
@@ -61,41 +62,6 @@ LEAGUE_FILES: dict[str, str] = {
     "SC0": "Scottish Premiership 2026-2027.csv",
 }
 
-# One spelling per club across the domestic files, the UCL history, and the
-# 2026/27 participant list.
-ALIASES: dict[str, str] = {
-    "AEK": "AEK Athens",
-    "Ath Madrid": "Atletico Madrid",
-    "Ath Bilbao": "Athletic Club",
-    "Atleti": "Atletico Madrid",
-    "Atlético de Madrid": "Atletico Madrid",
-    "B. Dortmund": "Borussia Dortmund",
-    "Bayern München": "Bayern Munich",
-    "Betis": "Real Betis",
-    "Bodø/Glimt": "Bodo/Glimt",
-    "Copenhagen": "FC Copenhagen",
-    "Dortmund": "Borussia Dortmund",
-    "Ein Frankfurt": "Eintracht Frankfurt",
-    "Fenerbahçe": "Fenerbahce",
-    "Frankfurt": "Eintracht Frankfurt",
-    "Leipzig": "RB Leipzig",
-    "Leverkusen": "Bayer Leverkusen",
-    "Man City": "Manchester City",
-    "Man United": "Manchester United",
-    "Newcastle": "Newcastle United",
-    "Nott'm Forest": "Nottingham Forest",
-    "Olympiakos": "Olympiacos",
-    "Paris": "Paris Saint-Germain",
-    "Paris SG": "Paris Saint-Germain",
-    "PSV Eindhoven": "PSV",
-    "Sp Braga": "Braga",
-    "Sp Lisbon": "Sporting CP",
-    "St. Gilloise": "Union Saint-Gilloise",
-    "Stuttgart": "VfB Stuttgart",
-    "Tottenham": "Tottenham Hotspur",
-    "Union SG": "Union Saint-Gilloise",
-}
-
 UCL_HISTORY = "UCL 2025/26"
 DOMESTIC_DIR = "Liga Domestik 2026-2027"
 UCL_DIR = "UCL"
@@ -120,7 +86,7 @@ OUTPUT_COLUMNS = ["date", "home", "away", "home_goals", "away_goals", "competiti
 
 
 def _names(series: pd.Series) -> pd.Series:
-    return series.astype("string").str.strip().replace(ALIASES)
+    return canonicalize_series(series)
 
 
 def load_league(path: Path, competition: str) -> pd.DataFrame:

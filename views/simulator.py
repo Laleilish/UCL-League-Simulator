@@ -129,8 +129,33 @@ def _settings_form(settings: Settings) -> None:
                 value=int(settings.shrinkage),
                 help=(
                     "Semakin besar, rating tim dengan sedikit laga makin ditarik "
-                    "ke nilai rata-rata 1."
+                    "ke nilai prior."
                 ),
+            )
+            use_uefa_priors = st.checkbox(
+                "Gunakan prior koefisien UEFA",
+                value=bool(settings.use_uefa_priors),
+                help=(
+                    "Mengalibrasi level liga (UEFA Association) dan rekam jejak Eropa "
+                    "(UEFA Club Coefficient) agar dominasi liga lokal tidak mengalahkan "
+                    "tim dari liga yang lebih kompetitif."
+                ),
+            )
+            uefa_assoc_strength = st.slider(
+                "Bobot koefisien liga UEFA",
+                min_value=0.0,
+                max_value=1.2,
+                step=0.05,
+                value=float(settings.uefa_assoc_strength),
+                help="Seberapa kuat perbedaan level liga UEFA memengaruhi prior rating.",
+            )
+            uefa_club_strength = st.slider(
+                "Bobot koefisien klub UEFA",
+                min_value=0.0,
+                max_value=1.2,
+                step=0.05,
+                value=float(settings.uefa_club_strength),
+                help="Seberapa kuat koefisien 5 musim klub UEFA memengaruhi prior rating.",
             )
 
         submitted = st.form_submit_button(
@@ -147,6 +172,9 @@ def _settings_form(settings: Settings) -> None:
                 shrinkage=float(shrinkage),
                 home_advantage_mode=str(home_mode),
                 home_advantage=float(manual_home),
+                use_uefa_priors=bool(use_uefa_priors),
+                uefa_assoc_strength=float(uefa_assoc_strength),
+                uefa_club_strength=float(uefa_club_strength),
             )
         except ValueError as exc:
             st.error(str(exc))
@@ -260,6 +288,12 @@ semua baris. Gol diisi keduanya atau dikosongkan keduanya.
                 f"half-life {int(model.settings.half_life_days)} hari",
                 f"bobot domestik {number(model.settings.domestic_weight, 2)}",
                 f"shrinkage {model.settings.shrinkage:g}",
+                (
+                    f"prior UEFA ({number(model.settings.uefa_assoc_strength, 2)} / "
+                    f"{number(model.settings.uefa_club_strength, 2)})"
+                    if model.settings.use_uefa_priors
+                    else "prior UEFA nonaktif"
+                ),
                 f"home advantage ×{number(model.ratings.home_advantage, 3)}",
             ]
         )
@@ -294,7 +328,8 @@ semua baris. Gol diisi keduanya atau dikosongkan keduanya.
             st.caption(
                 "Diurutkan dari rasio kekuatan bersih (Serang ÷ Bertahan). "
                 "Nilai bertahan lebih besar berarti pertahanan lebih lemah. "
-                "Rating di-shrink ke 1 agar tim dengan sedikit laga tidak ekstrem."
+                "Rating di-shrink ke prior koefisien UEFA (asosiasi + klub) agar "
+                "dominasi liga lokal dan tim dengan sedikit laga tetap terkalibrasi."
             )
 
     if model is not None and model.n_sims >= 50_000:

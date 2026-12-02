@@ -10,6 +10,7 @@ from typing import IO
 
 import pandas as pd
 
+from core.aliases import canonicalize_series
 from core.ratings import RatingConfig, Ratings, estimate_ratings
 from core.simulate import SimulationResult, simulate_season
 from core.stats import probability_table
@@ -33,6 +34,9 @@ class Settings:
     shrinkage: float = 6.0
     home_advantage_mode: str = "auto"
     home_advantage: float = 1.12
+    use_uefa_priors: bool = True
+    uefa_assoc_strength: float = 0.60
+    uefa_club_strength: float = 0.45
 
     def __post_init__(self) -> None:
         if not 1 <= self.n_sims <= 200_000:
@@ -49,6 +53,10 @@ class Settings:
             raise ValueError("Mode home advantage harus 'auto' atau 'manual'")
         if not 0.5 <= self.home_advantage <= 2.5:
             raise ValueError("Home advantage manual harus antara 0,5 dan 2,5")
+        if not 0.0 <= self.uefa_assoc_strength <= 2.0:
+            raise ValueError("Bobot koefisien liga UEFA harus antara 0,0 dan 2,0")
+        if not 0.0 <= self.uefa_club_strength <= 2.0:
+            raise ValueError("Bobot koefisien klub UEFA harus antara 0,0 dan 2,0")
 
     def rating_config(self) -> RatingConfig:
         return RatingConfig(
@@ -58,6 +66,9 @@ class Settings:
             home_advantage=(
                 self.home_advantage if self.home_advantage_mode == "manual" else None
             ),
+            use_uefa_priors=self.use_uefa_priors,
+            uefa_assoc_strength=self.uefa_assoc_strength,
+            uefa_club_strength=self.uefa_club_strength,
         )
 
 
@@ -126,8 +137,8 @@ def validate_matches(matches: pd.DataFrame) -> pd.DataFrame:
 
     frame = frame[list(REQUIRED_COLUMNS)]
 
-    frame["home"] = frame["home"].astype("string").str.strip()
-    frame["away"] = frame["away"].astype("string").str.strip()
+    frame["home"] = canonicalize_series(frame["home"])
+    frame["away"] = canonicalize_series(frame["away"])
     frame["competition"] = frame["competition"].astype("string").str.strip()
     frame["date"] = pd.to_datetime(frame["date"], errors="coerce")
 

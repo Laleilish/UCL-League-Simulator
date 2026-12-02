@@ -18,6 +18,8 @@ from datetime import date
 import numpy as np
 import pandas as pd
 
+from core.uefa import compute_uefa_priors
+
 REQUIRED_COLUMNS = ("date", "home", "away", "home_goals", "away_goals", "competition")
 
 
@@ -30,6 +32,9 @@ class RatingConfig:
     tolerance: float = 1e-7
     home_advantage: float | None = None
     reference_date: date | None = None
+    use_uefa_priors: bool = True
+    uefa_assoc_strength: float = 0.60
+    uefa_club_strength: float = 0.45
 
     def __post_init__(self) -> None:
         if self.half_life_days <= 0:
@@ -38,6 +43,10 @@ class RatingConfig:
             raise ValueError("domestic_weight harus lebih besar dari 0")
         if self.shrinkage < 0:
             raise ValueError("shrinkage tidak boleh negatif")
+        if not 0.0 <= self.uefa_assoc_strength <= 2.0:
+            raise ValueError("uefa_assoc_strength harus antara 0,0 dan 2,0")
+        if not 0.0 <= self.uefa_club_strength <= 2.0:
+            raise ValueError("uefa_club_strength harus antara 0,0 dan 2,0")
 
 
 @dataclass
@@ -110,6 +119,7 @@ def estimate_ratings(
     matches: pd.DataFrame,
     teams: list[str] | tuple[str, ...] | None = None,
     config: RatingConfig | None = None,
+    prior_strength: dict[str, float] | None = None,
 ) -> Ratings:
     """Fit attack, defence, mu, and home advantage from played matches."""
     config = config or RatingConfig()
@@ -141,9 +151,27 @@ def estimate_ratings(
     if not np.isfinite(weights).all() or weights.sum() <= 0:
         raise ValueError("Bobot laga tidak valid; periksa tanggal dan competition")
 
+    if prior_strength is not None:
+        priors = prior_strength
+    elif config.use_uefa_priors:
+        priors = compute_uefa_priors(
+            matches,
+            teams,
+            reference_date=reference_date,
+            assoc_strength=config.uefa_assoc_strength,
+            club_strength=config.uefa_club_strength,
+        )
+    else:
+        priors = {}
+
     n_teams = len(teams)
-    attack = np.ones(n_teams)
-    defence = np.ones(n_teams)
+    prior_attack = np.array(
+        [np.sqrt(max(float(priors.get(team, 1.0)), 1e-6)) for team in teams],
+        dtype=float,
+    )
+    prior_defence = 1.0 / prior_attack
+    attack = prior_attack.copy()
+    defence = prior_defence.copy()
     total_goals = float(np.sum(weights * (home_goals + away_goals)))
     mu = max(total_goals / float(np.sum(weights) * 2.0), 0.2)
     fixed_home = config.home_advantage
@@ -186,11 +214,15 @@ def estimate_ratings(
             minlength=n_teams,
         )
 
-        new_attack = (scored + shrinkage) / (scored_exposure + shrinkage)
-        new_defence = (conceded + shrinkage) / (conceded_exposure + shrinkage)
+        new_attack = (scored + shrinkage * prior_attack) / np.maximum(
+            scored_exposure + shrinkage, 1e-9
+        )
+        new_defence = (conceded + shrinkage * prior_defence) / np.maximum(
+            conceded_exposure + shrinkage, 1e-9
+        )
 
-        new_attack = np.where(team_weight > 0, new_attack, 1.0)
-        new_defence = np.where(team_weight > 0, new_defence, 1.0)
+        new_attack = np.where(team_weight > 0, new_attack, prior_attack)
+        new_defence = np.where(team_weight > 0, new_defence, prior_defence)
         new_attack /= float(np.average(new_attack, weights=denominator_weight))
         new_defence /= float(np.average(new_defence, weights=denominator_weight))
 

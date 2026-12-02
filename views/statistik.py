@@ -300,11 +300,13 @@ def _backtest_tab(model: ModelRun) -> None:
 
     render_backtest_table(bt.table)
     note(
-        "Tanpa kebocoran data: skor MD6–MD8 dan laga domestik setelah cut-off "
-        "tidak dipakai saat mengestimasi rating. Klasemen aktual memakai urutan "
-        "poin, selisih gol, lalu gol dicetak (aproksimasi tiebreak UEFA). Enam klub "
-        "(Bodø/Glimt, Copenhagen, Kairat, Pafos, Qarabağ, Slavia Praha) tidak punya "
-        "data domestik sehingga ratingnya hanya bertumpu pada UCL MD1–MD5 dan shrinkage."
+        "Tanpa kebocoran data: skor MD6–MD8, laga domestik setelah cut-off, "
+        "koefisien asosiasi musim 2025/26, serta snapshot koefisien klub 2026/27 "
+        "tidak dipakai saat backtest (hanya koefisien asosiasi 2021/22–2024/25 "
+        "yang aktif). Klasemen aktual memakai urutan poin, selisih gol, lalu gol "
+        "dicetak (aproksimasi tiebreak UEFA). Enam klub (Bodø/Glimt, Copenhagen, "
+        "Kairat, Pafos, Qarabağ, Slavia Praha) tidak punya data domestik sehingga "
+        "ratingnya bertumpu pada UCL MD1–MD5 dan prior asosiasi."
     )
 
 

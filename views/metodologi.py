@@ -57,16 +57,20 @@ yang dibangkitkan dari distribusi Poisson.
             r"\begin{cases} 1 & \text{UCL} \\ w_{dom} & \text{liga domestik} \end{cases}"
         )
         st.markdown(
-            "Shrinkage ke nilai 1 menjaga rating tetap stabil ketika sebuah tim "
-            "hanya punya sedikit laga:"
+            "Shrinkage Bayesian menarik rating ke prior koefisien UEFA (asosiasi "
+            "liga & rekam jejak klub) sehingga dominasi liga lokal dan tim "
+            "dengan sedikit laga tetap terkalibrasi:"
         )
         st.latex(
-            r"\hat{a}_i = \frac{\sum_j w_j g_{ij} + k}"
-            r"{\sum_j w_j \lambda_{ij} + k}"
+            r"\hat{a}_i = \frac{\sum_j w_j g_{ij} + k \, a_{0,i}}"
+            r"{\sum_j w_j (\lambda_{ij}/a_i) + k}, \quad "
+            r"a_{0,i} = \sqrt{s_i}, \quad d_{0,i} = \frac{1}{\sqrt{s_i}}"
         )
         st.markdown(
-            "Rumus yang sama dipakai untuk $\\hat{d}_i$. Nilai $k$ adalah "
-            "kekuatan shrinkage yang dapat diatur di halaman Simulator."
+            "Rumus yang sama dipakai untuk $\\hat{d}_i$ dengan target $d_{0,i}$. "
+            "Prior $s_i$ menggabungkan **UEFA Association Coefficient** (level "
+            "kompetisi liga) dan **UEFA Club Coefficient** (rekam jejak Eropa "
+            "5 musim). Nilai $k$ dan bobot prior dapat diatur di halaman Simulator."
         )
 
     st.subheader("Alur simulasi Monte Carlo")
@@ -143,8 +147,11 @@ yang dibangkitkan dari distribusi Poisson.
     st.markdown(
         """
 - Tidak ada data cedera, skorsing, transfer, rotasi pemain, atau motivasi.
-- Kekuatan antarliga hanya dihubungkan oleh laga UCL, sehingga tim dengan
-  sedikit laga UCL memiliki rating yang lebih tidak pasti.
+- Kekuatan antarliga dihubungkan oleh histori laga UCL serta dikalibrasi oleh
+  prior Bayesian dari koefisien asosiasi dan koefisien klub UEFA; pada
+  backtest 2025/26, hanya koefisien asosiasi pra-2025/26 (2021/22–2024/25)
+  yang dipakai dan snapshot koefisien klub 2026/27 dinonaktifkan agar bebas
+  kebocoran data.
 - Asumsi Poisson tidak selalu cocok untuk sepak bola; uji Chi-square
   ditampilkan agar penyimpangan terlihat.
 - Brier score bersifat **in-sample**, jadi cenderung optimistis. Backtest
@@ -161,13 +168,16 @@ Simulasi memakai `numpy.random.default_rng(seed)`. Seed dan parameter yang sama
 menghasilkan tabel identik. Data dibaca dari CSV dengan kolom `date`, `home`,
 `away`, `home_goals`, `away_goals`, dan `competition`; dataset harus memuat
 tepat 36 tim UCL. Dataset bawaan menggabungkan 11 liga domestik 2026/27
-(1.221 laga), **189 laga UCL 2025/26** sebagai histori rating, dan **144 jadwal
-UCL 2026/27** untuk 36 klub baru. Hasil UCL 2025/26 dipakai untuk menghubungkan
-kekuatan antarliga; seluruh laga UCL 2026/27 belum dimainkan, sehingga prediksi
-bersifat pra-turnamen. Lima klub (LASK, Sabah, Shakhtar Donetsk, Slovan
-Bratislava, Viking) tidak punya data domestik maupun histori UCL, jadi
-ratingnya tetap di nilai awal 1 dan sangat tidak pasti. Dataset dibangun ulang
-dengan `build_dataset.py` dari file di subfolder `data/` (Liga Domestik, UCL).
+(1.221 laga), **189 laga UCL 2025/26** sebagai histori rating, **144 jadwal
+UCL 2026/27** untuk 36 klub baru, serta dua tabel **koefisien UEFA**
+(`data/UEFA/uefa_association_coefficients_2025_26.csv` dan
+`data/UEFA/uefa_club_coefficients_2026_27.csv`). Hasil UCL 2025/26 dan
+koefisien UEFA dipakai untuk mengkalibrasi kekuatan antarliga; seluruh laga
+UCL 2026/27 belum dimainkan, sehingga prediksi bersifat pra-turnamen. Lima klub
+(LASK, Sabah, Shakhtar Donetsk, Slovan Bratislava, Viking) tidak punya data
+domestik maupun histori UCL, sehingga ratingnya mengandalkan prior koefisien
+UEFA. Dataset dibangun ulang dengan `build_dataset.py` dari file di subfolder
+`data/` (Liga Domestik, UCL).
         """
     )
     note(

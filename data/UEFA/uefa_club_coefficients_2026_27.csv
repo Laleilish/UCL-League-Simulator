@@ -1,0 +1,37 @@
+uefa_rank,team_name,club_name_uefa,country_code,coefficient_2022_23,coefficient_2023_24,coefficient_2024_25,coefficient_2025_26,coefficient_2026_27,five_season_coefficient,snapshot_date,source_type
+1,Bayern Munich,Bayern München,GER,27.0,28.0,27.25,39.25,12.0,133.5,2026-11-26,UEFA live club coefficient ranking snapshot
+2,Arsenal,Arsenal,ENG,17.0,22.0,36.0,44.0,14.0,133.0,2026-11-26,UEFA live club coefficient ranking snapshot
+3,Real Madrid,Real Madrid,ESP,29.0,34.0,24.5,27.0,16.0,130.5,2026-11-26,UEFA live club coefficient ranking snapshot
+4,Paris Saint-Germain,Paris,FRA,19.0,23.0,33.5,37.5,15.0,128.0,2026-11-26,UEFA live club coefficient ranking snapshot
+5,Inter,Inter,ITA,29.0,20.0,40.25,19.75,12.0,121.0,2026-11-26,UEFA live club coefficient ranking snapshot
+6,Barcelona,Barcelona,ESP,9.0,23.0,36.25,30.0,14.0,112.25,2026-11-26,UEFA live club coefficient ranking snapshot
+7,Manchester City,Man City,ENG,33.0,28.0,14.75,22.75,13.0,111.5,2026-11-26,UEFA live club coefficient ranking snapshot
+8,Liverpool,Liverpool,ENG,19.0,20.0,29.5,28.5,14.0,111.0,2026-11-26,UEFA live club coefficient ranking snapshot
+9,Borussia Dortmund,B. Dortmund,GER,18.0,29.0,27.75,16.0,13.0,103.75,2026-11-26,UEFA live club coefficient ranking snapshot
+11,Atletico Madrid,Atleti,ESP,8.0,24.0,26.5,27.25,11.0,96.75,2026-11-26,UEFA live club coefficient ranking snapshot
+12,Aston Villa,Aston Villa,ENG,0.0,17.0,30.25,35.75,12.0,95.0,2026-11-26,UEFA live club coefficient ranking snapshot
+13,Roma,Roma,ITA,22.0,21.0,14.5,17.25,10.0,84.75,2026-11-26,UEFA live club coefficient ranking snapshot
+14,Sporting CP,Sporting CP,POR,14.0,12.0,14.5,27.5,13.0,81.0,2026-11-26,UEFA live club coefficient ranking snapshot
+15,Porto,Porto,POR,18.0,19.0,9.75,24.0,10.0,80.75,2026-11-26,UEFA live club coefficient ranking snapshot
+16,Club Brugge,Club Brugge,BEL,17.0,21.0,15.75,14.5,12.0,80.25,2026-11-26,UEFA live club coefficient ranking snapshot
+18,Real Betis,Real Betis,ESP,16.0,6.0,19.25,22.25,14.0,77.5,2026-11-26,UEFA live club coefficient ranking snapshot
+23,PSV,PSV,NED,11.0,17.0,21.25,12.0,9.0,70.25,2026-11-26,UEFA live club coefficient ranking snapshot
+24,Manchester United,Man Utd,ENG,19.0,7.0,32.5,0.0,11.0,69.5,2026-11-26,UEFA live club coefficient ranking snapshot
+25,Fenerbahce,Fenerbahçe,TUR,17.0,14.0,11.25,10.5,12.0,64.75,2026-11-26,UEFA live club coefficient ranking snapshot
+26,Napoli,Napoli,ITA,25.0,17.0,0.0,12.0,9.0,63.0,2026-11-26,UEFA live club coefficient ranking snapshot
+31,Lille,Lille,FRA,0.0,17.0,24.0,10.75,9.0,60.75,2026-11-26,UEFA live club coefficient ranking snapshot
+32,Bodo/Glimt,Bodø/Glimt,NOR,3.0,8.0,21.0,17.0,11.0,60.0,2026-11-26,UEFA live club coefficient ranking snapshot
+33,Shakhtar Donetsk,Shakhtar,UKR,11.0,10.0,11.0,18.25,9.0,59.25,2026-11-26,UEFA live club coefficient ranking snapshot
+37,Feyenoord,Feyenoord,NED,17.0,8.0,18.0,4.0,8.0,55.0,2026-11-26,UEFA live club coefficient ranking snapshot
+39,RB Leipzig,Leipzig,GER,18.0,18.0,8.0,0.0,10.0,54.0,2026-11-26,UEFA live club coefficient ranking snapshot
+44,Galatasaray,Galatasaray,TUR,0.0,8.0,12.75,17.75,12.0,50.5,2026-11-26,UEFA live club coefficient ranking snapshot
+49,Villarreal,Villarreal,ESP,12.0,16.0,0.0,7.0,10.0,45.0,2026-11-26,UEFA live club coefficient ranking snapshot
+56,Slavia Praha,Slavia Praha,CZE,6.0,15.0,4.0,9.0,7.0,41.0,2026-11-26,UEFA live club coefficient ranking snapshot
+58,VfB Stuttgart,Stuttgart,GER,0.0,0.0,13.0,14.5,11.0,38.5,2026-11-26,UEFA live club coefficient ranking snapshot
+62,Slovan Bratislava,S. Bratislava,SVK,12.0,8.0,6.0,4.0,6.0,36.0,2026-11-26,UEFA live club coefficient ranking snapshot
+70,AEK Athens,AEK Athens,GRE,0.0,3.0,2.0,17.5,8.0,30.5,2026-11-26,UEFA live club coefficient ranking snapshot
+99,Lens,Lens,FRA,0.0,10.0,2.5,0.0,8.0,20.5,2026-11-26,UEFA live club coefficient ranking snapshot
+105,Como,Como,ITA,0.0,0.0,0.0,0.0,14.0,18.689,2026-11-26,UEFA live club coefficient ranking snapshot
+123,LASK,LASK,AUT,0.0,3.0,3.0,0.0,10.0,16.0,2026-11-26,UEFA live club coefficient ranking snapshot
+137,Sabah,Sabah,AZE,0.0,2.0,2.0,2.0,8.0,14.0,2026-11-26,UEFA live club coefficient ranking snapshot
+140,Viking,Viking,NOR,2.5,0.0,0.0,2.0,9.0,13.5,2026-11-26,UEFA live club coefficient ranking snapshot

@@ -287,8 +287,8 @@ def backtest_table_html(table: pd.DataFrame) -> str:
         '<th class="col-num">Poin prediksi</th>'
         '<th class="col-ci">Selisih</th>'
         '<th class="col-num">Posisi prediksi</th>'
-        '<th class="col-bar">P(Top 8)</th>'
         '<th class="col-bar">P(Top 24)</th>'
+        '<th class="col-bar">P(Top 8)</th>'
         "</tr></thead>"
     )
 
@@ -326,8 +326,8 @@ def backtest_table_html(table: pd.DataFrame) -> str:
             f'<td class="col-num is-muted">{number(predicted, 1)}</td>'
             f'<td class="col-ci"><span class="{delta_cls}">{delta_text}</span></td>'
             f'<td class="col-num is-muted">{number(float(row["avg_position"]), 1)}</td>'
-            f'<td class="col-bar">{_hit_cell(float(row["pred_top8"]), bool(row["actual_top8"]), "ink")}</td>'
             f'<td class="col-bar">{_hit_cell(float(row["pred_top24"]), bool(row["actual_top24"]), "green")}</td>'
+            f'<td class="col-bar">{_hit_cell(float(row["pred_top8"]), bool(row["actual_top8"]), "ink")}</td>'
             "</tr>"
         )
 
