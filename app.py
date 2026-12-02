@@ -4,7 +4,8 @@ from __future__ import annotations
 
 import streamlit as st
 
-from core.pipeline import DataValidationError
+from core.pipeline import DataValidationError, ModelRun
+from ui.components import render_footer
 from ui.navbar import render_navbar
 from ui.state import get_model, init_state
 from ui.theme import configure_page, inject_css
@@ -27,15 +28,8 @@ def _render_error(error: Exception | None) -> None:
     )
 
 
-def _footer() -> None:
-    st.markdown(
-        '<div class="ucl-note" style="margin-top:2.4rem">'
-        "SiKupingBesar · proyek Probabilitas dan Statistika · "
-        "data domestik 2026/27 + histori UCL 2025/26 · "
-        "angka adalah peluang, bukan jaminan."
-        "</div>",
-        unsafe_allow_html=True,
-    )
+def _footer(model: ModelRun | None) -> None:
+    render_footer(model.latest_played if model is not None else None)
 
 
 def main() -> None:
@@ -66,7 +60,7 @@ def main() -> None:
         else:
             dashboard.render(model)
 
-        _footer()
+        _footer(model)
 
 
 if __name__ == "__main__":

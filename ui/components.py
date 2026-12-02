@@ -8,7 +8,7 @@ from pathlib import Path
 
 import streamlit as st
 
-from ui.logos import team_badge_html
+from ui.logos import app_mark_data_uri, team_badge_html
 
 TEMPLATE_DIR = Path(__file__).parent / "templates"
 
@@ -188,3 +188,102 @@ def matchup_banner(team_a: str, team_b: str, venue_label: str) -> None:
         "</div>",
         unsafe_allow_html=True,
     )
+
+
+def footer_html(latest_played: date | datetime | None = None) -> str:
+    """Build the application footer with data sources and statistical formula credits."""
+    mark_uri = app_mark_data_uri()
+    mark_html = (
+        f'<img class="ucl-footer-mark" src="{mark_uri}" alt="" aria-hidden="true" width="44" height="44" />'
+        if mark_uri
+        else ""
+    )
+    date_html = (
+        f'<span class="ucl-footer-date">Data terakhir: {escape(format_date_id(latest_played))}</span>'
+        if latest_played is not None
+        else ""
+    )
+    return (
+        '<footer class="ucl-footer" aria-label="Informasi aplikasi dan kredit">'
+        '<div class="ucl-footer-top">'
+        '<div class="ucl-footer-brand">'
+        f"{mark_html}"
+        '<span class="ucl-footer-brand-text">'
+        "<strong>SiKupingBesar</strong>"
+        "<small>UCL League Simulator</small>"
+        "</span>"
+        "</div>"
+        '<div class="ucl-footer-intro">'
+        '<p class="ucl-footer-desc">'
+        "Proyek mata kuliah Probabilitas dan Statistika untuk simulasi peluang "
+        "Liga Champions UEFA format 36 tim dengan model Poisson dan Monte Carlo."
+        "</p>"
+        '<p class="ucl-footer-stack">'
+        "Dibangun dengan Python &middot; Streamlit &middot; NumPy &middot; SciPy "
+        "&middot; pandas &middot; Plotly"
+        "</p>"
+        "</div>"
+        "</div>"
+        '<div class="ucl-footer-grid">'
+        '<div class="ucl-footer-col">'
+        '<div class="ucl-footer-heading" role="heading" aria-level="2">Sumber Data</div>'
+        '<ul class="ucl-footer-list">'
+        "<li>"
+        '<a class="ucl-footer-item-title" href="https://www.football-data.co.uk/" '
+        'target="_blank" rel="noopener noreferrer">Football-Data.co.uk</a>'
+        '<span class="ucl-footer-item-desc">: 11 liga domestik Eropa 2026/27 &middot; 1.048 laga.</span>'
+        "</li>"
+        "<li>"
+        '<span class="ucl-footer-item-title">Histori UCL 2025/26</span>'
+        '<span class="ucl-footer-item-desc">: 189 laga league phase hingga final '
+        "<code>ucl_2025_26.csv</code>.</span>"
+        "</li>"
+        "<li>"
+        '<span class="ucl-footer-item-title">Peserta &amp; Jadwal UCL 2026/27</span>'
+        '<span class="ucl-footer-item-desc">: 36 klub, 144 proyeksi laga '
+        "<code>ucl_2026_27_teams.csv</code>.</span>"
+        "</li>"
+        "</ul>"
+        "</div>"
+        '<div class="ucl-footer-col">'
+        '<div class="ucl-footer-heading" role="heading" aria-level="2">Sumber Rumus &amp; Referensi</div>'
+        '<ul class="ucl-footer-list">'
+        "<li>"
+        '<span class="ucl-footer-item-title">Maher (1982)</span>'
+        '<span class="ucl-footer-item-desc">: model gol Poisson serang-bertahan dan home advantage.</span>'
+        "</li>"
+        "<li>"
+        '<span class="ucl-footer-item-title">Dixon &amp; Coles (1997)</span>'
+        '<span class="ucl-footer-item-desc">: peluruhan bobot waktu eksponensial untuk form tim.</span>'
+        "</li>"
+        "<li>"
+        '<span class="ucl-footer-item-title">Wilson (1927)</span>'
+        '<span class="ucl-footer-item-desc">: interval kepercayaan proporsi 95% (Wilson score).</span>'
+        "</li>"
+        "<li>"
+        '<span class="ucl-footer-item-title">Pearson (1900)</span>'
+        '<span class="ucl-footer-item-desc">: uji goodness-of-fit Chi-square distribusi Poisson.</span>'
+        "</li>"
+        "<li>"
+        '<span class="ucl-footer-item-title">Brier (1950)</span>'
+        '<span class="ucl-footer-item-desc">: evaluasi probabilitas multikelas Brier score 1X2.</span>'
+        "</li>"
+        "</ul>"
+        "</div>"
+        "</div>"
+        '<div class="ucl-footer-bottom">'
+        '<span class="ucl-footer-meta">'
+        "<span>Tim SiKupingBesar</span>"
+        '<span class="ucl-footer-sep" aria-hidden="true">&middot;</span>'
+        "<span>TA 2026/2027</span>"
+        f"{date_html}"
+        "</span>"
+        '<span class="ucl-footer-disclaimer">Angka adalah estimasi peluang simulasi, bukan jaminan hasil.</span>'
+        "</div>"
+        "</footer>"
+    )
+
+
+def render_footer(latest_played: date | datetime | None = None) -> None:
+    """Render the styled application footer."""
+    st.markdown(footer_html(latest_played), unsafe_allow_html=True)

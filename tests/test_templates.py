@@ -10,6 +10,7 @@ import ui.logos as logos
 
 from ui.components import (
     favorite_card,
+    footer_html,
     format_date_id,
     hero_html,
     initials,
@@ -157,3 +158,29 @@ def test_logo_data_uri_reloads_when_file_changes(tmp_path, monkeypatch):
     os.utime(badge, ns=(st.st_atime_ns, st.st_mtime_ns + 1_000_000))
     expected_v2 = "data:image/png;base64," + base64.b64encode(b"badge-v2").decode("ascii")
     assert logos.logo_data_uri("Arsenal") == expected_v2
+
+
+def test_footer_renders_data_and_formula_credits():
+    html_with_date = footer_html(latest_played=date(2026, 11, 25))
+    assert html_with_date.startswith('<footer class="ucl-footer"')
+    assert "\n    " not in html_with_date
+    assert "—" not in html_with_date
+
+    # Sumber data
+    assert "Football-Data.co.uk" in html_with_date
+    assert "https://www.football-data.co.uk/" in html_with_date
+    assert "ucl_2025_26.csv" in html_with_date
+    assert "ucl_2026_27_teams.csv" in html_with_date
+
+    # Sumber rumus & referensi
+    assert "Maher (1982)" in html_with_date
+    assert "Dixon &amp; Coles (1997)" in html_with_date
+    assert "Wilson (1927)" in html_with_date
+    assert "Pearson (1900)" in html_with_date
+    assert "Brier (1950)" in html_with_date
+
+    assert "Data terakhir: 25 Nov 2026" in html_with_date
+
+    html_without_date = footer_html(latest_played=None)
+    assert "Data terakhir:" not in html_without_date
+    assert "—" not in html_without_date
