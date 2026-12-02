@@ -876,8 +876,104 @@ table.ucl-table td.is-muted { color: var(--muted); font-weight: 600; }
 [data-testid="stAlert"] { border-radius: 14px; }
 
 .stSlider [data-baseweb="slider"] div[role="slider"] { background: var(--ink); }
-.stSelectbox [data-baseweb="select"] > div, .stNumberInput input, .stTextInput input {
+.stSelectbox [data-baseweb="select"] > div,
+.stMultiSelect [data-baseweb="select"] > div,
+.stNumberInput input,
+.stTextInput input {
+  background: var(--card);
+  border: 1px solid var(--line);
   border-radius: 12px !important;
+  color: var(--ink);
+  transition: border-color 0.16s ease, box-shadow 0.16s ease;
+}
+.stSelectbox [data-baseweb="select"] > div:focus-within,
+.stMultiSelect [data-baseweb="select"] > div:focus-within {
+  border-color: var(--ucl-yellow-deep) !important;
+  box-shadow: 0 0 0 3px rgba(255, 184, 0, 0.22) !important;
+}
+
+/* Dropdown popover, listbox, option states & themed scrollbar */
+[data-baseweb="popover"] > div {
+  background: var(--card) !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 16px 36px rgba(26, 20, 0, 0.12) !important;
+  overflow: hidden;
+}
+[data-baseweb="popover"] [data-baseweb="menu"],
+[data-baseweb="popover"] [role="listbox"],
+[data-baseweb="popover"] [data-testid="stSelectboxVirtualDropdown"] {
+  background: var(--card) !important;
+  padding: 0.35rem !important;
+}
+[data-baseweb="popover"] [role="option"] {
+  border-radius: 9px !important;
+  color: var(--ink) !important;
+  font-weight: 500;
+  transition: background-color 0.14s ease, color 0.14s ease;
+}
+[data-baseweb="popover"] [role="option"]:hover,
+[data-baseweb="popover"] [role="option"][data-highlighted="true"] {
+  background-color: rgba(255, 184, 0, 0.18) !important;
+  color: var(--ink) !important;
+}
+[data-baseweb="popover"] [role="option"][aria-selected="true"] {
+  background-color: var(--ink) !important;
+  color: var(--ucl-yellow) !important;
+  font-weight: 700 !important;
+}
+
+[data-baseweb="popover"] *::-webkit-scrollbar,
+[data-baseweb="popover"] [data-baseweb="menu"]::-webkit-scrollbar,
+[data-baseweb="popover"] [role="listbox"]::-webkit-scrollbar,
+[data-baseweb="popover"] [data-testid="stSelectboxVirtualDropdown"]::-webkit-scrollbar,
+.ucl-table-wrap::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+[data-baseweb="popover"] *::-webkit-scrollbar-track,
+[data-baseweb="popover"] [data-baseweb="menu"]::-webkit-scrollbar-track,
+[data-baseweb="popover"] [role="listbox"]::-webkit-scrollbar-track,
+[data-baseweb="popover"] [data-testid="stSelectboxVirtualDropdown"]::-webkit-scrollbar-track,
+.ucl-table-wrap::-webkit-scrollbar-track {
+  background: var(--cream);
+  border-radius: 999px;
+  margin: 6px 0;
+}
+[data-baseweb="popover"] *::-webkit-scrollbar-thumb,
+[data-baseweb="popover"] [data-baseweb="menu"]::-webkit-scrollbar-thumb,
+[data-baseweb="popover"] [role="listbox"]::-webkit-scrollbar-thumb,
+[data-baseweb="popover"] [data-testid="stSelectboxVirtualDropdown"]::-webkit-scrollbar-thumb,
+.ucl-table-wrap::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #E2C67C 0%, #C9A652 100%);
+  border-radius: 999px;
+  border: 2px solid var(--cream);
+}
+[data-baseweb="popover"] *::-webkit-scrollbar-thumb:hover,
+[data-baseweb="popover"] [data-baseweb="menu"]::-webkit-scrollbar-thumb:hover,
+[data-baseweb="popover"] [role="listbox"]::-webkit-scrollbar-thumb:hover,
+[data-baseweb="popover"] [data-testid="stSelectboxVirtualDropdown"]::-webkit-scrollbar-thumb:hover,
+.ucl-table-wrap::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, var(--ucl-yellow) 0%, var(--ucl-yellow-deep) 100%);
+}
+[data-baseweb="popover"] *::-webkit-scrollbar-button,
+[data-baseweb="popover"] [data-baseweb="menu"]::-webkit-scrollbar-button,
+[data-baseweb="popover"] [role="listbox"]::-webkit-scrollbar-button,
+[data-baseweb="popover"] [data-testid="stSelectboxVirtualDropdown"]::-webkit-scrollbar-button,
+.ucl-table-wrap::-webkit-scrollbar-button {
+  display: none;
+  width: 0;
+  height: 0;
+}
+@supports not selector(::-webkit-scrollbar) {
+  [data-baseweb="popover"] *,
+  [data-baseweb="popover"] [data-baseweb="menu"],
+  [data-baseweb="popover"] [role="listbox"],
+  [data-baseweb="popover"] [data-testid="stSelectboxVirtualDropdown"],
+  .ucl-table-wrap {
+    scrollbar-width: thin;
+    scrollbar-color: #C9A652 var(--cream);
+  }
 }
 
 .ucl-formula-card {
