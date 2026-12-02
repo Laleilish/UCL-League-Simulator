@@ -1308,6 +1308,81 @@ date,home,away,home_goals,away_goals,competition
 2026-11-08 00:00:00,Besiktas,Genclerbirligi,3,0,Super Lig
 2026-11-08 00:00:00,Corum,Fenerbahce,0,5,Super Lig
 2026-11-08 00:00:00,Rizespor,Erzurumspor,2,1,Super Lig
+2026-11-20 00:00:00,Bayern Munich,FC Koln,1,1,Bundesliga
+2026-11-20 00:00:00,Athletic Club,Espanol,0,1,La Liga
+2026-11-20 00:00:00,Troyes,Le Havre,3,1,Ligue 1
+2026-11-20 00:00:00,Cercle Brugge,Westerlo,1,0,Pro League
+2026-11-21 00:00:00,Bayer Leverkusen,Paderborn,4,0,Bundesliga
+2026-11-21 00:00:00,Eintracht Frankfurt,Hoffenheim,1,0,Bundesliga
+2026-11-21 00:00:00,Elversberg,Freiburg,0,1,Bundesliga
+2026-11-21 00:00:00,M'gladbach,Borussia Dortmund,0,1,Bundesliga
+2026-11-21 00:00:00,Schalke 04,VfB Stuttgart,0,0,Bundesliga
+2026-11-21 00:00:00,Union Berlin,RB Leipzig,1,5,Bundesliga
+2026-11-21 00:00:00,Feyenoord,Excelsior,2,3,Eredivisie
+2026-11-21 00:00:00,Groningen,Heerenveen,1,3,Eredivisie
+2026-11-21 00:00:00,Nijmegen,PSV,1,4,Eredivisie
+2026-11-21 00:00:00,Telstar,Zwolle,1,3,Eredivisie
+2026-11-21 00:00:00,Utrecht,Cambuur,2,3,Eredivisie
+2026-11-21 00:00:00,Alaves,La Coruna,3,1,La Liga
+2026-11-21 00:00:00,Real Madrid,Celta,2,1,La Liga
+2026-11-21 00:00:00,Sevilla,Real Betis,1,1,La Liga
+2026-11-21 00:00:00,Vallecano,Valencia,0,1,La Liga
+2026-11-21 00:00:00,Lens,Toulouse,1,1,Ligue 1
+2026-11-21 00:00:00,Lille,Lyon,0,1,Ligue 1
+2026-11-21 00:00:00,Monaco,Auxerre,1,1,Ligue 1
+2026-11-21 00:00:00,Nice,Paris Saint-Germain,2,3,Ligue 1
+2026-11-21 00:00:00,Strasbourg,Brest,0,1,Ligue 1
+2026-11-21 00:00:00,Aston Villa,Sunderland,0,0,Premier League
+2026-11-21 00:00:00,Bournemouth,Nottingham Forest,2,0,Premier League
+2026-11-21 00:00:00,Chelsea,Leeds,1,4,Premier League
+2026-11-21 00:00:00,Coventry,Crystal Palace,3,2,Premier League
+2026-11-21 00:00:00,Manchester City,Fulham,1,1,Premier League
+2026-11-21 00:00:00,Newcastle United,Arsenal,2,2,Premier League
+2026-11-21 00:00:00,Tottenham Hotspur,Ipswich,2,0,Premier League
+2026-11-21 00:00:00,Charleroi,St Truiden,2,2,Pro League
+2026-11-21 00:00:00,Genk,RAAL La Louviere,3,0,Pro League
+2026-11-21 00:00:00,Mechelen,Club Brugge,1,5,Pro League
+2026-11-21 00:00:00,Waregem,Antwerp,2,2,Pro League
+2026-11-21 00:00:00,Como,Cagliari,2,0,Serie A
+2026-11-21 00:00:00,Lazio,Lecce,3,0,Serie A
+2026-11-21 00:00:00,Napoli,Torino,1,0,Serie A
+2026-11-21 00:00:00,Parma,Roma,1,5,Serie A
+2026-11-21 00:00:00,Amedspor,Rizespor,0,2,Super Lig
+2026-11-21 00:00:00,Galatasaray,Samsunspor,2,1,Super Lig
+2026-11-21 00:00:00,Genclerbirligi,Gaziantep,1,0,Super Lig
+2026-11-21 00:00:00,Kocaelispor,Fenerbahce,2,2,Super Lig
+2026-11-22 00:00:00,Augsburg,Mainz,3,1,Bundesliga
+2026-11-22 00:00:00,Werder Bremen,Hamburg,4,0,Bundesliga
+2026-11-22 00:00:00,Ajax,Den Haag,3,0,Eredivisie
+2026-11-22 00:00:00,Go Ahead Eagles,For Sittard,0,1,Eredivisie
+2026-11-22 00:00:00,Sparta Rotterdam,AZ Alkmaar,1,5,Eredivisie
+2026-11-22 00:00:00,Twente,Willem II,2,1,Eredivisie
+2026-11-22 00:00:00,Barcelona,Villarreal,3,2,La Liga
+2026-11-22 00:00:00,Getafe,Atletico Madrid,0,3,La Liga
+2026-11-22 00:00:00,Osasuna,Malaga,1,0,La Liga
+2026-11-22 00:00:00,Santander,Sociedad,3,2,La Liga
+2026-11-22 00:00:00,Lorient,Rennes,1,1,Ligue 1
+2026-11-22 00:00:00,Marseille,Le Mans,2,3,Ligue 1
+2026-11-22 00:00:00,Paris FC,Angers,4,0,Ligue 1
+2026-11-22 00:00:00,Hull,Brighton,2,0,Premier League
+2026-11-22 00:00:00,Liverpool,Manchester United,4,0,Premier League
+2026-11-22 00:00:00,Anderlecht,Oud-Heverlee Leuven,1,0,Pro League
+2026-11-22 00:00:00,Beveren,Gent,1,0,Pro League
+2026-11-22 00:00:00,Kortrijk,St. Gilloise,0,1,Pro League
+2026-11-22 00:00:00,Lommel SK,Standard,1,2,Pro League
+2026-11-22 00:00:00,Atalanta,Inter,4,4,Serie A
+2026-11-22 00:00:00,Bologna,Udinese,1,1,Serie A
+2026-11-22 00:00:00,Juventus,Venezia,4,0,Serie A
+2026-11-22 00:00:00,Milan,Frosinone,5,1,Serie A
+2026-11-22 00:00:00,Sassuolo,Genoa,0,2,Serie A
+2026-11-22 00:00:00,Erzurumspor,Goztep,0,1,Super Lig
+2026-11-22 00:00:00,Kasimpasa,Alanyaspor,2,1,Super Lig
+2026-11-22 00:00:00,Konyaspor,Besiktas,2,4,Super Lig
+2026-11-22 00:00:00,Trabzonspor,Eyupspor,1,0,Super Lig
+2026-11-23 00:00:00,Levante,Elche,1,1,La Liga
+2026-11-23 00:00:00,Brentford,Everton,4,0,Premier League
+2026-11-23 00:00:00,Monza,Fiorentina,3,0,Serie A
+2026-11-23 00:00:00,Buyuksehyr,Corum,4,2,Super Lig
 2026-11-25 00:00:00,Barcelona,Porto,,,UCL
 2026-11-25 00:00:00,Bayern Munich,Paris Saint-Germain,,,UCL
 2026-11-25 00:00:00,Borussia Dortmund,Napoli,,,UCL
@@ -1326,6 +1401,90 @@ date,home,away,home_goals,away_goals,competition
 2026-11-25 00:00:00,VfB Stuttgart,Shakhtar Donetsk,,,UCL
 2026-11-25 00:00:00,Viking,Sabah,,,UCL
 2026-11-25 00:00:00,Villarreal,Roma,,,UCL
+2026-11-27 00:00:00,Werder Bremen,M'gladbach,3,3,Bundesliga
+2026-11-27 00:00:00,Groningen,Willem II,1,1,Eredivisie
+2026-11-27 00:00:00,Levante,Santander,1,3,La Liga
+2026-11-27 00:00:00,Brest,Paris FC,1,0,Ligue 1
+2026-11-27 00:00:00,Nottingham Forest,Chelsea,3,2,Premier League
+2026-11-27 00:00:00,Maritimo,Nacional,1,2,Primeira Liga
+2026-11-27 00:00:00,Oud-Heverlee Leuven,Kortrijk,2,2,Pro League
+2026-11-27 00:00:00,Venezia,Bologna,0,0,Serie A
+2026-11-27 00:00:00,Alanyaspor,Konyaspor,1,2,Super Lig
+2026-11-27 00:00:00,Rizespor,Kasimpasa,3,2,Super Lig
+2026-11-28 00:00:00,FC Koln,Elversberg,5,0,Bundesliga
+2026-11-28 00:00:00,Hamburg,Bayern Munich,0,0,Bundesliga
+2026-11-28 00:00:00,Mainz,Union Berlin,2,1,Bundesliga
+2026-11-28 00:00:00,Paderborn,Schalke 04,8,1,Bundesliga
+2026-11-28 00:00:00,VfB Stuttgart,Eintracht Frankfurt,2,2,Bundesliga
+2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,2,2,Eredivisie
+2026-11-28 00:00:00,Excelsior,Telstar,1,0,Eredivisie
+2026-11-28 00:00:00,PSV,Go Ahead Eagles,4,0,Eredivisie
+2026-11-28 00:00:00,Elche,Atletico Madrid,2,3,La Liga
+2026-11-28 00:00:00,Malaga,Athletic Club,3,4,La Liga
+2026-11-28 00:00:00,Real Betis,Vallecano,0,1,La Liga
+2026-11-28 00:00:00,Real Madrid,Alaves,1,2,La Liga
+2026-11-28 00:00:00,Angers,Lens,2,5,Ligue 1
+2026-11-28 00:00:00,Le Havre,Strasbourg,1,3,Ligue 1
+2026-11-28 00:00:00,Le Mans,Lille,2,1,Ligue 1
+2026-11-28 00:00:00,Nice,Troyes,4,1,Ligue 1
+2026-11-28 00:00:00,Paris Saint-Germain,Lorient,2,0,Ligue 1
+2026-11-28 00:00:00,Ipswich,Aston Villa,2,2,Premier League
+2026-11-28 00:00:00,Leeds,Coventry,3,0,Premier League
+2026-11-28 00:00:00,Manchester United,Brentford,0,4,Premier League
+2026-11-28 00:00:00,Academico Viseu,Alverca,1,2,Primeira Liga
+2026-11-28 00:00:00,Arouca,Rio Ave,0,0,Primeira Liga
+2026-11-28 00:00:00,Guimaraes,Estrela,1,1,Primeira Liga
+2026-11-28 00:00:00,Moreirense,Santa Clara,0,2,Primeira Liga
+2026-11-28 00:00:00,Cercle Brugge,Mechelen,3,1,Pro League
+2026-11-28 00:00:00,Charleroi,Beveren,0,0,Pro League
+2026-11-28 00:00:00,Lommel SK,Waregem,0,1,Pro League
+2026-11-28 00:00:00,Westerlo,RAAL La Louviere,0,2,Pro League
+2026-11-28 00:00:00,Frosinone,Parma,3,0,Serie A
+2026-11-28 00:00:00,Inter,Genoa,4,0,Serie A
+2026-11-28 00:00:00,Torino,Lazio,1,2,Serie A
+2026-11-28 00:00:00,Gaziantep,Amedspor,1,2,Super Lig
+2026-11-28 00:00:00,Samsunspor,Genclerbirligi,3,1,Super Lig
+2026-11-29 00:00:00,Borussia Dortmund,Bayer Leverkusen,1,2,Bundesliga
+2026-11-29 00:00:00,Freiburg,RB Leipzig,2,2,Bundesliga
+2026-11-29 00:00:00,Hoffenheim,Augsburg,0,4,Bundesliga
+2026-11-29 00:00:00,Den Haag,Utrecht,3,4,Eredivisie
+2026-11-29 00:00:00,Feyenoord,Ajax,1,1,Eredivisie
+2026-11-29 00:00:00,For Sittard,Heerenveen,1,2,Eredivisie
+2026-11-29 00:00:00,Nijmegen,Twente,0,1,Eredivisie
+2026-11-29 00:00:00,Zwolle,AZ Alkmaar,1,1,Eredivisie
+2026-11-29 00:00:00,Celta,Villarreal,1,2,La Liga
+2026-11-29 00:00:00,La Coruna,Barcelona,1,5,La Liga
+2026-11-29 00:00:00,Sociedad,Sevilla,2,4,La Liga
+2026-11-29 00:00:00,Valencia,Osasuna,1,1,La Liga
+2026-11-29 00:00:00,Auxerre,Marseille,0,2,Ligue 1
+2026-11-29 00:00:00,Lyon,Monaco,1,3,Ligue 1
+2026-11-29 00:00:00,Toulouse,Rennes,3,2,Ligue 1
+2026-11-29 00:00:00,Arsenal,Manchester City,2,2,Premier League
+2026-11-29 00:00:00,Brighton,Newcastle United,0,1,Premier League
+2026-11-29 00:00:00,Crystal Palace,Hull,2,3,Premier League
+2026-11-29 00:00:00,Everton,Liverpool,1,1,Premier League
+2026-11-29 00:00:00,Fulham,Bournemouth,1,2,Premier League
+2026-11-29 00:00:00,Sunderland,Tottenham Hotspur,0,2,Premier League
+2026-11-29 00:00:00,Gil Vicente,Estoril,4,1,Primeira Liga
+2026-11-29 00:00:00,Porto,Sporting CP,2,0,Primeira Liga
+2026-11-29 00:00:00,Antwerp,Anderlecht,0,1,Pro League
+2026-11-29 00:00:00,St Truiden,Genk,3,3,Pro League
+2026-11-29 00:00:00,St. Gilloise,Gent,3,1,Pro League
+2026-11-29 00:00:00,Standard,Club Brugge,3,1,Pro League
+2026-11-29 00:00:00,Como,Juventus,3,0,Serie A
+2026-11-29 00:00:00,Roma,Monza,4,0,Serie A
+2026-11-29 00:00:00,Sassuolo,Napoli,0,0,Serie A
+2026-11-29 00:00:00,Udinese,Fiorentina,1,0,Serie A
+2026-11-29 00:00:00,Corum,Kocaelispor,0,1,Super Lig
+2026-11-29 00:00:00,Eyupspor,Buyuksehyr,1,5,Super Lig
+2026-11-29 00:00:00,Fenerbahce,Erzurumspor,3,0,Super Lig
+2026-11-30 00:00:00,Espanol,Getafe,0,0,La Liga
+2026-11-30 00:00:00,Benfica,Famalicao,4,0,Primeira Liga
+2026-11-30 00:00:00,Casa Pia,Braga,1,1,Primeira Liga
+2026-11-30 00:00:00,Cagliari,Milan,0,1,Serie A
+2026-11-30 00:00:00,Lecce,Atalanta,1,2,Serie A
+2026-11-30 00:00:00,Besiktas,Galatasaray,1,1,Super Lig
+2026-11-30 00:00:00,Goztep,Trabzonspor,0,1,Super Lig
 2026-12-09 00:00:00,Atletico Madrid,Paris Saint-Germain,,,UCL
 2026-12-09 00:00:00,Barcelona,PSV,,,UCL
 2026-12-09 00:00:00,Borussia Dortmund,Manchester City,,,UCL

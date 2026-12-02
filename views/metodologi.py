@@ -161,7 +161,7 @@ Simulasi memakai `numpy.random.default_rng(seed)`. Seed dan parameter yang sama
 menghasilkan tabel identik. Data dibaca dari CSV dengan kolom `date`, `home`,
 `away`, `home_goals`, `away_goals`, dan `competition`; dataset harus memuat
 tepat 36 tim UCL. Dataset bawaan menggabungkan 11 liga domestik 2026/27
-(1.048 laga), **189 laga UCL 2025/26** sebagai histori rating, dan **144 jadwal
+(1.207 laga), **189 laga UCL 2025/26** sebagai histori rating, dan **144 jadwal
 UCL 2026/27** untuk 36 klub baru. Hasil UCL 2025/26 dipakai untuk menghubungkan
 kekuatan antarliga; seluruh laga UCL 2026/27 belum dimainkan, sehingga prediksi
 bersifat pra-turnamen. Lima klub (LASK, Sabah, Shakhtar Donetsk, Slovan

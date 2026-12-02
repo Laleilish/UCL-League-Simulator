@@ -71,10 +71,14 @@ Aturan validasi:
 - Gol kandang dan tandang diisi keduanya atau dikosongkan keduanya.
 - Laga UCL yang belum dimainkan dianggap sisa jadwal yang akan disimulasikan.
 
-`data/matches.csv` berisi **1.381 laga**:
+`data/matches.csv` berisi **1.540 laga**:
 
-- **1.048 laga domestik** dari 11 liga 2026/27 (`E0`, `SP1`, `D1`, `I1`, `F1`,
-  `N1`, `B1`, `P1`, `T1`, `G1`, `SC0`),
+- **1.207 laga domestik** dari 11 liga 2026/27 (`English Premier League 2026-2027.csv`,
+  `Spanish La Liga 2026-2027.csv`, `German Bundesliga 2026-2027.csv`,
+  `Italian Serie A 2026-2027.csv`, `French Ligue 1 2026-2027.csv`,
+  `Dutch Eredivisie 2026-2027.csv`, `Belgian Pro League 2026-2027.csv`,
+  `Portuguese Primeira Liga 2026-2027.csv`, `Turkish Super Lig 2026-2027.csv`,
+  `Greek Super League 2026-2027.csv`, `Scottish Premiership 2026-2027.csv`),
 - **189 laga UCL 2025/26** (league phase sampai final) sebagai histori rating,
   dengan label kompetisi `UCL 2025/26`,
 - **144 laga UCL 2026/27** untuk 36 klub dari `ucl_2026_27_teams.csv`, semuanya

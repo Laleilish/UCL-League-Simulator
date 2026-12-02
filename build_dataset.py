@@ -2,8 +2,9 @@
 
 Sources in ``data/``:
 
-- 11 domestic league files from football-data.co.uk (``E0.csv`` ... ``SC0.csv``)
-  with 2026/27 results,
+- 11 domestic league files from football-data.co.uk with 2026/27 results
+  (e.g. ``English Premier League 2026-2027.csv`` ... ``Scottish Premiership 2026-2027.csv``;
+  legacy code filenames ``E0.csv`` ... ``SC0.csv`` are also accepted as fallback),
 - ``ucl_2025_26.csv`` with the complete 2025/26 UCL (used as history for the
   rating model),
 - ``ucl_2026_27_teams.csv`` with the 36 clubs in the 2026/27 UCL.
@@ -43,6 +44,20 @@ LEAGUES: dict[str, str] = {
     "T1": "Super Lig",
     "G1": "Super League Greece",
     "SC0": "Scottish Premiership",
+}
+
+LEAGUE_FILES: dict[str, str] = {
+    "E0": "English Premier League 2026-2027.csv",
+    "SP1": "Spanish La Liga 2026-2027.csv",
+    "D1": "German Bundesliga 2026-2027.csv",
+    "I1": "Italian Serie A 2026-2027.csv",
+    "F1": "French Ligue 1 2026-2027.csv",
+    "N1": "Dutch Eredivisie 2026-2027.csv",
+    "B1": "Belgian Pro League 2026-2027.csv",
+    "P1": "Portuguese Primeira Liga 2026-2027.csv",
+    "T1": "Turkish Super Lig 2026-2027.csv",
+    "G1": "Greek Super League 2026-2027.csv",
+    "SC0": "Scottish Premiership 2026-2027.csv",
 }
 
 # One spelling per club across the domestic files, the UCL history, and the
@@ -184,9 +199,15 @@ def build_ucl_schedule(teams: list[str], seed: int) -> pd.DataFrame:
 def build(data_dir: Path, seed: int) -> pd.DataFrame:
     frames: list[pd.DataFrame] = []
     for code, competition in LEAGUES.items():
-        path = data_dir / f"{code}.csv"
+        path = data_dir / LEAGUE_FILES[code]
         if not path.exists():
-            raise SystemExit(f"File liga tidak ditemukan: {path}")
+            legacy_path = data_dir / f"{code}.csv"
+            if legacy_path.exists():
+                path = legacy_path
+            else:
+                raise SystemExit(
+                    f"File liga tidak ditemukan: {path} (atau {legacy_path})"
+                )
         frames.append(load_league(path, competition))
 
     history_path = data_dir / UCL_HISTORY_FILE

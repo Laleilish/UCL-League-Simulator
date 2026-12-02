@@ -231,7 +231,7 @@ def footer_html(latest_played: date | datetime | None = None) -> str:
         "<li>"
         '<a class="ucl-footer-item-title" href="https://www.football-data.co.uk/" '
         'target="_blank" rel="noopener noreferrer">Football-Data.co.uk</a>'
-        '<span class="ucl-footer-item-desc">: 11 liga domestik Eropa 2026/27 &middot; 1.048 laga.</span>'
+        '<span class="ucl-footer-item-desc">: 11 liga domestik Eropa 2026/27 &middot; 1.207 laga.</span>'
         "</li>"
         "<li>"
         '<span class="ucl-footer-item-title">Histori UCL 2025/26</span>'
