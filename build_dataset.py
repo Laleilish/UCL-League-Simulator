@@ -7,13 +7,15 @@ Sources in ``data/`` (subfolders):
   legacy code filenames ``E0.csv`` ... ``SC0.csv`` are also accepted as fallback),
 - ``UCL/ucl_2025_26.csv`` with the complete 2025/26 UCL (used as history for the
   rating model),
+- ``UCL/ucl_2026_27.csv`` with the 2026/27 UCL qualifying + League Phase results
+  and remaining fixtures (falls back to ``UCL/ucl_2026_27_teams.csv`` if absent),
 - ``UCL/ucl_2026_27_teams.csv`` with the 36 clubs in the 2026/27 UCL.
 
-The script maps club names to one spelling, attaches the historical UCL
-results, and generates the 2026/27 UCL league phase for the new 36-team field.
-Those 144 fixtures are left without goals, so the app forecasts the whole
-league phase. The combined dataset is written to
-``data/Dataset Gabungan/matches.csv``. ``Liga Domestik 2025-2026/`` feeds the backtest.
+The script maps club names to one spelling, attaches the historical UCL and
+qualifying results, and uses the 2026/27 UCL league phase fixtures (90 played
+MD1-MD5 results + 54 remaining MD6-MD8 fixtures). The combined dataset is
+written to ``data/Dataset Gabungan/matches.csv``. ``Liga Domestik 2025-2026/``
+feeds the backtest.
 
 Usage:
     python build_dataset.py
@@ -63,10 +65,12 @@ LEAGUE_FILES: dict[str, str] = {
 }
 
 UCL_HISTORY = "UCL 2025/26"
+UCL_QUALIFYING_HISTORY = "UCL 2026/27 Qualifying"
 DOMESTIC_DIR = "Liga Domestik 2026-2027"
 UCL_DIR = "UCL"
 OUTPUT_DIR = "Dataset Gabungan"
 UCL_HISTORY_FILE = "ucl_2025_26.csv"
+UCL_CURRENT_FILE = "ucl_2026_27.csv"
 UCL_TEAMS_FILE = "ucl_2026_27_teams.csv"
 UCL_TEAM_COUNT = 36
 
@@ -143,6 +147,33 @@ def load_ucl_teams(path: Path) -> list[str]:
     return teams
 
 
+def load_ucl_current(path: Path) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """Load 2026/27 UCL League Phase fixtures/results and played qualifying matches."""
+    frame = pd.read_csv(path, encoding="utf-8-sig")
+    frame.columns = [str(column).strip() for column in frame.columns]
+    frame["date"] = pd.to_datetime(frame["date"])
+    frame["home"] = _names(frame["home"])
+    frame["away"] = _names(frame["away"])
+    frame["home_goals"] = pd.to_numeric(frame["home_goals"], errors="coerce").astype("Int64")
+    frame["away_goals"] = pd.to_numeric(frame["away_goals"], errors="coerce").astype("Int64")
+
+    phase = frame["phase"].astype(str).str.strip().str.lower()
+    league_df = frame[phase.eq("league")].copy()
+    league_df["competition"] = "UCL"
+    league_teams = set(league_df["home"]) | set(league_df["away"])
+    if len(league_df) != 144 or len(league_teams) != UCL_TEAM_COUNT:
+        raise SystemExit(
+            f"Data League Phase di {path} harus memuat 144 laga dan {UCL_TEAM_COUNT} tim "
+            f"(ditemukan {len(league_df)} laga, {len(league_teams)} tim)"
+        )
+
+    qualifying_df = frame[phase.eq("qualifying")].dropna(
+        subset=["home_goals", "away_goals"]
+    ).copy()
+    qualifying_df["competition"] = UCL_QUALIFYING_HISTORY
+    return league_df[OUTPUT_COLUMNS], qualifying_df[OUTPUT_COLUMNS]
+
+
 def build_ucl_schedule(teams: list[str], seed: int) -> pd.DataFrame:
     rng = np.random.default_rng(seed)
     rounds = balance_home_games(circle_rounds(teams, len(UCL_MATCHDAYS)), rng)
@@ -182,14 +213,21 @@ def build(data_dir: Path, seed: int) -> pd.DataFrame:
         frames.append(load_league(path, competition))
 
     history_path = data_dir / UCL_DIR / UCL_HISTORY_FILE
+    current_path = data_dir / UCL_DIR / UCL_CURRENT_FILE
     teams_path = data_dir / UCL_DIR / UCL_TEAMS_FILE
     if not history_path.exists():
         raise SystemExit(f"File histori UCL tidak ditemukan: {history_path}")
-    if not teams_path.exists():
-        raise SystemExit(f"Daftar tim UCL tidak ditemukan: {teams_path}")
 
     frames.append(load_ucl_history(history_path))
-    frames.append(build_ucl_schedule(load_ucl_teams(teams_path), seed))
+    if current_path.exists():
+        league_df, qualifying_df = load_ucl_current(current_path)
+        if not qualifying_df.empty:
+            frames.append(qualifying_df)
+        frames.append(league_df)
+    else:
+        if not teams_path.exists():
+            raise SystemExit(f"Daftar tim UCL tidak ditemukan: {teams_path}")
+        frames.append(build_ucl_schedule(load_ucl_teams(teams_path), seed))
 
     matches = pd.concat(frames, ignore_index=True)
     return matches.sort_values(

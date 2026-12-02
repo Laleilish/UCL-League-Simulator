@@ -168,16 +168,15 @@ Simulasi memakai `numpy.random.default_rng(seed)`. Seed dan parameter yang sama
 menghasilkan tabel identik. Data dibaca dari CSV dengan kolom `date`, `home`,
 `away`, `home_goals`, `away_goals`, dan `competition`; dataset harus memuat
 tepat 36 tim UCL. Dataset bawaan menggabungkan 11 liga domestik 2026/27
-(1.221 laga), **189 laga UCL 2025/26** sebagai histori rating, **144 jadwal
-UCL 2026/27** untuk 36 klub baru, serta dua tabel **koefisien UEFA**
+(1.221 laga), **189 laga UCL 2025/26** dan **90 laga kualifikasi UCL 2026/27**
+sebagai histori rating, **144 laga League Phase UCL 2026/27** (90 laga MD1–MD5
+aktual yang sudah dimainkan dan 54 laga MD6–MD8 yang disimulasikan) dari
+`data/UCL/ucl_2026_27.csv`, serta dua tabel **koefisien UEFA**
 (`data/UEFA/uefa_association_coefficients_2025_26.csv` dan
-`data/UEFA/uefa_club_coefficients_2026_27.csv`). Hasil UCL 2025/26 dan
-koefisien UEFA dipakai untuk mengkalibrasi kekuatan antarliga; seluruh laga
-UCL 2026/27 belum dimainkan, sehingga prediksi bersifat pra-turnamen. Lima klub
-(LASK, Sabah, Shakhtar Donetsk, Slovan Bratislava, Viking) tidak punya data
-domestik maupun histori UCL, sehingga ratingnya mengandalkan prior koefisien
-UEFA. Dataset dibangun ulang dengan `build_dataset.py` dari file di subfolder
-`data/` (Liga Domestik, UCL).
+`data/UEFA/uefa_club_coefficients_2026_27.csv`). Hasil historis UCL, kualifikasi,
+MD1–MD5, dan prior koefisien UEFA dipakai bersama untuk mengkalibrasi kekuatan
+antarliga. Dataset dibangun ulang dengan `build_dataset.py` dari file di
+subfolder `data/` (Liga Domestik, UCL, UEFA).
         """
     )
     note(

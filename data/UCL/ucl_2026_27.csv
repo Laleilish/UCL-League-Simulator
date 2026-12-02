@@ -1,0 +1,235 @@
+fixture_id,date,kickoff_utc,phase,stage_id,stage,state_id,status,home_id,home,away_id,away,home_goals,away_goals,home_xg,away_xg,home_xpts,away_xpts,home_shots,away_shots,home_shots_on_target,away_shots_on_target,home_goals_90,away_goals_90,home_penalties,away_penalties,home_played_goals,away_played_goals,awarded_winner,result_note,source,home_derived,away_derived,divergence_status,review_basis,review_cohort,team_xg_source
+19872593,2026-09-08,2026-09-08T19:00:00Z,league,77484090,League phase,5,full_time,3468,Real Madrid,2930,Inter,2,1,3.6152,2.0347999999999997,2.16,0.7,16,21,8,7,2,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19872616,2026-09-08,2026-09-08T19:00:00Z,league,77484090,League phase,5,full_time,652,Porto,9,Manchester City,0,2,0.3161,2.2518000000000002,0.26,2.6,5,20,0,10,0,2,,,,,,,Sportmonks,,,,,,Sportmonks
+19873237,2026-09-08,2026-09-08T19:00:00Z,league,77484090,League phase,5,full_time,68,Borussia Dortmund,3477,Villarreal,3,2,2.7534,1.4242,2.13,0.7,18,13,6,6,3,2,,,,,,,Sportmonks,,,,,,Sportmonks
+19873250,2026-09-08,2026-09-08T16:45:00Z,league,77484090,League phase,5,full_time,340,Club Brugge,15,Aston Villa,2,3,1.6489,2.4036,0.98,1.83,14,21,7,9,2,3,,,,,,,Sportmonks,,,,,,Sportmonks
+19873642,2026-09-08,2026-09-08T16:45:00Z,league,77484090,League phase,5,full_time,781,AEK Athens,3369,LASK,1,0,1.7839999999999998,0.8752,2,0.77,18,11,4,3,1,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19873645,2026-09-08,2026-09-08T19:00:00Z,league,77484090,League phase,5,full_time,690,Lille,485,Real Betis,2,3,1.0528,1.804,0.89,1.88,6,20,2,5,2,3,,,,,,,Sportmonks,,,,,,Sportmonks
+19872603,2026-09-09,2026-09-09T16:45:00Z,league,77484090,League phase,5,full_time,83,Barcelona,73,Feyenoord,5,1,2.4818000000000002,0.6053000000000001,2.5,0.36,24,4,9,2,5,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19872609,2026-09-09,2026-09-09T19:00:00Z,league,77484090,League phase,5,full_time,8,Liverpool,7980,Atletico Madrid,2,1,1.4614,0.6063,2.01,0.73,14,9,5,4,2,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19872617,2026-09-09,2026-09-09T19:00:00Z,league,77484090,League phase,5,full_time,597,Napoli,19,Arsenal,0,1,0.3095,3.6192,0.08,2.87,5,26,3,8,0,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19872643,2026-09-09,2026-09-09T19:00:00Z,league,77484090,League phase,5,full_time,591,Paris Saint-Germain,2417,Slovan Bratislava,6,1,4.144,0.8976,2.76,0.17,35,9,14,4,6,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19873242,2026-09-09,2026-09-09T19:00:00Z,league,77484090,League phase,5,full_time,58,Sporting CP,34,Galatasaray,3,1,1.4094,1.1844000000000001,1.52,1.21,8,10,5,3,3,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19873648,2026-09-09,2026-09-09T16:45:00Z,league,77484090,League phase,5,full_time,3319,VfB Stuttgart,321,Viking,3,1,2.2484,0.8,2.29,0.53,17,9,3,3,3,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19872638,2026-09-10,2026-09-10T19:00:00Z,league,77484090,League phase,5,full_time,14,Manchester United,138649,Sabah,4,0,3.3333,0.7967,2.64,0.26,21,11,10,0,4,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19873247,2026-09-10,2026-09-10T16:45:00Z,league,77484090,League phase,5,full_time,88,Fenerbahce,37,Roma,1,1,1.2165000000000001,0.4402,1.98,0.71,11,8,5,3,1,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19873654,2026-09-10,2026-09-10T16:45:00Z,league,77484090,League phase,5,full_time,682,PSV,621,Shakhtar Donetsk,1,1,0.5244,0.5289,1.27,1.28,10,8,2,2,1,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19873655,2026-09-10,2026-09-10T19:00:00Z,league,77484090,League phase,5,full_time,216,Slavia Praha,271,Lens,2,3,1.7856,1.4949,1.57,1.2,17,26,5,8,2,3,,,,,,,Sportmonks,,,,,,Sportmonks
+19873656,2026-09-10,2026-09-10T19:00:00Z,league,77484090,League phase,5,full_time,268,Como,277,RB Leipzig,4,1,2.0472,1.1752,1.94,0.85,14,14,6,4,4,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19873658,2026-09-10,2026-09-10T19:00:00Z,league,77484090,League phase,5,full_time,503,Bayern Munich,1668,Bodo/Glimt,5,0,2.4343999999999997,0.4073,2.6,0.27,25,3,12,0,5,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19872596,2026-10-13,2026-10-13T19:00:00Z,league,77484090,League phase,5,full_time,34,Galatasaray,83,Barcelona,1,4,0.48760000000000003,2.459,0.3,2.56,5,22,3,11,1,4,,,,,,,Sportmonks,,,,,,Sportmonks
+19872610,2026-10-13,2026-10-13T19:00:00Z,league,77484090,League phase,5,full_time,7980,Atletico Madrid,14,Manchester United,2,0,1.3157999999999999,0.9262,1.65,1.07,11,9,5,4,2,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19872635,2026-10-13,2026-10-13T19:00:00Z,league,77484090,League phase,5,full_time,19,Arsenal,690,Lille,3,0,1.772,0.29869999999999997,2.43,0.37,16,4,8,0,3,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19872649,2026-10-13,2026-10-13T19:00:00Z,league,77484090,League phase,5,full_time,321,Viking,503,Bayern Munich,3,3,1.0304,3.4477,0.32,2.57,8,25,5,8,3,3,,,,,,,Sportmonks,,,,,,Sportmonks
+19873230,2026-10-13,2026-10-13T19:00:00Z,league,77484090,League phase,5,full_time,2930,Inter,340,Club Brugge,3,4,4.3923,3.3932,1.84,1.02,30,18,12,8,3,4,,,,,,,Sportmonks,,,,,,Sportmonks
+19873245,2026-10-13,2026-10-13T19:00:00Z,league,77484090,League phase,5,full_time,3477,Villarreal,597,Napoli,3,1,1.1278,2.1809000000000003,0.76,2.04,16,11,4,3,3,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19873659,2026-10-13,2026-10-13T16:45:00Z,league,77484090,League phase,5,full_time,138649,Sabah,216,Slavia Praha,2,0,1.087,2.9284999999999997,0.47,2.38,13,18,6,8,2,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19873660,2026-10-13,2026-10-13T16:45:00Z,league,77484090,League phase,5,full_time,271,Lens,58,Sporting CP,0,2,1.6563,1.3666999999999998,1.57,1.19,21,11,6,5,0,2,,,,,,,Sportmonks,,,,,,Sportmonks
+19873665,2026-10-13,2026-10-13T19:00:00Z,league,77484090,League phase,5,full_time,277,RB Leipzig,682,PSV,1,0,2.1033,1.4329,1.8,0.99,19,11,7,5,1,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19872605,2026-10-14,2026-10-14T19:00:00Z,league,77484090,League phase,5,full_time,9,Manchester City,591,Paris Saint-Germain,2,4,3.1548,1.9635,2.01,0.83,27,15,9,10,2,4,,,,,,,Sportmonks,,,,,,Sportmonks
+19872636,2026-10-14,2026-10-14T16:45:00Z,league,77484090,League phase,5,full_time,3369,LASK,8,Liverpool,3,6,1.4983,2.7275,0.75,2.08,12,26,4,9,3,6,,,,,,,Sportmonks,,,,,,Sportmonks
+19873238,2026-10-14,2026-10-14T19:00:00Z,league,77484090,League phase,5,full_time,1668,Bodo/Glimt,68,Borussia Dortmund,1,0,1.1415,0.8090999999999999,1.61,1.08,11,9,3,4,1,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19873669,2026-10-14,2026-10-14T16:45:00Z,league,77484090,League phase,5,full_time,73,Feyenoord,268,Como,3,2,0.7948999999999999,0.9599,1.2,1.47,13,11,5,5,3,2,,,,,,,Sportmonks,,,,,,Sportmonks
+19873670,2026-10-14,2026-10-14T19:00:00Z,league,77484090,League phase,5,full_time,2417,Slovan Bratislava,3319,VfB Stuttgart,0,3,1.0076,2.6927,0.5,2.34,15,16,1,8,0,3,,,,,,,Sportmonks,,,,,,Sportmonks
+19873672,2026-10-14,2026-10-14T19:00:00Z,league,77484090,League phase,5,full_time,621,Shakhtar Donetsk,781,AEK Athens,3,1,1.3328,1.2647,1.42,1.32,12,13,4,3,3,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19873674,2026-10-14,2026-10-14T19:00:00Z,league,77484090,League phase,5,full_time,37,Roma,3468,Real Madrid,3,4,1.3499,1.9657,1.01,1.77,14,16,7,8,3,4,,,,,,,Sportmonks,,,,,,Sportmonks
+19873675,2026-10-14,2026-10-14T19:00:00Z,league,77484090,League phase,5,full_time,485,Real Betis,652,Porto,3,2,1.9672,1.0836999999999999,1.95,0.83,17,11,7,5,3,2,,,,,,,Sportmonks,,,,,,Sportmonks
+19873676,2026-10-14,2026-10-14T19:00:00Z,league,77484090,League phase,5,full_time,15,Aston Villa,88,Fenerbahce,6,0,3.1035,1.4544,2.26,0.6,20,15,11,4,6,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19872592,2026-10-20,2026-10-20T19:00:00Z,league,77484090,League phase,5,full_time,591,Paris Saint-Germain,83,Barcelona,4,2,2.8586,2.2333,1.73,1.09,22,18,14,5,4,2,,,,,,,Sportmonks,,,,,,Sportmonks
+19872624,2026-10-20,2026-10-20T19:00:00Z,league,77484090,League phase,5,full_time,9,Manchester City,781,AEK Athens,5,1,2.2087000000000003,0.5658,2.42,0.41,17,11,7,3,5,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19872628,2026-10-20,2026-10-20T19:00:00Z,league,77484090,League phase,5,full_time,8,Liverpool,3477,Villarreal,4,3,2.3319,1.4168999999999998,1.93,0.87,22,14,7,5,4,3,,,,,,,Sportmonks,,,,,,Sportmonks
+19873227,2026-10-20,2026-10-20T19:00:00Z,league,77484090,League phase,5,full_time,3319,VfB Stuttgart,7980,Atletico Madrid,1,1,1.3575,0.9012,1.7,1.02,18,10,5,3,1,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19873243,2026-10-20,2026-10-20T16:45:00Z,league,77484090,League phase,5,full_time,138649,Sabah,68,Borussia Dortmund,1,2,1.1508,3.4520000000000004,0.37,2.52,13,22,4,9,1,2,,,,,,,Sportmonks,,,,,,Sportmonks
+19873244,2026-10-20,2026-10-20T19:00:00Z,league,77484090,League phase,5,full_time,597,Napoli,1668,Bodo/Glimt,4,3,1.6821000000000002,2.2282,1.08,1.72,17,15,8,6,4,3,,,,,,,Sportmonks,,,,,,Sportmonks
+19873677,2026-10-20,2026-10-20T16:45:00Z,league,77484090,League phase,5,full_time,88,Fenerbahce,216,Slavia Praha,2,2,1.0976,1.323,1.2,1.53,15,15,4,4,2,2,,,,,,,Sportmonks,,,,,,Sportmonks
+19873680,2026-10-20,2026-10-20T19:00:00Z,league,77484090,League phase,5,full_time,652,Porto,682,PSV,0,1,1.5463,2.2359,1,1.8,14,18,4,3,0,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19873685,2026-10-20,2026-10-20T19:00:00Z,league,77484090,League phase,5,full_time,37,Roma,2417,Slovan Bratislava,4,0,4.1795,0.0259,2.97,0.02,26,1,10,0,4,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19872608,2026-10-21,2026-10-21T19:00:00Z,league,77484090,League phase,5,full_time,503,Bayern Munich,19,Arsenal,2,2,2.2477,1.9227,1.58,1.22,13,14,5,5,2,2,,,,,,,Sportmonks,,,,,,Sportmonks
+19872634,2026-10-21,2026-10-21T16:45:00Z,league,77484090,League phase,5,full_time,268,Como,14,Manchester United,4,1,1.1537,0.7406,1.67,1.02,11,13,8,4,4,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19873232,2026-10-21,2026-10-21T19:00:00Z,league,77484090,League phase,5,full_time,2930,Inter,621,Shakhtar Donetsk,1,0,1.016,0.8385,1.48,1.2,13,12,5,4,1,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19873251,2026-10-21,2026-10-21T16:45:00Z,league,77484090,League phase,5,full_time,690,Lille,34,Galatasaray,2,4,1.5878999999999999,1.3203,1.56,1.2,15,10,5,4,2,4,,,,,,,Sportmonks,,,,,,Sportmonks
+19873688,2026-10-21,2026-10-21T19:00:00Z,league,77484090,League phase,5,full_time,340,Club Brugge,271,Lens,3,0,2.6482,1.9397,1.79,1.03,11,19,5,7,3,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19873690,2026-10-21,2026-10-21T19:00:00Z,league,77484090,League phase,5,full_time,3468,Real Madrid,277,RB Leipzig,4,1,3.2588,1.1584,2.46,0.42,18,11,11,6,4,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19873691,2026-10-21,2026-10-21T19:00:00Z,league,77484090,League phase,5,full_time,485,Real Betis,73,Feyenoord,1,0,2.1942000000000004,0.9945000000000002,2.13,0.67,23,12,10,2,1,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19873693,2026-10-21,2026-10-21T19:00:00Z,league,77484090,League phase,5,full_time,15,Aston Villa,321,Viking,3,1,2.9466,0.784,2.55,0.33,21,10,10,3,3,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19873694,2026-10-21,2026-10-21T19:00:00Z,league,77484090,League phase,5,full_time,58,Sporting CP,3369,LASK,2,3,3.1474,1.2916,2.36,0.51,16,11,4,7,2,3,,,,,,,Sportmonks,,,,,,Sportmonks
+19872595,2026-11-03,2026-11-03T20:00:00Z,league,77484090,League phase,5,full_time,83,Barcelona,15,Aston Villa,3,0,2.2429,0.8567,2.25,0.57,16,9,8,1,3,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19872612,2026-11-03,2026-11-03T20:00:00Z,league,77484090,League phase,5,full_time,7980,Atletico Madrid,503,Bayern Munich,0,2,0.6972,2.1419,0.51,2.31,9,19,3,5,0,2,,,,,,,Sportmonks,,,,,,Sportmonks
+19872620,2026-11-03,2026-11-03T20:00:00Z,league,77484090,League phase,5,full_time,14,Manchester United,37,Roma,3,2,2.2323000000000004,1.2829,1.97,0.84,15,7,6,4,3,2,,,,,,,Sportmonks,,,,,,Sportmonks
+19872639,2026-11-03,2026-11-03T20:00:00Z,league,77484090,League phase,5,full_time,3477,Villarreal,591,Paris Saint-Germain,0,6,0.7983,2.8833,0.35,2.52,14,22,2,12,0,6,,,,,,,Sportmonks,,,,,,Sportmonks
+19873229,2026-11-03,2026-11-03T20:00:00Z,league,77484090,League phase,5,full_time,73,Feyenoord,2930,Inter,0,3,0.7659999999999999,1.2348000000000001,0.99,1.72,11,11,2,6,0,3,,,,,,,Sportmonks,,,,,,Sportmonks
+19873252,2026-11-03,2026-11-03T17:45:00Z,league,77484090,League phase,5,full_time,34,Galatasaray,3319,VfB Stuttgart,2,0,1.2189,1.5931,1.12,1.63,13,13,4,5,2,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19873695,2026-11-03,2026-11-03T17:45:00Z,league,77484090,League phase,5,full_time,621,Shakhtar Donetsk,58,Sporting CP,0,1,1.6984000000000001,1.3434,1.61,1.15,14,11,4,3,0,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19873699,2026-11-03,2026-11-03T20:00:00Z,league,77484090,League phase,5,full_time,1668,Bodo/Glimt,690,Lille,0,0,0.5998,0.7626999999999999,1.16,1.46,4,9,4,2,0,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19873700,2026-11-03,2026-11-03T20:00:00Z,league,77484090,League phase,5,full_time,3369,LASK,2417,Slovan Bratislava,4,0,4.2981,0.779,2.82,0.13,29,7,10,5,4,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19872618,2026-11-04,2026-11-04T20:00:00Z,league,77484090,League phase,5,full_time,277,RB Leipzig,9,Manchester City,2,3,1.1026,2.3348,0.68,2.13,14,12,6,5,2,3,,,,,,,Sportmonks,,,,,,Sportmonks
+19872622,2026-11-04,2026-11-04T17:45:00Z,league,77484090,League phase,5,full_time,88,Fenerbahce,8,Liverpool,3,2,1.6903000000000001,2.1368,1.13,1.66,17,22,6,6,3,2,,,,,,,Sportmonks,,,,,,Sportmonks
+19872637,2026-11-04,2026-11-04T20:00:00Z,league,77484090,League phase,5,full_time,216,Slavia Praha,19,Arsenal,1,2,2.0804,1.8277999999999999,1.54,1.25,18,12,6,5,1,2,,,,,,,Sportmonks,,,,,,Sportmonks
+19873235,2026-11-04,2026-11-04T20:00:00Z,league,77484090,League phase,5,full_time,68,Borussia Dortmund,485,Real Betis,2,1,2.6398,0.8936999999999999,2.39,0.46,15,11,6,4,2,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19873241,2026-11-04,2026-11-04T20:00:00Z,league,77484090,League phase,5,full_time,652,Porto,597,Napoli,4,1,2.9069000000000003,1.5718,2.11,0.72,19,11,8,6,4,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19873705,2026-11-04,2026-11-04T17:45:00Z,league,77484090,League phase,5,full_time,781,AEK Athens,3468,Real Madrid,2,3,1.1593,3.5856,0.34,2.55,9,24,5,8,2,3,,,,,,,Sportmonks,,,,,,Sportmonks
+19873707,2026-11-04,2026-11-04T20:00:00Z,league,77484090,League phase,5,full_time,321,Viking,138649,Sabah,4,1,2.9343,1.2728000000000002,2.29,0.56,21,16,8,4,4,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19873708,2026-11-04,2026-11-04T20:00:00Z,league,77484090,League phase,5,full_time,682,PSV,340,Club Brugge,1,2,3.2569999999999997,1.1047,2.48,0.39,27,10,9,3,1,2,,,,,,,Sportmonks,,,,,,Sportmonks
+19873711,2026-11-04,2026-11-04T20:00:00Z,league,77484090,League phase,5,full_time,271,Lens,268,Como,1,9,0.9148000000000001,2.943,0.39,2.48,11,18,3,12,1,9,,,,,,,Sportmonks,,,,,,Sportmonks
+19872597,2026-11-24,2026-11-24T20:00:00Z,league,77484090,League phase,5,full_time,3468,Real Madrid,682,PSV,5,1,3.4589,1.5728,2.33,0.54,24,10,9,1,5,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19872613,2026-11-24,2026-11-24T20:00:00Z,league,77484090,League phase,5,full_time,9,Manchester City,597,Napoli,2,2,1.2008,0.8521,1.62,1.08,18,9,7,3,2,2,,,,,,,Sportmonks,,,,,,Sportmonks
+19872614,2026-11-24,2026-11-24T20:00:00Z,league,77484090,League phase,5,full_time,19,Arsenal,68,Borussia Dortmund,1,1,3.0059,1.2522,2.33,0.53,30,13,4,4,1,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19873236,2026-11-24,2026-11-24T17:45:00Z,league,77484090,League phase,5,full_time,34,Galatasaray,15,Aston Villa,1,0,0.5868,0.3282,1.52,0.99,9,4,2,0,1,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19873713,2026-11-24,2026-11-24T17:45:00Z,league,77484090,League phase,5,full_time,1668,Bodo/Glimt,3369,LASK,1,0,1.3842,0.2471,2.27,0.46,9,5,2,0,1,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19873715,2026-11-24,2026-11-24T20:00:00Z,league,77484090,League phase,5,full_time,73,Feyenoord,652,Porto,0,1,1.1499,1.3848,1.2,1.54,21,9,7,3,0,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19873717,2026-11-24,2026-11-24T20:00:00Z,league,77484090,League phase,5,full_time,268,Como,781,AEK Athens,1,0,1.9891,0.4286,2.43,0.39,19,7,4,3,1,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19873718,2026-11-24,2026-11-24T20:00:00Z,league,77484090,League phase,5,full_time,2417,Slovan Bratislava,485,Real Betis,0,2,0.9253,1.7468,0.83,1.94,12,18,2,6,0,2,,,,,,,Sportmonks,,,,,,Sportmonks
+19873721,2026-11-24,2026-11-24T20:00:00Z,league,77484090,League phase,5,full_time,277,RB Leipzig,271,Lens,3,1,1.6869,0.9343,1.89,0.87,16,11,7,3,3,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19872606,2026-11-25,2026-11-25T17:45:00Z,league,77484090,League phase,5,full_time,138649,Sabah,83,Barcelona,1,4,1.1656,4.4901,0.2,2.74,8,25,3,14,1,4,,,,,,,Sportmonks,,,,,,Sportmonks
+19872619,2026-11-25,2026-11-25T20:00:00Z,league,77484090,League phase,5,full_time,58,Sporting CP,14,Manchester United,2,2,2.7153,1.1525,2.27,0.57,11,7,4,2,2,2,,,,,,,Sportmonks,,,,,,Sportmonks
+19872631,2026-11-25,2026-11-25T20:00:00Z,league,77484090,League phase,5,full_time,340,Club Brugge,8,Liverpool,0,3,1.4532,1.9148,1.1,1.68,17,13,5,4,0,3,,,,,,,Sportmonks,,,,,,Sportmonks
+19872632,2026-11-25,2026-11-25T20:00:00Z,league,77484090,League phase,5,full_time,591,Paris Saint-Germain,37,Roma,2,2,1.8587,2.5162,1.05,1.77,15,13,4,4,2,2,,,,,,,Sportmonks,,,,,,Sportmonks
+19872646,2026-11-25,2026-11-25T20:00:00Z,league,77484090,League phase,5,full_time,690,Lille,503,Bayern Munich,2,1,1.6934,1.1028,1.78,0.98,15,12,3,7,2,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19873228,2026-11-25,2026-11-25T20:00:00Z,league,77484090,League phase,5,full_time,7980,Atletico Madrid,321,Viking,2,0,1.6738,0.5032,2.22,0.55,20,9,9,1,2,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19873231,2026-11-25,2026-11-25T20:00:00Z,league,77484090,League phase,5,full_time,2930,Inter,3319,VfB Stuttgart,2,0,2.4743,1.4035,2.01,0.8,20,13,5,2,2,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19873722,2026-11-25,2026-11-25T17:45:00Z,league,77484090,League phase,5,full_time,216,Slavia Praha,3477,Villarreal,0,1,1.18,0.9882,1.5,1.21,13,7,1,5,0,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19873728,2026-11-25,2026-11-25T20:00:00Z,league,77484090,League phase,5,full_time,621,Shakhtar Donetsk,88,Fenerbahce,0,1,0.4296,1.2215,0.7,2,8,13,2,5,0,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19872590,2026-12-08,2026-12-08T20:00:00Z,league,77484090,League phase,1,unplayed,83,Barcelona,9,Manchester City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19872625,2026-12-08,2026-12-08T20:00:00Z,league,77484090,League phase,1,unplayed,15,Aston Villa,591,Paris Saint-Germain,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19872630,2026-12-08,2026-12-08T20:00:00Z,league,77484090,League phase,1,unplayed,14,Manchester United,277,RB Leipzig,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19872648,2026-12-08,2026-12-08T20:00:00Z,league,77484090,League phase,1,unplayed,503,Bayern Munich,216,Slavia Praha,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19873246,2026-12-08,2026-12-08T20:00:00Z,league,77484090,League phase,1,unplayed,37,Roma,58,Sporting CP,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19873248,2026-12-08,2026-12-08T20:00:00Z,league,77484090,League phase,1,unplayed,597,Napoli,340,Club Brugge,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19873731,2026-12-08,2026-12-08T17:45:00Z,league,77484090,League phase,1,unplayed,321,Viking,73,Feyenoord,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19873732,2026-12-08,2026-12-08T17:45:00Z,league,77484090,League phase,1,unplayed,3477,Villarreal,138649,Sabah,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19873739,2026-12-08,2026-12-08T20:00:00Z,league,77484090,League phase,1,unplayed,781,AEK Athens,34,Galatasaray,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19872591,2026-12-09,2026-12-09T20:00:00Z,league,77484090,League phase,1,unplayed,19,Arsenal,3468,Real Madrid,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19872621,2026-12-09,2026-12-09T20:00:00Z,league,77484090,League phase,1,unplayed,8,Liverpool,652,Porto,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19872644,2026-12-09,2026-12-09T20:00:00Z,league,77484090,League phase,1,unplayed,68,Borussia Dortmund,2930,Inter,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19873740,2026-12-09,2026-12-09T17:45:00Z,league,77484090,League phase,1,unplayed,2417,Slovan Bratislava,621,Shakhtar Donetsk,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19873741,2026-12-09,2026-12-09T17:45:00Z,league,77484090,League phase,1,unplayed,485,Real Betis,268,Como,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19873742,2026-12-09,2026-12-09T20:00:00Z,league,77484090,League phase,1,unplayed,3319,VfB Stuttgart,690,Lille,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19873743,2026-12-09,2026-12-09T20:00:00Z,league,77484090,League phase,1,unplayed,682,PSV,7980,Atletico Madrid,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19873747,2026-12-09,2026-12-09T20:00:00Z,league,77484090,League phase,1,unplayed,271,Lens,1668,Bodo/Glimt,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19873748,2026-12-09,2026-12-09T20:00:00Z,league,77484090,League phase,1,unplayed,3369,LASK,88,Fenerbahce,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19872602,2027-01-19,2027-01-19T20:00:00Z,league,77484090,League phase,1,unplayed,3468,Real Madrid,3369,LASK,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19872611,2027-01-19,2027-01-19T20:00:00Z,league,77484090,League phase,1,unplayed,2930,Inter,8,Liverpool,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19873226,2027-01-19,2027-01-19T17:45:00Z,league,77484090,League phase,1,unplayed,1668,Bodo/Glimt,7980,Atletico Madrid,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19873234,2027-01-19,2027-01-19T20:00:00Z,league,77484090,League phase,1,unplayed,15,Aston Villa,68,Borussia Dortmund,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19873249,2027-01-19,2027-01-19T17:45:00Z,league,77484090,League phase,1,unplayed,34,Galatasaray,73,Feyenoord,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19873751,2027-01-19,2027-01-19T20:00:00Z,league,77484090,League phase,1,unplayed,3319,VfB Stuttgart,340,Club Brugge,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19873752,2027-01-19,2027-01-19T20:00:00Z,league,77484090,League phase,1,unplayed,652,Porto,216,Slavia Praha,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19873755,2027-01-19,2027-01-19T20:00:00Z,league,77484090,League phase,1,unplayed,690,Lille,2417,Slovan Bratislava,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19873757,2027-01-19,2027-01-19T20:00:00Z,league,77484090,League phase,1,unplayed,781,AEK Athens,37,Roma,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19872598,2027-01-20,2027-01-20T20:00:00Z,league,77484090,League phase,1,unplayed,58,Sporting CP,83,Barcelona,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19872607,2027-01-20,2027-01-20T20:00:00Z,league,77484090,League phase,1,unplayed,14,Manchester United,503,Bayern Munich,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19872623,2027-01-20,2027-01-20T20:00:00Z,league,77484090,League phase,1,unplayed,271,Lens,9,Manchester City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19872627,2027-01-20,2027-01-20T20:00:00Z,league,77484090,League phase,1,unplayed,485,Real Betis,19,Arsenal,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19872641,2027-01-20,2027-01-20T20:00:00Z,league,77484090,League phase,1,unplayed,268,Como,591,Paris Saint-Germain,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19873254,2027-01-20,2027-01-20T17:45:00Z,league,77484090,League phase,1,unplayed,138649,Sabah,597,Napoli,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19873758,2027-01-20,2027-01-20T17:45:00Z,league,77484090,League phase,1,unplayed,88,Fenerbahce,3477,Villarreal,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19873760,2027-01-20,2027-01-20T20:00:00Z,league,77484090,League phase,1,unplayed,321,Viking,682,PSV,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19873766,2027-01-20,2027-01-20T20:00:00Z,league,77484090,League phase,1,unplayed,277,RB Leipzig,621,Shakhtar Donetsk,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19872600,2027-01-27,2027-01-27T20:00:00Z,league,77484090,League phase,1,unplayed,621,Shakhtar Donetsk,3468,Real Madrid,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19872604,2027-01-27,2027-01-27T20:00:00Z,league,77484090,League phase,1,unplayed,83,Barcelona,268,Como,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19872615,2027-01-27,2027-01-27T20:00:00Z,league,77484090,League phase,1,unplayed,9,Manchester City,58,Sporting CP,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19872626,2027-01-27,2027-01-27T20:00:00Z,league,77484090,League phase,1,unplayed,591,Paris Saint-Germain,34,Galatasaray,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19872629,2027-01-27,2027-01-27T20:00:00Z,league,77484090,League phase,1,unplayed,3477,Villarreal,14,Manchester United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19872633,2027-01-27,2027-01-27T20:00:00Z,league,77484090,League phase,1,unplayed,8,Liverpool,271,Lens,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19872640,2027-01-27,2027-01-27T20:00:00Z,league,77484090,League phase,1,unplayed,19,Arsenal,138649,Sabah,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19872642,2027-01-27,2027-01-27T20:00:00Z,league,77484090,League phase,1,unplayed,503,Bayern Munich,485,Real Betis,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19872647,2027-01-27,2027-01-27T20:00:00Z,league,77484090,League phase,1,unplayed,7980,Atletico Madrid,88,Fenerbahce,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19873233,2027-01-27,2027-01-27T20:00:00Z,league,77484090,League phase,1,unplayed,2417,Slovan Bratislava,2930,Inter,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19873239,2027-01-27,2027-01-27T20:00:00Z,league,77484090,League phase,1,unplayed,68,Borussia Dortmund,781,AEK Athens,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19873253,2027-01-27,2027-01-27T20:00:00Z,league,77484090,League phase,1,unplayed,597,Napoli,321,Viking,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19873772,2027-01-27,2027-01-27T20:00:00Z,league,77484090,League phase,1,unplayed,340,Club Brugge,1668,Bodo/Glimt,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19873774,2027-01-27,2027-01-27T20:00:00Z,league,77484090,League phase,1,unplayed,682,PSV,3319,VfB Stuttgart,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19873776,2027-01-27,2027-01-27T20:00:00Z,league,77484090,League phase,1,unplayed,216,Slavia Praha,15,Aston Villa,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19873782,2027-01-27,2027-01-27T20:00:00Z,league,77484090,League phase,1,unplayed,37,Roma,690,Lille,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19873783,2027-01-27,2027-01-27T20:00:00Z,league,77484090,League phase,1,unplayed,3369,LASK,652,Porto,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19873784,2027-01-27,2027-01-27T20:00:00Z,league,77484090,League phase,1,unplayed,73,Feyenoord,277,RB Leipzig,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19719891,2026-07-07,2026-07-07T18:45:00Z,qualifying,77482517,1st Qualifying Round,5,full_time,5284,KÍ,266472,Atert Bissen,2,1,,,,,8,6,5,3,2,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19719892,2026-07-07,2026-07-07T16:00:00Z,qualifying,77482517,1st Qualifying Round,5,full_time,10068,Lincoln Red Imps,17303,Inter Club d'Escaldes,3,1,,,,,17,16,9,4,3,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19719895,2026-07-07,2026-07-07T17:30:00Z,qualifying,77482517,1st Qualifying Round,5,full_time,762,Floriana,207,Shamrock Rovers,2,0,,,,,10,8,3,4,2,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19719896,2026-07-07,2026-07-07T19:00:00Z,qualifying,77482517,1st Qualifying Round,5,full_time,2688,Víkingur Reykjavík,7926,Győri ETO,1,0,,,,,16,5,8,0,1,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19719897,2026-07-07,2026-07-07T18:30:00Z,qualifying,77482517,1st Qualifying Round,5,full_time,3877,Borac Banja Luka,3223,Levski Sofia,1,1,,,,,6,16,2,2,1,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19719898,2026-07-07,2026-07-07T16:00:00Z,qualifying,77482517,1st Qualifying Round,5,full_time,138649,Sabah,579,The New Saints,2,0,,,,,13,1,4,0,2,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19719901,2026-07-07,2026-07-07T16:00:00Z,qualifying,77482517,1st Qualifying Round,5,full_time,928,Kauno Žalgiris,148038,Drita,1,1,,,,,5,6,4,1,1,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19719902,2026-07-07,2026-07-07T17:00:00Z,qualifying,77482517,1st Qualifying Round,5,full_time,5492,Vardar,4323,KuPS,0,2,,,,,5,11,2,6,0,2,,,,,,,Sportmonks,,,,,,Sportmonks
+19719903,2026-07-07,2026-07-07T16:00:00Z,qualifying,77482517,1st Qualifying Round,5,full_time,132649,Ararat-Armenia,3546,Riga,2,0,,,,,14,8,6,3,2,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19719904,2026-07-07,2026-07-07T18:30:00Z,qualifying,77482517,1st Qualifying Round,5,full_time,5444,Tre Fiori,11833,Larne,0,1,,,,,2,11,0,4,0,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19719893,2026-07-08,2026-07-08T15:00:00Z,qualifying,77482517,1st Qualifying Round,5,full_time,3108,Kairat Almaty,3712,Sutjeska,2,1,,,,,16,7,7,2,2,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19719894,2026-07-08,2026-07-08T16:00:00Z,qualifying,77482517,1st Qualifying Round,5,full_time,8697,Flora,6392,FC Iberia 1999,2,3,,,,,8,20,4,8,2,3,,,,,,,Sportmonks,,,,,,Sportmonks
+19719899,2026-07-08,2026-07-08T17:00:00Z,qualifying,77482517,1st Qualifying Round,5,full_time,6131,Petrocub,63383,Egnatia Rrogozhinë,1,1,,,,,9,5,3,1,1,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19719900,2026-07-08,2026-07-08T17:00:00Z,qualifying,77482517,1st Qualifying Round,5,full_time,6641,ML Vitebsk,11676,Universitatea Craiova,1,4,,,,,8,13,3,8,1,4,,,,,,,Sportmonks,,,,,,Sportmonks
+19719877,2026-07-14,2026-07-14T16:00:00Z,qualifying,77482517,1st Qualifying Round,5,full_time,17303,Inter Club d'Escaldes,10068,Lincoln Red Imps,1,1,,,,,22,6,11,2,1,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19719879,2026-07-14,2026-07-14T16:00:00Z,qualifying,77482517,1st Qualifying Round,5,full_time,6392,FC Iberia 1999,8697,Flora,2,2,,,,,11,6,7,6,2,2,,,,,,,Sportmonks,,,,,,Sportmonks
+19719880,2026-07-14,2026-07-14T19:00:00Z,qualifying,77482517,1st Qualifying Round,5,full_time,207,Shamrock Rovers,762,Floriana,5,1,,,,,20,5,13,1,5,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19719881,2026-07-14,2026-07-14T17:00:00Z,qualifying,77482517,1st Qualifying Round,5,full_time,7926,Győri ETO,2688,Víkingur Reykjavík,2,2,2.6772,1.1944000000000001,2.23,0.61,12,10,2,2,2,2,,,,,,,Sportmonks,,,,,,Sportmonks
+19719882,2026-07-14,2026-07-14T17:30:00Z,qualifying,77482517,1st Qualifying Round,5,full_time,3223,Levski Sofia,3877,Borac Banja Luka,4,0,,,,,9,2,4,0,4,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19719883,2026-07-14,2026-07-14T17:30:00Z,qualifying,77482517,1st Qualifying Round,5,full_time,579,The New Saints,138649,Sabah,1,2,,,,,10,12,4,6,1,2,,,,,,,Sportmonks,,,,,,Sportmonks
+19719886,2026-07-14,2026-07-14T18:00:00Z,qualifying,77482517,1st Qualifying Round,5,full_time,148038,Drita,928,Kauno Žalgiris,2,3,,,,,9,18,4,12,2,3,,,,,,,Sportmonks,,,,,,Sportmonks
+19719887,2026-07-14,2026-07-14T15:00:00Z,qualifying,77482517,1st Qualifying Round,7,after_extra_time,4323,KuPS,5492,Vardar,2,3,,,,,14,11,4,5,,,,,,,,After extra time.,Sportmonks,,,,,,Sportmonks
+19719888,2026-07-14,2026-07-14T17:00:00Z,qualifying,77482517,1st Qualifying Round,5,full_time,3546,Riga,132649,Ararat-Armenia,3,2,,,,,24,7,8,3,3,2,,,,,,,Sportmonks,,,,,,Sportmonks
+19719889,2026-07-14,2026-07-14T19:00:00Z,qualifying,77482517,1st Qualifying Round,5,full_time,11833,Larne,5444,Tre Fiori,2,1,,,,,12,7,4,3,2,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19719878,2026-07-15,2026-07-15T19:00:00Z,qualifying,77482517,1st Qualifying Round,5,full_time,3712,Sutjeska,3108,Kairat Almaty,0,2,,,,,6,9,1,4,0,2,,,,,,,Sportmonks,,,,,,Sportmonks
+19719884,2026-07-15,2026-07-15T19:00:00Z,qualifying,77482517,1st Qualifying Round,5,full_time,63383,Egnatia Rrogozhinë,6131,Petrocub,6,1,,,,,17,9,10,4,6,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19719885,2026-07-15,2026-07-15T17:30:00Z,qualifying,77482517,1st Qualifying Round,5,full_time,11676,Universitatea Craiova,6641,ML Vitebsk,1,0,,,,,19,12,13,8,1,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19719890,2026-07-15,2026-07-15T18:15:00Z,qualifying,77482517,1st Qualifying Round,5,full_time,266472,Atert Bissen,5284,KÍ,1,2,,,,,8,8,3,4,1,2,,,,,,,Sportmonks,,,,,,Sportmonks
+19721250,2026-07-21,2026-07-21T16:00:00Z,qualifying,77482541,2nd Qualifying Round,5,full_time,132649,Ararat-Armenia,207,Shamrock Rovers,2,0,,,,,4,3,3,1,2,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19721251,2026-07-21,2026-07-21T18:30:00Z,qualifying,77482541,2nd Qualifying Round,5,full_time,3357,Sturm Graz,314,Hearts,4,0,2.5877000000000003,1.4118,2.06,0.76,20,19,6,6,4,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19721252,2026-07-21,2026-07-21T17:00:00Z,qualifying,77482541,2nd Qualifying Round,5,full_time,2905,AGF,302,Lech Poznań,1,4,0.9359,1.374,1.04,1.68,11,17,4,7,1,4,,,,,,,Sportmonks,,,,,,Sportmonks
+19721253,2026-07-21,2026-07-21T18:00:00Z,qualifying,77482541,2nd Qualifying Round,5,full_time,88,Fenerbahce,3781,Górnik Zabrze,1,0,1.6313,0.0885,2.53,0.26,15,2,6,1,1,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19721254,2026-07-21,2026-07-21T18:45:00Z,qualifying,77482541,2nd Qualifying Round,5,full_time,5284,KÍ,928,Kauno Žalgiris,0,0,,,,,10,4,7,0,0,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19721256,2026-07-21,2026-07-21T16:00:00Z,qualifying,77482541,2nd Qualifying Round,5,full_time,138649,Sabah,4323,KuPS,1,0,,,,,13,3,4,1,1,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19721257,2026-07-21,2026-07-21T16:00:00Z,qualifying,77482541,2nd Qualifying Round,5,full_time,6392,FC Iberia 1999,2417,Slovan Bratislava,0,2,,,,,7,7,4,5,0,2,,,,,,,Sportmonks,,,,,,Sportmonks
+19721258,2026-07-21,2026-07-21T19:00:00Z,qualifying,77482541,2nd Qualifying Round,5,full_time,11833,Larne,2673,Crvena Zvezda,0,4,,,,,1,25,0,15,0,4,,,,,,,Sportmonks,,,,,,Sportmonks
+19721259,2026-07-21,2026-07-21T19:00:00Z,qualifying,77482541,2nd Qualifying Round,5,full_time,2688,Víkingur Reykjavík,516,Hapoel Be'er Sheva,2,1,,,,,15,7,4,2,2,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19721260,2026-07-21,2026-07-21T16:00:00Z,qualifying,77482541,2nd Qualifying Round,5,full_time,411,Mjällby,10068,Lincoln Red Imps,3,0,,,,,15,4,4,3,3,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19721262,2026-07-21,2026-07-21T18:00:00Z,qualifying,77482541,2nd Qualifying Round,5,full_time,10655,Thun,674,Dinamo Zagreb,1,1,1.0647,1.1854,1.27,1.45,16,20,3,6,1,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19721255,2026-07-22,2026-07-22T19:00:00Z,qualifying,77482541,2nd Qualifying Round,5,full_time,63383,Egnatia Rrogozhinë,1114,Celje,3,3,,,,,12,6,8,3,3,3,,,,,,,Sportmonks,,,,,,Sportmonks
+19721261,2026-07-22,2026-07-22T17:00:00Z,qualifying,77482541,2nd Qualifying Round,5,full_time,368,Omonia Nicosia,3108,Kairat Almaty,1,0,,,,,5,12,2,3,1,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19721263,2026-07-22,2026-07-22T17:30:00Z,qualifying,77482541,2nd Qualifying Round,5,full_time,3223,Levski Sofia,11676,Universitatea Craiova,1,0,,,,,8,9,4,1,1,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19721237,2026-07-28,2026-07-28T18:45:00Z,qualifying,77482541,2nd Qualifying Round,5,full_time,314,Hearts,3357,Sturm Graz,0,2,1.0934,2.3741,0.66,2.16,15,17,4,9,0,2,,,,,,,Sportmonks,,,,,,Sportmonks
+19721238,2026-07-28,2026-07-28T15:00:00Z,qualifying,77482541,2nd Qualifying Round,5,full_time,4323,KuPS,138649,Sabah,0,2,,,,,7,8,2,4,0,2,,,,,,,Sportmonks,,,,,,Sportmonks
+19721241,2026-07-28,2026-07-28T18:15:00Z,qualifying,77482541,2nd Qualifying Round,8,after_penalties,1114,Celje,63383,Egnatia Rrogozhinë,2,2,,,,,7,4,4,2,,,4,1,,,,After extra time. Celje won the shootout 4–1.,Sportmonks,,,,,,Sportmonks
+19721242,2026-07-28,2026-07-28T19:00:00Z,qualifying,77482541,2nd Qualifying Round,5,full_time,207,Shamrock Rovers,132649,Ararat-Armenia,2,1,,,,,15,5,7,1,2,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19721246,2026-07-28,2026-07-28T16:00:00Z,qualifying,77482541,2nd Qualifying Round,5,full_time,10068,Lincoln Red Imps,411,Mjällby,0,0,,,,,10,14,3,9,0,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19721248,2026-07-28,2026-07-28T18:00:00Z,qualifying,77482541,2nd Qualifying Round,7,after_extra_time,674,Dinamo Zagreb,10655,Thun,3,2,2.6854999999999998,0.9669000000000001,2.36,0.48,32,8,6,3,,,,,,,,After extra time.,Sportmonks,,,,,,Sportmonks
+19721236,2026-07-29,2026-07-29T18:00:00Z,qualifying,77482541,2nd Qualifying Round,5,full_time,2673,Crvena Zvezda,11833,Larne,5,0,,,,,24,1,14,0,5,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19721239,2026-07-29,2026-07-29T17:00:00Z,qualifying,77482541,2nd Qualifying Round,8,after_penalties,302,Lech Poznań,2905,AGF,1,4,2.507,2.3352,1.5,1.32,18,14,9,6,,,3,4,,,,After extra time. AGF won the shootout 4–3.,Sportmonks,,,,,,Sportmonks
+19721240,2026-07-29,2026-07-29T18:00:00Z,qualifying,77482541,2nd Qualifying Round,5,full_time,3781,Górnik Zabrze,88,Fenerbahce,1,1,0.6508,2.8029,0.3,2.58,15,14,6,2,1,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19721243,2026-07-29,2026-07-29T18:15:00Z,qualifying,77482541,2nd Qualifying Round,5,full_time,2417,Slovan Bratislava,6392,FC Iberia 1999,1,1,,,,,14,8,5,4,1,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19721244,2026-07-29,2026-07-29T16:00:00Z,qualifying,77482541,2nd Qualifying Round,5,full_time,928,Kauno Žalgiris,5284,KÍ,1,0,,,,,3,2,3,1,1,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19721245,2026-07-29,2026-07-29T17:30:00Z,qualifying,77482541,2nd Qualifying Round,5,full_time,516,Hapoel Be'er Sheva,2688,Víkingur Reykjavík,2,0,,,,,7,3,3,2,2,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19721247,2026-07-29,2026-07-29T15:00:00Z,qualifying,77482541,2nd Qualifying Round,8,after_penalties,3108,Kairat Almaty,368,Omonia Nicosia,1,0,,,,,25,2,10,0,,,6,5,,,,After extra time. Kairat won the shootout 6–5.,Sportmonks,,,,,,Sportmonks
+19721249,2026-07-29,2026-07-29T17:30:00Z,qualifying,77482541,2nd Qualifying Round,5,full_time,11676,Universitatea Craiova,3223,Levski Sofia,2,2,,,,,9,7,3,5,2,2,,,,,,,Sportmonks,,,,,,Sportmonks
+19766306,2026-08-04,2026-08-04T17:30:00Z,qualifying,77483020,3rd Qualifying Round,5,full_time,3223,Levski Sofia,3108,Kairat Almaty,1,0,,,,,11,1,4,0,1,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19766307,2026-08-04,2026-08-04T18:00:00Z,qualifying,77483020,3rd Qualifying Round,5,full_time,2727,Sparta Praha,79,Lyon,2,1,1.2742,1.4129999999999998,1.27,1.47,9,11,3,4,2,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19766309,2026-08-04,2026-08-04T18:00:00Z,qualifying,77483020,3rd Qualifying Round,5,full_time,3958,Union Saint-Gilloise,1668,Bodo/Glimt,3,3,,,,,9,5,4,3,3,3,,,,,,,Sportmonks,,,,,,Sportmonks
+19766310,2026-08-04,2026-08-04T18:00:00Z,qualifying,77483020,3rd Qualifying Round,5,full_time,602,Olympiacos,494,Nijmegen,0,0,0.5761000000000001,1.2692,0.8,1.9,11,13,5,4,0,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19766311,2026-08-04,2026-08-04T17:30:00Z,qualifying,77483020,3rd Qualifying Round,5,full_time,516,Hapoel Be'er Sheva,2673,Crvena Zvezda,1,0,,,,,4,11,2,7,1,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19766312,2026-08-04,2026-08-04T16:00:00Z,qualifying,77483020,3rd Qualifying Round,5,full_time,132649,Ararat-Armenia,1114,Celje,2,1,,,,,8,15,2,5,2,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19766314,2026-08-04,2026-08-04T16:00:00Z,qualifying,77483020,3rd Qualifying Round,5,full_time,411,Mjällby,2417,Slovan Bratislava,1,2,,,,,6,8,2,3,1,2,,,,,,,Sportmonks,,,,,,Sportmonks
+19766315,2026-08-04,2026-08-04T18:00:00Z,qualifying,77483020,3rd Qualifying Round,5,full_time,674,Dinamo Zagreb,928,Kauno Žalgiris,5,0,,,,,12,2,7,0,5,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19766308,2026-08-05,2026-08-05T18:00:00Z,qualifying,77483020,3rd Qualifying Round,5,full_time,88,Fenerbahce,3357,Sturm Graz,2,0,1.4857,0.32399999999999995,2.26,0.49,17,5,10,1,2,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19766313,2026-08-05,2026-08-05T17:10:00Z,qualifying,77483020,3rd Qualifying Round,5,full_time,2905,AGF,138649,Sabah,2,1,0.7896,0.7835999999999999,1.33,1.32,10,15,3,4,2,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19766296,2026-08-11,2026-08-11T19:00:00Z,qualifying,77483020,3rd Qualifying Round,5,full_time,79,Lyon,2727,Sparta Praha,3,0,2.1749,0.6612,2.34,0.48,19,6,11,1,3,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19766297,2026-08-11,2026-08-11T18:30:00Z,qualifying,77483020,3rd Qualifying Round,5,full_time,3357,Sturm Graz,88,Fenerbahce,0,1,1.2018,1.9517,0.91,1.86,19,11,2,6,0,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19766298,2026-08-11,2026-08-11T16:00:00Z,qualifying,77483020,3rd Qualifying Round,7,after_extra_time,1668,Bodo/Glimt,3958,Union Saint-Gilloise,3,2,3.8483,2.6653000000000002,1.96,0.9,23,19,9,5,,,,,,,,After extra time.,Sportmonks,,,,,,Sportmonks
+19766299,2026-08-11,2026-08-11T17:30:00Z,qualifying,77483020,3rd Qualifying Round,7,after_extra_time,494,Nijmegen,602,Olympiacos,2,1,1.9696000000000002,1.1217000000000001,1.93,0.85,17,10,7,2,,,,,,,,After extra time.,Sportmonks,,,,,,Sportmonks
+19766300,2026-08-11,2026-08-11T18:00:00Z,qualifying,77483020,3rd Qualifying Round,5,full_time,2673,Crvena Zvezda,516,Hapoel Be'er Sheva,0,2,,,,,9,8,2,6,0,2,,,,,,,Sportmonks,,,,,,Sportmonks
+19766301,2026-08-11,2026-08-11T18:15:00Z,qualifying,77483020,3rd Qualifying Round,5,full_time,1114,Celje,132649,Ararat-Armenia,2,0,,,,,10,4,7,3,2,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19766302,2026-08-11,2026-08-11T16:00:00Z,qualifying,77483020,3rd Qualifying Round,5,full_time,138649,Sabah,2905,AGF,4,0,2.9019000000000004,1.2344,2.3,0.55,29,14,10,5,4,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19766303,2026-08-11,2026-08-11T15:00:00Z,qualifying,77483020,3rd Qualifying Round,5,full_time,3108,Kairat Almaty,3223,Levski Sofia,0,1,1.3373999999999997,0.7841,1.78,0.94,21,9,7,2,0,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19766304,2026-08-11,2026-08-11T18:15:00Z,qualifying,77483020,3rd Qualifying Round,5,full_time,2417,Slovan Bratislava,411,Mjällby,2,0,,,,,11,5,4,1,2,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19766305,2026-08-11,2026-08-11T17:00:00Z,qualifying,77483020,3rd Qualifying Round,5,full_time,928,Kauno Žalgiris,674,Dinamo Zagreb,1,2,,,,,13,9,6,6,1,2,,,,,,,Sportmonks,,,,,,Sportmonks
+19788362,2026-08-18,2026-08-18T19:00:00Z,qualifying,77483291,Play-offs,5,full_time,88,Fenerbahce,79,Lyon,1,1,0.6473,0.9245,1.09,1.56,12,12,5,5,1,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19788365,2026-08-18,2026-08-18T19:00:00Z,qualifying,77483291,Play-offs,5,full_time,674,Dinamo Zagreb,321,Viking,2,2,2.5125,0.8111999999999999,2.39,0.45,23,6,4,3,2,2,,,,,,,Sportmonks,,,,,,Sportmonks
+19788367,2026-08-18,2026-08-18T19:00:00Z,qualifying,77483291,Play-offs,5,full_time,3223,Levski Sofia,781,AEK Athens,0,0,1.0779,1.0501,1.37,1.33,15,12,3,1,0,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19788361,2026-08-19,2026-08-19T19:00:00Z,qualifying,77483291,Play-offs,5,full_time,494,Nijmegen,1668,Bodo/Glimt,1,3,2.0003,1.8378999999999999,1.49,1.3,22,8,6,4,1,3,,,,,,,Sportmonks,,,,,,Sportmonks
+19788363,2026-08-19,2026-08-19T19:00:00Z,qualifying,77483291,Play-offs,5,full_time,516,Hapoel Be'er Sheva,138649,Sabah,2,1,1.7785,0.5814,2.21,0.57,18,8,7,5,2,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19788364,2026-08-19,2026-08-19T19:00:00Z,qualifying,77483291,Play-offs,5,full_time,2417,Slovan Bratislava,1114,Celje,1,1,1.7296,0.4933,2.26,0.52,15,8,2,4,1,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19788366,2026-08-19,2026-08-19T19:00:00Z,qualifying,77483291,Play-offs,5,full_time,53,Celtic,3369,LASK,3,0,0.993,1.4845,1.02,1.72,17,20,7,8,3,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19788354,2026-08-25,2026-08-25T19:00:00Z,qualifying,77483291,Play-offs,5,full_time,1668,Bodo/Glimt,494,Nijmegen,3,0,3.1353999999999997,0.195,2.85,0.09,21,3,9,2,3,0,,,,,,,Sportmonks,,,,,,Sportmonks
+19788356,2026-08-25,2026-08-25T16:45:00Z,qualifying,77483291,Play-offs,7,after_extra_time,138649,Sabah,516,Hapoel Be'er Sheva,5,2,4.1290000000000004,1.3108,2.62,0.29,35,14,13,5,,,,,,,,After extra time.,Sportmonks,,,,,,Sportmonks
+19788358,2026-08-25,2026-08-25T19:00:00Z,qualifying,77483291,Play-offs,7,after_extra_time,3369,LASK,53,Celtic,5,1,4.491,0.7268000000000001,2.85,0.1,40,8,8,3,,,,,,,,After extra time.,Sportmonks,,,,,,Sportmonks
+19788355,2026-08-26,2026-08-26T19:00:00Z,qualifying,77483291,Play-offs,5,full_time,79,Lyon,88,Fenerbahce,1,2,1.4886000000000001,2.6387,0.78,2.04,17,16,6,7,1,2,,,,,,,Sportmonks,,,,,,Sportmonks
+19788357,2026-08-26,2026-08-26T19:00:00Z,qualifying,77483291,Play-offs,7,after_extra_time,1114,Celje,2417,Slovan Bratislava,1,2,3.4694,1.3235,2.45,0.43,20,17,7,8,,,,,,,,After extra time.,Sportmonks,,,,,,Sportmonks
+19788359,2026-08-26,2026-08-26T19:00:00Z,qualifying,77483291,Play-offs,5,full_time,321,Viking,674,Dinamo Zagreb,3,1,1.8207000000000002,1.9222,1.33,1.45,13,20,8,4,3,1,,,,,,,Sportmonks,,,,,,Sportmonks
+19788360,2026-08-26,2026-08-26T19:00:00Z,qualifying,77483291,Play-offs,5,full_time,781,AEK Athens,3223,Levski Sofia,4,0,2.7533,0.6258,2.57,0.3,18,11,7,3,4,0,,,,,,,Sportmonks,,,,,,Sportmonks

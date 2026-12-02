@@ -239,7 +239,7 @@ def footer_html(latest_played: date | datetime | None = None) -> str:
         "</li>"
         "<li>"
         '<span class="ucl-footer-item-title">Peserta &amp; Jadwal UCL 2026/27</span>'
-        '<span class="ucl-footer-item-desc">: 36 klub, 144 proyeksi laga.</span>'
+        '<span class="ucl-footer-item-desc">: 36 klub, 144 laga (90 aktual, 54 simulasi).</span>'
         "</li>"
         "</ul>"
         "</div>"

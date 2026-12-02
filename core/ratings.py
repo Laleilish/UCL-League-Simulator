@@ -144,8 +144,10 @@ def estimate_ratings(
     age_days = np.array([max((reference_date - day).days, 0) for day in dates], dtype=float)
     decay = np.power(0.5, age_days / config.half_life_days)
     competition = played["competition"].astype(str).str.strip().str.upper()
-    is_ucl = competition.str.startswith("UCL")
-    competition_weight = np.where(is_ucl, 1.0, config.domestic_weight)
+    is_ucl_main = competition.str.startswith("UCL") & ~competition.str.contains(
+        "QUALIFYING"
+    )
+    competition_weight = np.where(is_ucl_main, 1.0, config.domestic_weight)
     weights = decay * competition_weight
 
     if not np.isfinite(weights).all() or weights.sum() <= 0:

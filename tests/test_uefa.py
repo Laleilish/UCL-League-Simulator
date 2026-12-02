@@ -32,9 +32,17 @@ def test_canonical_aliases_and_validate_matches(matches):
         "Man City": "Manchester City",
         "Man Utd": "Manchester United",
         "Bayern München": "Bayern Munich",
+        "FC Bayern München": "Bayern Munich",
+        "FC Barcelona": "Barcelona",
+        "LOSC Lille": "Lille",
         "Paris": "Paris Saint-Germain",
+        "Paris Saint Germain": "Paris Saint-Germain",
         "Atleti": "Atletico Madrid",
         "B. Dortmund": "Borussia Dortmund",
+        "Bodø / Glimt": "Bodo/Glimt",
+        "Olympiacos F.C.": "Olympiacos",
+        "Olympique Lyonnais": "Lyon",
+        "NEC Nijmegen": "Nijmegen",
         "Shakhtar": "Shakhtar Donetsk",
         "S. Bratislava": "Slovan Bratislava",
     }
@@ -44,15 +52,53 @@ def test_canonical_aliases_and_validate_matches(matches):
     ucl = matches[matches["competition"] == "UCL"].copy()
     raw_variant = ucl.copy()
     raw_variant["home"] = raw_variant["home"].replace(
-        {"Manchester City": "Man City", "Manchester United": "Man Utd"}
+        {"Manchester City": "Man City", "Manchester United": "Man Utd", "Barcelona": "FC Barcelona"}
     )
     raw_variant["away"] = raw_variant["away"].replace(
-        {"Bayern Munich": "Bayern München", "Paris Saint-Germain": "Paris"}
+        {
+            "Bayern Munich": "FC Bayern München",
+            "Paris Saint-Germain": "Paris Saint Germain",
+            "Lille": "LOSC Lille",
+        }
     )
     cleaned = validate_matches(raw_variant)
     cleaned_teams = set(cleaned["home"]) | set(cleaned["away"])
-    assert {"Manchester City", "Manchester United", "Bayern Munich", "Paris Saint-Germain"} <= cleaned_teams
-    assert not ({"Man City", "Man Utd", "Bayern München", "Paris"} & cleaned_teams)
+    assert {
+        "Manchester City",
+        "Manchester United",
+        "Barcelona",
+        "Bayern Munich",
+        "Paris Saint-Germain",
+        "Lille",
+    } <= cleaned_teams
+    assert not (
+        {
+            "Man City",
+            "Man Utd",
+            "FC Barcelona",
+            "FC Bayern München",
+            "Paris Saint Germain",
+            "LOSC Lille",
+        }
+        & cleaned_teams
+    )
+
+
+def test_ucl_2026_27_fixtures_and_qualifying_structure(matches):
+    ucl = matches[matches["competition"] == "UCL"]
+    assert len(ucl) == 144
+    assert ucl["home_goals"].notna().sum() == 90
+    assert ucl["home_goals"].isna().sum() == 54
+
+    ucl_teams = set(ucl["home"]) | set(ucl["away"])
+    assert len(ucl_teams) == 36
+    assert (ucl["home"].value_counts() == 4).all()
+    assert (ucl["away"].value_counts() == 4).all()
+
+    qualifying = matches[matches["competition"] == "UCL 2026/27 Qualifying"]
+    assert len(qualifying) == 90
+    assert qualifying["home_goals"].notna().all()
+    assert qualifying["away_goals"].notna().all()
 
 
 def test_uefa_priors_have_no_leakage_before_2026_27():
@@ -69,7 +115,7 @@ def test_uefa_priors_have_no_leakage_before_2026_27():
     assert club_assocs_pre["Sporting CP"] == "Portugal"
 
 
-def test_uefa_priors_calibrate_cross_league_and_zero_match_teams(matches):
+def test_uefa_priors_calibrate_cross_league_ratings(matches):
     all_teams = tuple(sorted(set(matches["home"]) | set(matches["away"])))
     ratings = estimate_ratings(matches, teams=all_teams)
 
@@ -81,23 +127,27 @@ def test_uefa_priors_calibrate_cross_league_and_zero_match_teams(matches):
     assert strength("Aston Villa") > strength("AEK Athens")
     assert strength("Manchester United") > strength("Viking")
 
-    assert (
-        strength("Shakhtar Donetsk")
-        > strength("Slovan Bratislava")
-        > strength("LASK")
-        > strength("Sabah")
-        > strength("Viking")
+
+def test_zero_match_teams_follow_uefa_priors_and_revert_when_disabled(matches):
+    zero_match_clubs = ("LASK", "Sabah", "Shakhtar Donetsk", "Slovan Bratislava", "Viking")
+    is_played = matches["home_goals"].notna() & matches["away_goals"].notna()
+    involves_zero_club = matches["home"].isin(zero_match_clubs) | matches["away"].isin(
+        zero_match_clubs
     )
+    masked = matches[~(is_played & involves_zero_club)].copy()
 
-
-def test_disabling_uefa_priors_restores_uniform_zero_match_ratings(matches):
-    all_teams = tuple(sorted(set(matches["home"]) | set(matches["away"])))
-    with_uefa = estimate_ratings(matches, teams=all_teams, config=RatingConfig(use_uefa_priors=True))
-    without_uefa = estimate_ratings(matches, teams=all_teams, config=RatingConfig(use_uefa_priors=False))
+    all_teams = tuple(sorted(set(masked["home"]) | set(masked["away"])))
+    with_uefa = estimate_ratings(masked, teams=all_teams, config=RatingConfig(use_uefa_priors=True))
+    without_uefa = estimate_ratings(masked, teams=all_teams, config=RatingConfig(use_uefa_priors=False))
 
     assert not np.allclose(with_uefa.attack, without_uefa.attack)
 
-    zero_match_clubs = ("LASK", "Sabah", "Shakhtar Donetsk", "Slovan Bratislava", "Viking")
+    prior_ordered = [
+        with_uefa.attack_of(team) / with_uefa.defence_of(team)
+        for team in ("Shakhtar Donetsk", "Slovan Bratislava", "LASK", "Sabah", "Viking")
+    ]
+    assert prior_ordered == sorted(prior_ordered, reverse=True)
+
     neutral_strengths = [
         without_uefa.attack_of(team) / without_uefa.defence_of(team)
         for team in zero_match_clubs
