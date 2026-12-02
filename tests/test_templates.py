@@ -119,6 +119,27 @@ def test_about_page_contains_developers_and_lecturer():
     assert "Dosen Pengampu" in html
     assert html.index("Mahasiswa Pengembang") < html.index("Dosen Pengampu")
     assert "\n    " not in html
+    assert html.count('<div class="ucl-ab-dev-photo"><img') == 3
+    assert html.count('src="data:image/png;base64,') == 3
+    assert '<div class="ucl-ab-lec-photo" aria-hidden="true"><svg' in html
+
+
+def test_about_page_falls_back_to_svg_when_photo_missing():
+    html = about_cards_html(
+        developers=(
+            {
+                "name": "Tester Tanpa Foto",
+                "id_label": "TIM INTI · 99",
+                "role": "Penguji",
+                "description": "Deskripsi uji.",
+                "cohort": "Probabilitas & Statistika",
+                "modules": "tests/",
+                "photo": "missing.png",
+            },
+        )
+    )
+    assert '<div class="ucl-ab-dev-photo" aria-hidden="true"><svg' in html
+    assert 'src="data:image/png;base64,' not in html
 
 
 def test_app_mark_data_uri_reloads_when_file_changes(tmp_path, monkeypatch):

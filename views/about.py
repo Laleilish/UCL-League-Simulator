@@ -2,11 +2,23 @@
 
 from __future__ import annotations
 
+import base64
+from functools import lru_cache
 from html import escape
+from pathlib import Path
+from stat import S_ISREG
 
 import streamlit as st
 
 from ui.components import initials
+
+DEV_PHOTO_DIR = Path(__file__).resolve().parent.parent / "assets" / "depelover"
+_IMAGE_MIME: dict[str, str] = {
+    ".png": "image/png",
+    ".jpg": "image/jpeg",
+    ".jpeg": "image/jpeg",
+    ".webp": "image/webp",
+}
 
 LECTURER_INFO: dict[str, str] = {
     "name": "Dosen Pengampu Probabilitas & Statistika",
@@ -19,6 +31,7 @@ LECTURER_INFO: dict[str, str] = {
         "dan interpretasi hasil agar sesuai dengan prinsip probabilitas dan statistika."
     ),
     "department": "Program Studi Teknik Informatika · Fakultas Ilmu Komputer",
+    "photo": "",
 }
 
 DEVELOPERS: tuple[dict[str, str], ...] = (
@@ -34,6 +47,7 @@ DEVELOPERS: tuple[dict[str, str], ...] = (
         "cohort": "Probabilitas & Statistika",
         "modules": "core/ratings.py · core/simulate.py · core/pipeline.py",
         "accent": "#FFB800",
+        "photo": "febri.png",
     },
     {
         "name": "Ilyassa Putra",
@@ -47,6 +61,7 @@ DEVELOPERS: tuple[dict[str, str], ...] = (
         "cohort": "Probabilitas & Statistika",
         "modules": "views/dashboard.py · views/tabel.py · views/simulator.py · ui/",
         "accent": "#E09E00",
+        "photo": "ilyas.png",
     },
     {
         "name": "Raden Hamizan Rizky Kusuma",
@@ -60,6 +75,7 @@ DEVELOPERS: tuple[dict[str, str], ...] = (
         "cohort": "Probabilitas & Statistika",
         "modules": "views/head_to_head.py · views/statistik.py · views/metodologi.py · core/stats.py",
         "accent": "#C68A00",
+        "photo": "raden.png",
     },
 )
 
@@ -107,6 +123,52 @@ def _avatar_svg(label: str, is_lecturer: bool = False) -> str:
         "</svg>"
         "</div>"
     )
+
+
+@lru_cache(maxsize=16)
+def _read_image_data_uri(
+    path: Path, mime: str, mtime_ns: int, ctime_ns: int, size: int
+) -> str:
+    """Read and base64-encode a local portrait image keyed by file metadata."""
+    encoded = base64.b64encode(path.read_bytes()).decode("ascii")
+    return f"data:{mime};base64,{encoded}"
+
+
+def _photo_data_uri(filename: str | None) -> str | None:
+    """Return a cached data URI for a portrait inside DEV_PHOTO_DIR, or None."""
+    if not filename:
+        return None
+    path = DEV_PHOTO_DIR / filename
+    mime = _IMAGE_MIME.get(path.suffix.lower())
+    if not mime:
+        return None
+    try:
+        file_stat = path.stat()
+        if not S_ISREG(file_stat.st_mode):
+            return None
+        return _read_image_data_uri(
+            path,
+            mime,
+            file_stat.st_mtime_ns,
+            file_stat.st_ctime_ns,
+            file_stat.st_size,
+        )
+    except OSError:
+        return None
+
+
+def _avatar_html(
+    name: str,
+    label: str,
+    photo: str | None = None,
+    is_lecturer: bool = False,
+) -> str:
+    """Render a portrait photo when available, otherwise fall back to an SVG tile."""
+    uri = _photo_data_uri(photo)
+    if uri:
+        photo_class = "ucl-ab-lec-photo" if is_lecturer else "ucl-ab-dev-photo"
+        return f'<div class="{photo_class}"><img src="{uri}" alt="{escape(name)}" loading="lazy" /></div>'
+    return _avatar_svg(label, is_lecturer=is_lecturer)
 
 
 def _code_icon_svg() -> str:
@@ -171,7 +233,7 @@ def about_cards_html(
         dev_cards.append(
             '<div class="ucl-ab-dev-card">'
             '<div class="ucl-ab-dev-head">'
-            f"{_avatar_svg(badge_letters, is_lecturer=False)}"
+            f"{_avatar_html(name, badge_letters, photo=dev.get('photo'), is_lecturer=False)}"
             f'<span class="ucl-ab-dev-id">{escape(dev["id_label"])}</span>'
             "</div>"
             f'<h3 class="ucl-ab-dev-name">{escape(name)}</h3>'
@@ -209,7 +271,7 @@ def about_cards_html(
         '<span class="ucl-ab-sec-sub">Bimbingan Akademik dan Metodologi</span>'
         "</div>"
         '<div class="ucl-ab-lec-card">'
-        f"{_avatar_svg(lec_initials, is_lecturer=True)}"
+        f"{_avatar_html(lec_name, lec_initials, photo=lecturer.get('photo'), is_lecturer=True)}"
         '<div class="ucl-ab-lec-body">'
         '<div class="ucl-ab-lec-badges">'
         f'<span class="ucl-ab-lec-pill">{escape(lecturer["badge"])}</span>'

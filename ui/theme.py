@@ -1010,10 +1010,13 @@ table.ucl-table td.is-muted { color: var(--muted); font-weight: 600; }
   border: 1px solid rgba(26, 20, 0, 0.10);
   box-shadow: 0 4px 10px rgba(26, 20, 0, 0.07);
 }
-.ucl-ab-dev-photo svg {
+.ucl-ab-dev-photo svg,
+.ucl-ab-dev-photo img {
   width: 100%;
   height: 100%;
   display: block;
+  object-fit: cover;
+  object-position: center top;
 }
 .ucl-ab-dev-id {
   font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
@@ -1106,10 +1109,13 @@ table.ucl-table td.is-muted { color: var(--muted); font-weight: 600; }
   border: 1px solid rgba(26, 20, 0, 0.12);
   box-shadow: 0 8px 20px rgba(26, 20, 0, 0.10);
 }
-.ucl-ab-lec-photo svg {
+.ucl-ab-lec-photo svg,
+.ucl-ab-lec-photo img {
   width: 100%;
   height: 100%;
   display: block;
+  object-fit: cover;
+  object-position: center top;
 }
 .ucl-ab-lec-body {
   flex: 1 1 0;
