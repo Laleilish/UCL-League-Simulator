@@ -235,13 +235,11 @@ def footer_html(latest_played: date | datetime | None = None) -> str:
         "</li>"
         "<li>"
         '<span class="ucl-footer-item-title">Histori UCL 2025/26</span>'
-        '<span class="ucl-footer-item-desc">: 189 laga league phase hingga final '
-        "<code>ucl_2025_26.csv</code>.</span>"
+        '<span class="ucl-footer-item-desc">: 189 laga league phase hingga final.</span>'
         "</li>"
         "<li>"
         '<span class="ucl-footer-item-title">Peserta &amp; Jadwal UCL 2026/27</span>'
-        '<span class="ucl-footer-item-desc">: 36 klub, 144 proyeksi laga '
-        "<code>ucl_2026_27_teams.csv</code>.</span>"
+        '<span class="ucl-footer-item-desc">: 36 klub, 144 proyeksi laga.</span>'
         "</li>"
         "</ul>"
         "</div>"

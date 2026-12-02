@@ -11,12 +11,12 @@ from ui.components import initials
 LECTURER_INFO: dict[str, str] = {
     "name": "Dosen Pengampu Probabilitas & Statistika",
     "badge": "Dosen Pengampu",
-    "id_label": "MK · PROBABILITAS & STATISTIKA",
-    "title": "Pembimbing Utama · Probabilitas, Statistika & Pemodelan Stokastik",
+    "id_label": "MATA KULIAH · PROBABILITAS & STATISTIKA",
+    "title": "Pembimbing Proyek Probabilitas dan Statistika",
     "description": (
-        "Mengarahkan metodologi pemodelan distribusi Poisson, validasi simulasi "
-        "Monte Carlo, pengujian hipotesis Chi-square, serta meninjau ketepatan "
-        "interpretasi statistik sepanjang pengembangan aplikasi SiKupingBesar."
+        "Membimbing penerapan model Poisson, simulasi Monte Carlo, dan uji "
+        "chi-square dalam pengembangan SiKupingBesar. Turut meninjau metode "
+        "dan interpretasi hasil agar sesuai dengan prinsip probabilitas dan statistika."
     ),
     "department": "Program Studi Teknik Informatika · Fakultas Ilmu Komputer",
 }
@@ -25,11 +25,11 @@ DEVELOPERS: tuple[dict[str, str], ...] = (
     {
         "name": "Febriansyah Nugraha",
         "id_label": "TIM INTI · 01",
-        "role": "Engine & Statistical Modeling",
+        "role": "Simulasi & Pemodelan Statistik",
         "description": (
-            "Merancang estimasi parameter serang-bertahan model Poisson, peluruhan "
-            "form eksponensial, mesin simulasi Monte Carlo tervektorisasi, serta "
-            "validasi skema dataset pertandingan."
+            "Mengembangkan model kekuatan serangan dan pertahanan tim serta "
+            "simulasi Monte Carlo. Mengolah performa terkini tim dan memeriksa "
+            "konsistensi data pertandingan sebagai dasar perhitungan."
         ),
         "cohort": "Probabilitas & Statistika",
         "modules": "core/ratings.py · core/simulate.py · core/pipeline.py",
@@ -38,11 +38,11 @@ DEVELOPERS: tuple[dict[str, str], ...] = (
     {
         "name": "Ilyassa Putra",
         "id_label": "TIM INTI · 02",
-        "role": "UI/UX & Frontend Lead",
+        "role": "Desain Antarmuka & Pengalaman Pengguna",
         "description": (
-            "Merancang sistem desain antarmuka bertema UCL, arsitektur komponen "
-            "tabel dan navigasi responsif, kartu kandidat juara, serta panel "
-            "kontrol parameter di halaman Simulator."
+            "Merancang tampilan bertema Liga Champions dengan navigasi yang "
+            "mudah digunakan. Mengembangkan tabel, kartu kandidat juara, dan "
+            "pengaturan simulasi agar informasi lebih mudah dipahami."
         ),
         "cohort": "Probabilitas & Statistika",
         "modules": "views/dashboard.py · views/tabel.py · views/simulator.py · ui/",
@@ -51,11 +51,11 @@ DEVELOPERS: tuple[dict[str, str], ...] = (
     {
         "name": "Raden Hamizan Rizky Kusuma",
         "id_label": "TIM INTI · 03",
-        "role": "Analytics & Model Validation",
+        "role": "Analisis & Validasi Model",
         "description": (
-            "Mengembangkan analisis duel Head-to-Head & arena taktikal, grafik "
-            "konvergensi Law of Large Numbers, uji kecocokan Chi-square, evaluasi "
-            "Brier score 1X2, dan dokumentasi Metodologi."
+            "Mengembangkan analisis pertemuan antartim dan mengevaluasi hasil "
+            "simulasi melalui hukum bilangan besar, uji chi-square, dan skor Brier. "
+            "Menyusun dokumentasi metode agar proses perhitungan mudah diikuti."
         ),
         "cohort": "Probabilitas & Statistika",
         "modules": "views/head_to_head.py · views/statistik.py · views/metodologi.py · core/stats.py",
@@ -148,15 +148,15 @@ def about_cards_html(
     header_html = (
         '<div class="ucl-ab-hero">'
         '<div class="ucl-ab-eyebrow-row">'
-        '<span class="ucl-ab-kredit-pill"><i class="ucl-ab-dot"></i>Kredit &amp; Kontributor</span>'
+
         '<span class="ucl-ab-version">v1.0.0 &middot; TA 2026/2027</span>'
         "</div>"
-        '<h1 class="ucl-ab-title">Tim Pengembang<br/>&amp; Kredit Aplikasi</h1>'
+        '<h1 class="ucl-ab-title">Di Balik SiKupingBesar</h1>'
         '<p class="ucl-ab-lede">'
-        "Aplikasi web SiKupingBesar dirancang dan dibangun oleh tiga mahasiswa "
-        "pada mata kuliah Probabilitas dan Statistika di bawah bimbingan satu "
-        "dosen pengampu sebagai wujud kolaborasi pemodelan stokastik Poisson "
-        "dan simulasi Monte Carlo."
+        "SiKupingBesar dikembangkan oleh tiga mahasiswa sebagai proyek mata kuliah "
+        "Probabilitas dan Statistika dengan bimbingan dosen pengampu. Aplikasi ini "
+        "menggunakan model Poisson dan simulasi Monte Carlo untuk mengeksplorasi "
+        "peluang hasil pertandingan dan perjalanan tim di Liga Champions."
         "</p>"
         "</div>"
         '<hr class="ucl-ab-divider" />'
@@ -193,7 +193,7 @@ def about_cards_html(
         '<h2 class="ucl-ab-sec-title">Mahasiswa Pengembang</h2>'
         f'<span class="ucl-ab-count">{len(developers)}</span>'
         "</div>"
-        '<span class="ucl-ab-sec-sub">Tim Inti Perancangan &amp; Implementasi</span>'
+        '<span class="ucl-ab-sec-sub">Perancangan dan Pengembangan Aplikasi</span>'
         "</div>"
         f'<div class="ucl-ab-dev-grid">{"".join(dev_cards)}</div>'
     )
@@ -206,7 +206,7 @@ def about_cards_html(
         '<div class="ucl-ab-sec-left">'
         '<h2 class="ucl-ab-sec-title">Dosen Pengampu</h2>'
         "</div>"
-        '<span class="ucl-ab-sec-sub">Pembimbing Akademik &amp; Pengarah Proyek</span>'
+        '<span class="ucl-ab-sec-sub">Bimbingan Akademik dan Metodologi</span>'
         "</div>"
         '<div class="ucl-ab-lec-card">'
         f"{_avatar_svg(lec_initials, is_lecturer=True)}"
@@ -221,7 +221,7 @@ def about_cards_html(
         '<div class="ucl-ab-lec-foot">'
         f'<span class="ucl-ab-lec-dept">{escape(lecturer["department"])}</span>'
         '<div class="ucl-ab-lec-actions">'
-        f'<span class="ucl-ab-btn-light">{_mail_icon_svg()}<span>Surel Akademik</span></span>'
+        f'<span class="ucl-ab-btn-light">{_mail_icon_svg()}<span>Email Akademik</span></span>'
         f'<span class="ucl-ab-btn-dark"><span>Profil Akademik</span>{_external_icon_svg()}</span>'
         "</div></div></div></div>"
     )
@@ -230,14 +230,14 @@ def about_cards_html(
     tech_section = (
         '<div class="ucl-ab-tech-bar">'
         '<div class="ucl-ab-tech-text">'
-        '<h3 class="ucl-ab-tech-title">Teknologi &amp; Lisensi</h3>'
+        '<h3 class="ucl-ab-tech-title">Teknologi &amp; Tujuan Pengembangan</h3>'
         '<p class="ucl-ab-tech-sub">'
-        "Dibangun menggunakan Python, Streamlit, NumPy, SciPy, pandas, dan Plotly "
-        "di bawah lisensi akademik untuk mata kuliah Probabilitas dan Statistika."
+        "Dikembangkan dengan Python, Streamlit, NumPy, SciPy, pandas, dan Plotly "
+        "sebagai sarana pembelajaran penerapan probabilitas dan statistika dalam sepak bola."
         "</p>"
         "</div>"
         '<div class="ucl-ab-tech-actions">'
-        '<span class="ucl-ab-btn-light"><span>Model Poisson &amp; MC</span></span>'
+        '<span class="ucl-ab-btn-light"><span>Poisson &amp; Monte Carlo</span></span>'
         '<span class="ucl-ab-btn-dark"><span>Dokumentasi Teknis</span></span>'
         "</div></div>"
     )

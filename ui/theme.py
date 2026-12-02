@@ -50,6 +50,7 @@ def inject_css() -> None:
   --card: #FFFFFF;
   --line: #E7DFC9;
   --green: #0E7B4F;
+  --page-max-width: 1320px;
 }
 
 html, body, [data-testid="stAppViewContainer"], [data-testid="stMarkdownContainer"] {
@@ -81,10 +82,12 @@ html, body, [data-testid="stAppViewContainer"], [data-testid="stMarkdownContaine
   right: 0;
   z-index: 999;
   width: 100%;
+  max-width: var(--page-max-width);
+  margin: 0 auto;
   box-sizing: border-box;
   background: transparent;
   border-radius: 0 0 24px 24px;
-  padding: 0.65rem clamp(1rem, 4vw, 3.2rem);
+  padding: 0.65rem clamp(1rem, 3.2vw, 2.4rem);
   transition:
     top 0.42s cubic-bezier(0.22, 1, 0.36, 1),
     left 0.42s cubic-bezier(0.22, 1, 0.36, 1),
@@ -154,6 +157,8 @@ html, body, [data-testid="stAppViewContainer"], [data-testid="stMarkdownContaine
   left: clamp(10px, 2vw, 26px);
   right: clamp(10px, 2vw, 26px);
   width: auto;
+  max-width: var(--page-max-width);
+  margin: 0 auto;
   border-radius: 999px;
   padding-left: clamp(0.9rem, 2.4vw, 1.8rem);
   padding-right: clamp(0.9rem, 2.4vw, 1.8rem);
@@ -236,7 +241,7 @@ html, body, [data-testid="stAppViewContainer"], [data-testid="stMarkdownContaine
 }
 
 .st-key-page {
-  max-width: 1320px;
+  max-width: var(--page-max-width);
   margin: 0 auto;
   padding: 1.6rem clamp(1rem, 3.2vw, 2.4rem) 4rem;
 }
@@ -918,7 +923,7 @@ table.ucl-table td.is-muted { color: var(--muted); font-weight: 600; }
 }
 .ucl-ab-lede {
   margin: 0.95rem 0 0;
-  max-width: 610px;
+  max-width: 100%;
   font-size: 0.92rem;
   line-height: 1.65;
   color: var(--muted);
