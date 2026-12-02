@@ -89,6 +89,7 @@ ALIASES: dict[str, str] = {
     "PSV Eindhoven": "PSV",
     "Sp Braga": "Braga",
     "Sp Lisbon": "Sporting CP",
+    "St. Gilloise": "Union Saint-Gilloise",
     "Stuttgart": "VfB Stuttgart",
     "Tottenham": "Tottenham Hotspur",
     "Union SG": "Union Saint-Gilloise",
@@ -226,6 +227,54 @@ def build(data_dir: Path, seed: int) -> pd.DataFrame:
     )
 
 
+BACKTEST_DIR = "backtest"
+BACKTEST_OUT = "backtest_2025_26.csv"
+BACKTEST_KNOWN_MATCHDAYS = 5
+BACKTEST_COLUMNS = OUTPUT_COLUMNS + ["actual_home_goals", "actual_away_goals"]
+
+
+def build_backtest(data_dir: Path) -> tuple[pd.DataFrame, pd.Timestamp]:
+    """Dataset 'pura-pura berada setelah MD5' untuk UCL 2025/26.
+
+    - Laga domestik 2025/26 dipotong pada tanggal terakhir MD5 (tanpa kebocoran).
+    - Laga UCL league phase MD1-MD5 memuat skor; MD6-MD8 dikosongkan agar
+      disimulasikan. Skor aktualnya disimpan terpisah di kolom ``actual_*``
+      hanya untuk pembanding setelah prediksi selesai.
+    """
+    history = pd.read_csv(data_dir / UCL_HISTORY_FILE, encoding="utf-8-sig")
+    history.columns = [str(column).strip() for column in history.columns]
+    history["round"] = pd.to_numeric(history["Round Number"], errors="coerce")
+    history = history[history["round"].between(1, 8)].copy()
+    history["date"] = pd.to_datetime(history["Date"], format="%d/%m/%Y %H:%M")
+    score = history["Result"].astype(str).str.extract(r"^\s*(\d+)\s*-\s*(\d+)\s*$")
+    history["actual_home_goals"] = pd.to_numeric(score[0]).astype("Int64")
+    history["actual_away_goals"] = pd.to_numeric(score[1]).astype("Int64")
+    history["home"] = _names(history["Home Team"])
+    history["away"] = _names(history["Away Team"])
+    history["competition"] = "UCL"
+
+    known = history["round"] <= BACKTEST_KNOWN_MATCHDAYS
+    cutoff = history.loc[known, "date"].max().normalize()
+    history["home_goals"] = history["actual_home_goals"].where(known, pd.NA)
+    history["away_goals"] = history["actual_away_goals"].where(known, pd.NA)
+
+    frames: list[pd.DataFrame] = [history[BACKTEST_COLUMNS]]
+    for code, competition in LEAGUES.items():
+        name = LEAGUE_FILES[code].replace("2026-2027", "2025-2026")
+        path = data_dir / BACKTEST_DIR / name
+        if not path.exists():
+            raise SystemExit(f"File backtest tidak ditemukan: {path}")
+        league = load_league(path, competition)
+        league = league[league["date"] <= cutoff].copy()
+        league["actual_home_goals"] = league["home_goals"]
+        league["actual_away_goals"] = league["away_goals"]
+        frames.append(league[BACKTEST_COLUMNS])
+
+    matches = pd.concat(frames, ignore_index=True)
+    matches = matches.sort_values(["date", "competition", "home"], ignore_index=True)
+    return matches, cutoff
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data-dir", default="data", help="Folder dataset")
@@ -278,6 +327,24 @@ def main() -> None:
             + ", ".join(without_any)
             + " - rating memakai shrinkage"
         )
+
+    backtest, cutoff = build_backtest(data_dir)
+    backtest_out = data_dir / BACKTEST_OUT
+    backtest.to_csv(backtest_out, index=False, na_rep="")
+    bt_ucl = backtest[backtest["competition"].eq("UCL")]
+    bt_known = bt_ucl.dropna(subset=["home_goals", "away_goals"])
+    bt_domestic = backtest[backtest["competition"].isin(LEAGUES.values())]
+    bt_appear = pd.concat([bt_domestic["home"], bt_domestic["away"]]).value_counts()
+    bt_teams = sorted(set(bt_ucl["home"]) | set(bt_ucl["away"]))
+    print(f"Wrote {len(backtest)} backtest matches to {backtest_out}")
+    print(
+        f"  cut-off: {cutoff.date()} | UCL diketahui: {len(bt_known)} "
+        f"| UCL disembunyikan: {len(bt_ucl) - len(bt_known)} | domestik: {len(bt_domestic)} "
+        f"| tim UCL: {len(bt_teams)}"
+    )
+    bt_no_dom = [team for team in bt_teams if bt_appear.get(team, 0) == 0]
+    if bt_no_dom:
+        print(f"  backtest tanpa data domestik ({len(bt_no_dom)}): " + ", ".join(bt_no_dom))
 
 
 if __name__ == "__main__":

@@ -6,7 +6,7 @@ import numpy as np
 import plotly.graph_objects as go
 import streamlit as st
 
-from core.pipeline import ModelRun
+from core.pipeline import ModelRun, Settings
 from core.stats import brier_score, convergence_curve, poisson_chi_square
 from ui import charts
 from ui.components import (
@@ -185,8 +185,163 @@ def _brier_tab(model: ModelRun) -> None:
     )
     note(
         "Brier score ini dihitung pada data yang sama dengan estimasi rating "
-        "(in-sample), sehingga cenderung terlalu optimistis. Backtest "
-        "walk-forward adalah pengembangan lanjutan yang disarankan."
+        "(in-sample), sehingga cenderung terlalu optimistis. Lihat tab Backtest "
+        "2025/26 untuk evaluasi out-of-sample tanpa kebocoran data."
+    )
+
+
+@st.cache_data(show_spinner="Menjalankan backtest 2025/26...")
+def _cached_backtest(settings: Settings):
+    from core.backtest import load_backtest_frame, run_backtest
+
+    return run_backtest(load_backtest_frame(), settings)
+
+
+def _backtest_tab(model: ModelRun) -> None:
+    try:
+        bt = _cached_backtest(model.settings)
+    except FileNotFoundError:
+        st.warning(
+            "File data/backtest_2025_26.csv belum ada. Jalankan `python build_dataset.py`."
+        )
+        return
+    except Exception as exc:  # noqa: BLE001 - tampilkan pesan ramah ke pengguna
+        st.warning(f"Backtest tidak bisa dijalankan: {exc}")
+        return
+
+    st.markdown(
+        f"Kita berpura-pura berada pada **{bt.cutoff.strftime('%d %b %Y')}**, "
+        f"yaitu setelah **MD5**. Model hanya melihat {int_id(bt.known_matches)} laga UCL "
+        "(MD1–MD5) dan laga domestik 2025/26 sampai tanggal itu. "
+        f"{int_id(bt.hidden_matches)} laga MD6–MD8 disembunyikan lalu diprediksi, "
+        "kemudian dibandingkan dengan hasil aktual."
+    )
+
+    metric_grid(
+        [
+            metric_card(
+                "Top 8 tepat",
+                f"{bt.top8_hits} / 8",
+                "irisan prediksi vs aktual",
+            ),
+            metric_card(
+                "Top 24 tepat",
+                f"{bt.top24_hits} / 24",
+                "irisan prediksi vs aktual",
+            ),
+            metric_card(
+                "Korelasi Spearman",
+                number(bt.spearman, 3),
+                "poin prediksi vs poin aktual",
+            ),
+            metric_card(
+                "MAE poin",
+                number(bt.points_mae, 2),
+                "rata-rata selisih per tim",
+            ),
+        ]
+    )
+    st.write("")
+    brier_cards = [
+        metric_card(
+            "Brier Top 8",
+            number(bt.brier_top8, 3),
+            f"baseline {number(bt.baseline_top8, 3)}",
+        ),
+        metric_card(
+            "Brier Top 24",
+            number(bt.brier_top24, 3),
+            f"baseline {number(bt.baseline_top24, 3)}",
+        ),
+    ]
+    if bt.match_brier is not None:
+        brier_cards.append(
+            metric_card(
+                "Brier 1X2 MD6–MD8",
+                number(bt.match_brier.score, 3),
+                f"out-of-sample · baseline {number(bt.match_brier.baseline, 3)}",
+            )
+        )
+    metric_grid(brier_cards)
+
+    fig = go.Figure()
+    fig.add_trace(
+        go.Scatter(
+            x=bt.table["avg_points"],
+            y=bt.table["actual_points"],
+            mode="markers",
+            text=bt.table["team"],
+            marker=dict(color=YELLOW, size=11, line=dict(color=INK, width=1.5)),
+            hovertemplate="%{text}<br>Prediksi: %{x:.1f} poin<br>Aktual: %{y} poin<extra></extra>",
+        )
+    )
+    top = float(max(bt.table["avg_points"].max(), bt.table["actual_points"].max())) + 1
+    fig.add_trace(
+        go.Scatter(
+            x=[0, top],
+            y=[0, top],
+            mode="lines",
+            line=dict(color=INK, dash="dot", width=1),
+            hoverinfo="skip",
+        )
+    )
+    fig = style_fig(fig, height=420, y_grid=True)
+    fig.update_layout(
+        showlegend=False,
+        margin=dict(l=22, r=24, t=30, b=46),
+        xaxis=dict(title="Rata-rata poin prediksi", automargin=True),
+        yaxis=dict(title="Poin aktual (setelah MD8)"),
+    )
+    st.plotly_chart(fig, config=PLOTLY_CONFIG, width="stretch")
+    st.caption(
+        "Titik di dekat garis putus-putus berarti prediksi mendekati hasil aktual."
+    )
+
+    view = bt.table[
+        [
+            "team",
+            "avg_position",
+            "actual_position",
+            "pred_top8",
+            "actual_top8",
+            "pred_top24",
+            "actual_top24",
+            "avg_points",
+            "actual_points",
+        ]
+    ].copy()
+    view["pred_top8"] = view["pred_top8"] * 100
+    view["pred_top24"] = view["pred_top24"] * 100
+    view["actual_top8"] = view["actual_top8"].map({1.0: "✓", 0.0: "–"})
+    view["actual_top24"] = view["actual_top24"].map({1.0: "✓", 0.0: "–"})
+    view.columns = [
+        "Tim",
+        "Posisi prediksi",
+        "Posisi aktual",
+        "P(Top 8) %",
+        "Top 8 aktual",
+        "P(Top 24) %",
+        "Top 24 aktual",
+        "Poin prediksi",
+        "Poin aktual",
+    ]
+    st.dataframe(
+        view,
+        hide_index=True,
+        width="stretch",
+        column_config={
+            "Posisi prediksi": st.column_config.NumberColumn(format="%.1f"),
+            "P(Top 8) %": st.column_config.NumberColumn(format="%.1f"),
+            "P(Top 24) %": st.column_config.NumberColumn(format="%.1f"),
+            "Poin prediksi": st.column_config.NumberColumn(format="%.1f"),
+        },
+    )
+    note(
+        "Tanpa kebocoran data: skor MD6–MD8 dan laga domestik setelah cut-off "
+        "tidak dipakai saat mengestimasi rating. Klasemen aktual memakai urutan "
+        "poin, selisih gol, lalu gol dicetak (aproksimasi tiebreak UEFA). Enam klub "
+        "(Bodø/Glimt, Copenhagen, Kairat, Pafos, Qarabağ, Slavia Praha) tidak punya "
+        "data domestik sehingga ratingnya hanya bertumpu pada UCL MD1–MD5 dan shrinkage."
     )
 
 
@@ -194,12 +349,12 @@ def render(model: ModelRun) -> None:
     section_header(
         "Statistik",
         "Validasi model",
-        "Tiga cara memeriksa simulasi: konvergensi Monte Carlo, kecocokan "
-        "distribusi Poisson, dan kalibrasi peluang 1X2.",
+        "Empat cara memeriksa simulasi: konvergensi Monte Carlo, kecocokan "
+        "distribusi Poisson, kalibrasi peluang 1X2, dan backtest out-of-sample.",
     )
 
-    tab_convergence, tab_chi, tab_brier = st.tabs(
-        ["Konvergensi", "Uji Chi-square", "Brier score"]
+    tab_convergence, tab_chi, tab_brier, tab_backtest = st.tabs(
+        ["Konvergensi", "Uji Chi-square", "Brier score", "Backtest 2025/26"]
     )
     with tab_convergence:
         _convergence_tab(model)
@@ -207,3 +362,5 @@ def render(model: ModelRun) -> None:
         _chi_square_tab(model)
     with tab_brier:
         _brier_tab(model)
+    with tab_backtest:
+        _backtest_tab(model)

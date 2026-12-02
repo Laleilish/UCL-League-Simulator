@@ -71,9 +71,9 @@ Aturan validasi:
 - Gol kandang dan tandang diisi keduanya atau dikosongkan keduanya.
 - Laga UCL yang belum dimainkan dianggap sisa jadwal yang akan disimulasikan.
 
-`data/matches.csv` berisi **1.540 laga**:
+`data/matches.csv` berisi **1.554 laga**:
 
-- **1.207 laga domestik** dari 11 liga 2026/27 (`English Premier League 2026-2027.csv`,
+- **1.221 laga domestik** dari 11 liga 2026/27 (`English Premier League 2026-2027.csv`,
   `Spanish La Liga 2026-2027.csv`, `German Bundesliga 2026-2027.csv`,
   `Italian Serie A 2026-2027.csv`, `French Ligue 1 2026-2027.csv`,
   `Dutch Eredivisie 2026-2027.csv`, `Belgian Pro League 2026-2027.csv`,
@@ -90,6 +90,19 @@ Lima klub tidak punya data domestik maupun histori UCL (LASK, Sabah, Shakhtar
 Donetsk, Slovan Bratislava, Viking), jadi ratingnya bertumpu pada shrinkage dan
 ditampilkan dengan jumlah laga 0. Ganti dengan dataset lain lewat halaman
 Simulator. Tanggal data terakhir selalu ditampilkan di aplikasi.
+
+## Dataset backtest 2025/26
+
+`build_dataset.py` juga menulis `data/backtest_2025_26.csv`, terpisah dari
+`matches.csv`. Dataset 2026/27 dipakai untuk simulator musim berjalan, sedangkan
+dataset 2025/26 hanya dipakai untuk menguji model (tab **Statistik → Backtest
+2025/26**):
+
+- Model berpura-pura berada setelah MD5 (cut-off 26 Nov 2025).
+- Laga domestik 2025/26 (`data/backtest/<Liga> 2025-2026.csv`) dipotong pada
+  tanggal cut-off; UCL MD1–MD5 memuat skor, MD6–MD8 dikosongkan.
+- Skor aktual MD6–MD8 hanya ada di kolom `actual_*` dan dipakai sebagai
+  pembanding setelah prediksi selesai (Top 8, Top 24, Spearman, Brier).
 
 ## Struktur proyek
 

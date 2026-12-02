@@ -206,7 +206,7 @@ date,home,away,home_goals,away_goals,competition
 2026-08-08 00:00:00,Maritimo,Casa Pia,1,0,Primeira Liga
 2026-08-08 00:00:00,St Truiden,Lommel SK,1,1,Pro League
 2026-08-08 00:00:00,Standard,Cercle Brugge,2,2,Pro League
-2026-08-08 00:00:00,Westerlo,St. Gilloise,1,5,Pro League
+2026-08-08 00:00:00,Westerlo,Union Saint-Gilloise,1,5,Pro League
 2026-08-08 00:00:00,Dundee,Aberdeen,2,0,Scottish Premiership
 2026-08-08 00:00:00,St Mirren,St Johnstone,1,0,Scottish Premiership
 2026-08-09 00:00:00,Groningen,Utrecht,2,1,Eredivisie
@@ -243,7 +243,7 @@ date,home,away,home_goals,away_goals,competition
 2026-08-15 00:00:00,Genk,Westerlo,3,2,Pro League
 2026-08-15 00:00:00,Kortrijk,Antwerp,0,3,Pro League
 2026-08-15 00:00:00,Oud-Heverlee Leuven,Club Brugge,0,3,Pro League
-2026-08-15 00:00:00,St. Gilloise,Waregem,0,0,Pro League
+2026-08-15 00:00:00,Union Saint-Gilloise,Waregem,0,0,Pro League
 2026-08-15 00:00:00,Gaziantep,Alanyaspor,1,1,Super Lig
 2026-08-15 00:00:00,Genclerbirligi,Fenerbahce,2,1,Super Lig
 2026-08-15 00:00:00,Kasimpasa,Trabzonspor,1,1,Super Lig
@@ -418,7 +418,7 @@ date,home,away,home_goals,away_goals,competition
 2026-08-30 00:00:00,Nacional,Estrela,2,3,Primeira Liga
 2026-08-30 00:00:00,Antwerp,St Truiden,1,4,Pro League
 2026-08-30 00:00:00,Gent,Club Brugge,2,1,Pro League
-2026-08-30 00:00:00,St. Gilloise,Anderlecht,3,0,Pro League
+2026-08-30 00:00:00,Union Saint-Gilloise,Anderlecht,3,0,Pro League
 2026-08-30 00:00:00,Westerlo,Waregem,2,2,Pro League
 2026-08-30 00:00:00,Aberdeen,Rangers,0,1,Scottish Premiership
 2026-08-30 00:00:00,Dundee,Hibernian,1,2,Scottish Premiership
@@ -443,7 +443,7 @@ date,home,away,home_goals,away_goals,competition
 2026-08-31 00:00:00,Levadeiakos,Panathinaikos,0,2,Super League Greece
 2026-08-31 00:00:00,Amedspor,Trabzonspor,2,1,Super Lig
 2026-08-31 00:00:00,Besiktas,Corum,6,2,Super Lig
-2026-09-02 00:00:00,St Truiden,St. Gilloise,0,3,Pro League
+2026-09-02 00:00:00,St Truiden,Union Saint-Gilloise,0,3,Pro League
 2026-09-02 00:00:00,Celtic,Aberdeen,3,0,Scottish Premiership
 2026-09-02 00:00:00,Dundee,St Johnstone,1,1,Scottish Premiership
 2026-09-02 00:00:00,Falkirk,Rangers,1,2,Scottish Premiership
@@ -490,7 +490,7 @@ date,home,away,home_goals,away_goals,competition
 2026-09-05 00:00:00,Estrela,Famalicao,2,2,Primeira Liga
 2026-09-05 00:00:00,Maritimo,Benfica,0,3,Primeira Liga
 2026-09-05 00:00:00,Sporting CP,Nacional,2,0,Primeira Liga
-2026-09-05 00:00:00,Charleroi,St. Gilloise,2,3,Pro League
+2026-09-05 00:00:00,Charleroi,Union Saint-Gilloise,2,3,Pro League
 2026-09-05 00:00:00,Mechelen,Westerlo,0,4,Pro League
 2026-09-05 00:00:00,St Truiden,RAAL La Louviere,4,0,Pro League
 2026-09-05 00:00:00,Standard,Antwerp,1,0,Pro League
@@ -595,7 +595,7 @@ date,home,away,home_goals,away_goals,competition
 2026-09-12 00:00:00,Nacional,Alverca,1,3,Primeira Liga
 2026-09-12 00:00:00,Beveren,St Truiden,2,0,Pro League
 2026-09-12 00:00:00,Oud-Heverlee Leuven,Cercle Brugge,1,1,Pro League
-2026-09-12 00:00:00,St. Gilloise,Lommel SK,5,0,Pro League
+2026-09-12 00:00:00,Union Saint-Gilloise,Lommel SK,5,0,Pro League
 2026-09-12 00:00:00,Westerlo,Standard,4,2,Pro League
 2026-09-12 00:00:00,Atalanta,Cagliari,1,2,Serie A
 2026-09-12 00:00:00,Genoa,Frosinone,1,1,Serie A
@@ -756,7 +756,7 @@ date,home,away,home_goals,away_goals,competition
 2026-09-20 00:00:00,Guimaraes,Moreirense,1,1,Primeira Liga
 2026-09-20 00:00:00,Porto,Benfica,3,1,Primeira Liga
 2026-09-20 00:00:00,Santa Clara,Braga,0,0,Primeira Liga
-2026-09-20 00:00:00,Antwerp,St. Gilloise,0,2,Pro League
+2026-09-20 00:00:00,Antwerp,Union Saint-Gilloise,0,2,Pro League
 2026-09-20 00:00:00,Club Brugge,Genk,3,0,Pro League
 2026-09-20 00:00:00,Kortrijk,Beveren,1,0,Pro League
 2026-09-20 00:00:00,St Truiden,Westerlo,0,2,Pro League
@@ -865,8 +865,8 @@ date,home,away,home_goals,away_goals,competition
 2026-10-11 00:00:00,Benfica,Guimaraes,2,0,Primeira Liga
 2026-10-11 00:00:00,Rio Ave,Nacional,3,2,Primeira Liga
 2026-10-11 00:00:00,Mechelen,St Truiden,4,3,Pro League
-2026-10-11 00:00:00,St. Gilloise,Oud-Heverlee Leuven,1,1,Pro League
 2026-10-11 00:00:00,Standard,Charleroi,0,1,Pro League
+2026-10-11 00:00:00,Union Saint-Gilloise,Oud-Heverlee Leuven,1,1,Pro League
 2026-10-11 00:00:00,Westerlo,Antwerp,5,1,Pro League
 2026-10-11 00:00:00,Aberdeen,St Johnstone,0,1,Scottish Premiership
 2026-10-11 00:00:00,Motherwell,Celtic,0,2,Scottish Premiership
@@ -1063,7 +1063,7 @@ date,home,away,home_goals,away_goals,competition
 2026-10-25 00:00:00,Club Brugge,St Truiden,3,2,Pro League
 2026-10-25 00:00:00,Genk,Standard,2,1,Pro League
 2026-10-25 00:00:00,Gent,Anderlecht,4,0,Pro League
-2026-10-25 00:00:00,St. Gilloise,Cercle Brugge,5,2,Pro League
+2026-10-25 00:00:00,Union Saint-Gilloise,Cercle Brugge,5,2,Pro League
 2026-10-25 00:00:00,Hibernian,Celtic,1,2,Scottish Premiership
 2026-10-25 00:00:00,Motherwell,Hearts,0,2,Scottish Premiership
 2026-10-25 00:00:00,Atalanta,Frosinone,4,4,Serie A
@@ -1134,7 +1134,7 @@ date,home,away,home_goals,away_goals,competition
 2026-10-31 00:00:00,Moreirense,Estrela,2,1,Primeira Liga
 2026-10-31 00:00:00,Porto,Estoril,4,0,Primeira Liga
 2026-10-31 00:00:00,Anderlecht,Westerlo,4,1,Pro League
-2026-10-31 00:00:00,Beveren,St. Gilloise,1,2,Pro League
+2026-10-31 00:00:00,Beveren,Union Saint-Gilloise,1,2,Pro League
 2026-10-31 00:00:00,Mechelen,Genk,1,0,Pro League
 2026-10-31 00:00:00,Standard,Kortrijk,1,1,Pro League
 2026-10-31 00:00:00,Kilmarnock,St Johnstone,2,2,Scottish Premiership
@@ -1291,7 +1291,7 @@ date,home,away,home_goals,away_goals,competition
 2026-11-08 00:00:00,Club Brugge,Anderlecht,1,1,Pro League
 2026-11-08 00:00:00,Gent,Kortrijk,1,0,Pro League
 2026-11-08 00:00:00,St Truiden,Waregem,4,1,Pro League
-2026-11-08 00:00:00,St. Gilloise,Genk,1,0,Pro League
+2026-11-08 00:00:00,Union Saint-Gilloise,Genk,1,0,Pro League
 2026-11-08 00:00:00,Celtic,Kilmarnock,1,0,Scottish Premiership
 2026-11-08 00:00:00,Hearts,Falkirk,2,5,Scottish Premiership
 2026-11-08 00:00:00,Fiorentina,Juventus,2,2,Serie A
@@ -1343,6 +1343,12 @@ date,home,away,home_goals,away_goals,competition
 2026-11-21 00:00:00,Genk,RAAL La Louviere,3,0,Pro League
 2026-11-21 00:00:00,Mechelen,Club Brugge,1,5,Pro League
 2026-11-21 00:00:00,Waregem,Antwerp,2,2,Pro League
+2026-11-21 00:00:00,Celtic,St Mirren,4,1,Scottish Premiership
+2026-11-21 00:00:00,Dundee,Hearts,0,8,Scottish Premiership
+2026-11-21 00:00:00,Falkirk,St Johnstone,2,1,Scottish Premiership
+2026-11-21 00:00:00,Hibernian,Dundee United,0,4,Scottish Premiership
+2026-11-21 00:00:00,Kilmarnock,Aberdeen,2,4,Scottish Premiership
+2026-11-21 00:00:00,Motherwell,Rangers,1,2,Scottish Premiership
 2026-11-21 00:00:00,Como,Cagliari,2,0,Serie A
 2026-11-21 00:00:00,Lazio,Lecce,3,0,Serie A
 2026-11-21 00:00:00,Napoli,Torino,1,0,Serie A
@@ -1368,7 +1374,7 @@ date,home,away,home_goals,away_goals,competition
 2026-11-22 00:00:00,Liverpool,Manchester United,4,0,Premier League
 2026-11-22 00:00:00,Anderlecht,Oud-Heverlee Leuven,1,0,Pro League
 2026-11-22 00:00:00,Beveren,Gent,1,0,Pro League
-2026-11-22 00:00:00,Kortrijk,St. Gilloise,0,1,Pro League
+2026-11-22 00:00:00,Kortrijk,Union Saint-Gilloise,0,1,Pro League
 2026-11-22 00:00:00,Lommel SK,Standard,1,2,Pro League
 2026-11-22 00:00:00,Atalanta,Inter,4,4,Serie A
 2026-11-22 00:00:00,Bologna,Udinese,1,1,Serie A
@@ -1383,6 +1389,8 @@ date,home,away,home_goals,away_goals,competition
 2026-11-23 00:00:00,Brentford,Everton,4,0,Premier League
 2026-11-23 00:00:00,Monza,Fiorentina,3,0,Serie A
 2026-11-23 00:00:00,Buyuksehyr,Corum,4,2,Super Lig
+2026-11-24 00:00:00,Hibernian,Dundee,2,1,Scottish Premiership
+2026-11-24 00:00:00,Rangers,Aberdeen,3,2,Scottish Premiership
 2026-11-25 00:00:00,Barcelona,Porto,,,UCL
 2026-11-25 00:00:00,Bayern Munich,Paris Saint-Germain,,,UCL
 2026-11-25 00:00:00,Borussia Dortmund,Napoli,,,UCL
@@ -1439,6 +1447,11 @@ date,home,away,home_goals,away_goals,competition
 2026-11-28 00:00:00,Charleroi,Beveren,0,0,Pro League
 2026-11-28 00:00:00,Lommel SK,Waregem,0,1,Pro League
 2026-11-28 00:00:00,Westerlo,RAAL La Louviere,0,2,Pro League
+2026-11-28 00:00:00,Aberdeen,Dundee,2,0,Scottish Premiership
+2026-11-28 00:00:00,Dundee United,St Johnstone,2,7,Scottish Premiership
+2026-11-28 00:00:00,Motherwell,Hibernian,3,0,Scottish Premiership
+2026-11-28 00:00:00,Rangers,Falkirk,2,1,Scottish Premiership
+2026-11-28 00:00:00,St Mirren,Kilmarnock,1,4,Scottish Premiership
 2026-11-28 00:00:00,Frosinone,Parma,3,0,Serie A
 2026-11-28 00:00:00,Inter,Genoa,4,0,Serie A
 2026-11-28 00:00:00,Torino,Lazio,1,2,Serie A
@@ -1469,8 +1482,9 @@ date,home,away,home_goals,away_goals,competition
 2026-11-29 00:00:00,Porto,Sporting CP,2,0,Primeira Liga
 2026-11-29 00:00:00,Antwerp,Anderlecht,0,1,Pro League
 2026-11-29 00:00:00,St Truiden,Genk,3,3,Pro League
-2026-11-29 00:00:00,St. Gilloise,Gent,3,1,Pro League
 2026-11-29 00:00:00,Standard,Club Brugge,3,1,Pro League
+2026-11-29 00:00:00,Union Saint-Gilloise,Gent,3,1,Pro League
+2026-11-29 00:00:00,Hearts,Celtic,3,1,Scottish Premiership
 2026-11-29 00:00:00,Como,Juventus,3,0,Serie A
 2026-11-29 00:00:00,Roma,Monza,4,0,Serie A
 2026-11-29 00:00:00,Sassuolo,Napoli,0,0,Serie A
