@@ -1276,13 +1276,14 @@ table.ucl-table td.is-muted { color: var(--muted); font-weight: 600; }
    NATURAL PRE-MATCH VERSUS ARENA & PITCH
    ========================================================= */
 .ps2-versus-wrapper {
-  background: #141A24;
-  border: 1px solid #283344;
-  border-radius: 16px;
+  background: var(--ink);
+  border: 1px solid rgba(255, 184, 0, 0.22);
+  border-top: 3px solid var(--ucl-yellow);
+  border-radius: 20px;
   overflow: hidden;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+  box-shadow: 0 16px 36px rgba(26, 20, 0, 0.14);
   margin: 1.2rem 0 1.6rem;
-  color: #FFFFFF;
+  color: #FFF8E6;
   position: relative;
 }
 
@@ -1291,8 +1292,10 @@ table.ucl-table td.is-muted { color: var(--muted); font-weight: 600; }
   align-items: center;
   justify-content: space-between;
   padding: 0.65rem 1.25rem;
-  background: #10151E;
-  border-bottom: 1px solid #232B3A;
+  background:
+    radial-gradient(110% 180% at 50% 0%, rgba(255, 184, 0, 0.09), transparent 65%),
+    #140F00;
+  border-bottom: 1px solid rgba(255, 248, 230, 0.12);
   font-size: 0.75rem;
   letter-spacing: 0.06em;
 }
@@ -1301,7 +1304,7 @@ table.ucl-table td.is-muted { color: var(--muted); font-weight: 600; }
   display: flex;
   align-items: center;
   gap: 0.45rem;
-  color: #94A3B8;
+  color: #B8AC8E;
   font-weight: 700;
   text-transform: uppercase;
   font-size: 0.72rem;
@@ -1316,7 +1319,7 @@ table.ucl-table td.is-muted { color: var(--muted); font-weight: 600; }
 
 .ps2-competition-title {
   font-weight: 800;
-  color: #F59E0B;
+  color: var(--ucl-yellow);
   letter-spacing: 0.1em;
   text-transform: uppercase;
   display: flex;
@@ -1325,12 +1328,12 @@ table.ucl-table td.is-muted { color: var(--muted); font-weight: 600; }
 }
 
 .ps2-venue-pill {
-  background: #1A2230;
-  border: 1px solid #334155;
+  background: rgba(255, 184, 0, 0.12);
+  border: 1px solid rgba(255, 184, 0, 0.28);
   border-radius: 6px;
   padding: 0.2rem 0.65rem;
   font-weight: 600;
-  color: #CBD5E1;
+  color: #FFE082;
   font-size: 0.72rem;
 }
 
@@ -1405,16 +1408,16 @@ table.ucl-table td.is-muted { color: var(--muted); font-weight: 600; }
   display: flex;
   align-items: center;
   gap: 0.9rem;
-  background: rgba(16, 22, 33, 0.94);
-  border: 1px solid #334155;
+  background: rgba(26, 20, 0, 0.94);
+  border: 1px solid rgba(255, 248, 230, 0.18);
   border-radius: 12px;
   padding: 0.85rem 1.1rem;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+  box-shadow: 0 6px 18px rgba(26, 20, 0, 0.28);
   max-width: 370px;
 }
 
 .ps2-float-right {
-  border-color: #334155;
+  border-color: rgba(255, 248, 230, 0.18);
 }
 
 .ps2-crest {
@@ -1427,7 +1430,7 @@ table.ucl-table td.is-muted { color: var(--muted); font-weight: 600; }
   justify-content: center;
   padding: 6px;
   flex-shrink: 0;
-  border: 2px solid #CBD5E1;
+  border: 2px solid #D8CEB4;
   box-shadow: 0 2px 6px rgba(0,0,0,0.18);
 }
 
@@ -1447,8 +1450,8 @@ table.ucl-table td.is-muted { color: var(--muted); font-weight: 600; }
 }
 
 .ps2-crest-fallback {
-  background: #1E293B;
-  color: #F8FAFC;
+  background: #261D02;
+  color: #FFF8E6;
   font-weight: 800;
   font-size: 1.3rem;
 }
@@ -1481,7 +1484,7 @@ table.ucl-table td.is-muted { color: var(--muted); font-weight: 600; }
   font-size: 1.15rem;
   font-weight: 800;
   letter-spacing: -0.01em;
-  color: #FFFFFF;
+  color: #FFF8E6;
   line-height: 1.15;
   white-space: nowrap;
   overflow: hidden;
@@ -1501,13 +1504,13 @@ table.ucl-table td.is-muted { color: var(--muted); font-weight: 600; }
 }
 
 .ps2-stat-chip {
-  background: #1E293B;
-  border: 1px solid #334155;
+  background: #2A2005;
+  border: 1px solid rgba(255, 248, 230, 0.16);
   border-radius: 5px;
   padding: 0.15rem 0.45rem;
   font-size: 0.68rem;
   font-weight: 700;
-  color: #CBD5E1;
+  color: #D8CEB4;
 }
 
 .ps2-chip-odds {
@@ -1551,42 +1554,42 @@ table.ucl-table td.is-muted { color: var(--muted); font-weight: 600; }
   width: 66px;
   height: 66px;
   border-radius: 50%;
-  background: #1E293B;
-  border: 2px solid #D97706;
+  background: var(--ink);
+  border: 2px solid var(--ucl-yellow);
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  box-shadow: 0 4px 12px rgba(26, 20, 0, 0.32);
 }
 
 .ps2-vs-text {
   font-size: 1.4rem;
   font-weight: 900;
   letter-spacing: 0.05em;
-  color: #F59E0B;
+  color: var(--ucl-yellow);
 }
 
 .ps2-score-prediction {
-  background: rgba(17, 24, 39, 0.95);
-  border: 1px solid #374151;
+  background: rgba(26, 20, 0, 0.95);
+  border: 1px solid rgba(255, 184, 0, 0.28);
   border-radius: 10px;
   padding: 0.35rem 0.85rem;
   text-align: center;
-  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.22);
+  box-shadow: 0 4px 12px rgba(26, 20, 0, 0.28);
 }
 
 .ps2-pred-label {
   font-size: 0.62rem;
   font-weight: 700;
   letter-spacing: 0.1em;
-  color: #94A3B8;
+  color: #B8AC8E;
   text-transform: uppercase;
 }
 
 .ps2-pred-score {
   font-size: 1.15rem;
   font-weight: 800;
-  color: #FFFFFF;
+  color: #FFF8E6;
   letter-spacing: 0.05em;
   line-height: 1.1;
   margin-top: 2px;
@@ -1595,13 +1598,13 @@ table.ucl-table td.is-muted { color: var(--muted); font-weight: 600; }
 .ps2-pred-sub {
   font-size: 0.72rem;
   font-weight: 600;
-  color: #CBD5E1;
+  color: #D8CEB4;
 }
 
 .ps2-alt-scores {
   font-size: 0.62rem;
   font-weight: 600;
-  color: #94A3B8;
+  color: #B8AC8E;
   margin-top: 3px;
   white-space: nowrap;
 }
@@ -1610,20 +1613,22 @@ table.ucl-table td.is-muted { color: var(--muted); font-weight: 600; }
   display: flex;
   width: 140px;
   height: 7px;
-  background: #334155;
+  background: #2E2408;
   border-radius: 4px;
   overflow: hidden;
 }
 
 .ps2-bar-seg.a { background: #3B82F6; }
-.ps2-bar-seg.draw { background: #64748B; }
+.ps2-bar-seg.draw { background: #8C7A50; }
 .ps2-bar-seg.b { background: #EF4444; }
 
 /* ATTRIBUTES COMPARISON PANEL (NATURAL BROADCAST STYLE) */
 .ps2-attributes-panel {
   padding: 1rem 1.4rem 0.8rem;
-  background: #10151E;
-  border-top: 1px solid #232B3A;
+  background:
+    radial-gradient(120% 150% at 100% 0%, rgba(255, 184, 0, 0.10), transparent 55%),
+    var(--ink);
+  border-top: 1px solid rgba(255, 248, 230, 0.12);
 }
 
 .ps2-panel-header {
@@ -1635,7 +1640,7 @@ table.ucl-table td.is-muted { color: var(--muted); font-weight: 600; }
 }
 
 .ps2-header-bracket {
-  color: #D97706;
+  color: var(--ucl-yellow);
   font-weight: 800;
   font-size: 0.85rem;
 }
@@ -1645,7 +1650,7 @@ table.ucl-table td.is-muted { color: var(--muted); font-weight: 600; }
   font-weight: 800;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: #94A3B8;
+  color: #D8CEB4;
 }
 
 .ps2-attribute-grid {
@@ -1666,7 +1671,7 @@ table.ucl-table td.is-muted { color: var(--muted); font-weight: 600; }
   width: 55px;
   font-size: 0.82rem;
   font-weight: 700;
-  color: #E2E8F0;
+  color: #FFF8E6;
 }
 
 .ps2-attr-val.left {
@@ -1703,7 +1708,7 @@ table.ucl-table td.is-muted { color: var(--muted); font-weight: 600; }
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: #94A3B8;
+  color: #B8AC8E;
   white-space: nowrap;
   text-align: center;
   flex: 0 0 200px;
@@ -1712,7 +1717,7 @@ table.ucl-table td.is-muted { color: var(--muted); font-weight: 600; }
 .ps2-meter {
   flex: 1 1 0;
   height: 7px;
-  background: #1E293B;
+  background: #2C2206;
   border-radius: 4px;
   overflow: hidden;
   display: flex;
@@ -1747,9 +1752,9 @@ table.ucl-table td.is-muted { color: var(--muted); font-weight: 600; }
   justify-content: space-between;
   margin-top: 0.9rem;
   padding-top: 0.6rem;
-  border-top: 1px solid #1E293B;
+  border-top: 1px solid rgba(255, 248, 230, 0.14);
   font-size: 0.68rem;
-  color: #64748B;
+  color: #8C7A50;
   letter-spacing: 0.05em;
 }
 
@@ -1760,8 +1765,9 @@ table.ucl-table td.is-muted { color: var(--muted); font-weight: 600; }
 }
 
 .ps2-btn-badge {
-  background: #334155;
-  color: #E2E8F0;
+  background: rgba(255, 184, 0, 0.14);
+  border: 1px solid rgba(255, 184, 0, 0.28);
+  color: #FFE082;
   font-weight: 700;
   font-size: 0.58rem;
   padding: 0.1rem 0.4rem;
@@ -1771,7 +1777,7 @@ table.ucl-table td.is-muted { color: var(--muted); font-weight: 600; }
 
 .ps2-footer-tag {
   font-weight: 600;
-  color: #94A3B8;
+  color: #B8AC8E;
 }
 
 /* RESPONSIVE DESIGN */
