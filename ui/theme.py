@@ -2,10 +2,16 @@
 
 from __future__ import annotations
 
+import base64
+from functools import lru_cache
+from pathlib import Path
+
 import plotly.graph_objects as go
 import streamlit as st
 
 from ui.logos import APP_ICON_PATH
+
+FONT_PATH = Path(__file__).resolve().parent.parent / "assets" / "fonts" / "Inter-Variable.woff2"
 
 YELLOW = "#FFB800"
 YELLOW_DEEP = "#E09E00"
@@ -25,6 +31,32 @@ PLOTLY_CONFIG = {
 }
 
 
+@lru_cache(maxsize=2)
+def _read_font_data_uri(path: Path, mtime_ns: int, size: int) -> str:
+    encoded = base64.b64encode(path.read_bytes()).decode("ascii")
+    return f"data:font/woff2;base64,{encoded}"
+
+
+def inter_font_face_css() -> str:
+    """Return an inline @font-face rule for the locally bundled Inter WOFF2 font."""
+    if not FONT_PATH.is_file():
+        return ""
+    try:
+        stat = FONT_PATH.stat()
+        uri = _read_font_data_uri(FONT_PATH, stat.st_mtime_ns, stat.st_size)
+    except OSError:
+        return ""
+    return (
+        "@font-face {\n"
+        "  font-family: 'Inter';\n"
+        "  font-style: normal;\n"
+        "  font-weight: 100 900;\n"
+        "  font-display: swap;\n"
+        f"  src: url('{uri}') format('woff2');\n"
+        "}\n"
+    )
+
+
 def configure_page() -> None:
     st.set_page_config(
         page_title="SiKupingBesar · UCL League Simulator",
@@ -38,7 +70,7 @@ def inject_css() -> None:
     st.markdown(
         """
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+/* {{INTER_FONT_FACE}} */
 
 :root {
   --ucl-yellow: #FFB800;
@@ -54,7 +86,7 @@ def inject_css() -> None:
 }
 
 html, body, [data-testid="stAppViewContainer"], [data-testid="stMarkdownContainer"] {
-  font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  font-family: 'Inter', 'Segoe UI Variable Text', 'Segoe UI', system-ui, -apple-system, sans-serif;
 }
 
 .stApp {
@@ -2195,7 +2227,7 @@ table.ucl-table td.is-muted { color: var(--muted); font-weight: 600; }
 }
 
 </style>
-        """,
+        """.replace("/* {{INTER_FONT_FACE}} */", inter_font_face_css(), 1),
         unsafe_allow_html=True,
     )
 

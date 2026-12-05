@@ -9,6 +9,7 @@ from pathlib import Path
 import streamlit as st
 
 from ui.logos import app_mark_data_uri, team_badge_html
+from ui.theme import inter_font_face_css
 
 TEMPLATE_DIR = Path(__file__).parent / "templates"
 
@@ -70,7 +71,8 @@ def hero_html(
         f'<span class="chip">{escape(chip)}</span>' for chip in chips
     )
     return (
-        template.replace("{{EYEBROW}}", escape(eyebrow))
+        template.replace("/* {{FONT_FACE}} */", inter_font_face_css(), 1)
+        .replace("{{EYEBROW}}", escape(eyebrow))
         .replace("{{TITLE}}", escape(title))
         .replace("{{DESCRIPTION}}", escape(description))
         .replace("{{CHIPS}}", chip_html)

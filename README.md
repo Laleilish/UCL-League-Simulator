@@ -5,7 +5,7 @@ Kekuatan tim diestimasi dari hasil liga domestik dan UCL dengan model Poisson,
 lalu sisa musim disimulasikan puluhan ribu kali dengan Monte Carlo.
 
 Proyek mata kuliah Probabilitas dan Statistika. Dibangun dengan Python,
-Streamlit, NumPy, pandas, SciPy, Plotly, dan Tailwind CSS untuk kartu hero.
+Streamlit, NumPy, pandas, SciPy, Plotly, dan HTML/CSS mandiri untuk kartu hero.
 
 ## Yang ditampilkan
 
@@ -32,6 +32,28 @@ streamlit run app.py
 ```
 
 Buka alamat yang ditampilkan Streamlit (biasanya `http://localhost:8501`).
+
+### Build aplikasi offline Windows (Portable .zip)
+
+Build harus dijalankan di Windows dengan Python dan arsitektur yang sama dengan target.
+Dari PowerShell di folder proyek:
+
+```powershell
+python -m pip install -r requirements.txt
+powershell -ExecutionPolicy Bypass -File .\build_portable.ps1
+```
+
+Script di atas otomatis menjalankan `pytest -q`, mem-build folder portable PyInstaller
+(`dist/SiKupingBesar/`), memverifikasi seluruh aset offline (frontend Streamlit, dataset,
+logo, foto, dan font `Inter` lokal), lalu mengemasnya menjadi
+`dist/SiKupingBesar-Portable-Windows.zip`.
+
+Untuk menjalankan hasil build: ekstrak `SiKupingBesar-Portable-Windows.zip` lalu buka
+`SiKupingBesar/SiKupingBesar.exe`. Aplikasi tampil di jendela desktop mandiri (Edge/Chrome
+App Mode) dengan layar loading awal, berjalan 100% offline, dan otomatis menutup server
+lokal saat jendela ditutup. Tutup aplikasi versi lama sebelum mengganti folder hasil build
+baru. Sebelum dibagikan, uji pada komputer Windows tanpa Python dalam mode offline,
+terutama halaman Dashboard, Simulator, dan Backtest.
 
 Dataset gabungan sudah tersedia di `data/Dataset Gabungan/matches.csv`. Untuk membuat ulang dari
 11 file liga domestik, histori UCL 2025/26, dan daftar 36 tim UCL 2026/27 di
@@ -124,7 +146,7 @@ ui/navbar.py               navbar tanpa sidebar
 ui/components.py           kartu, hero, dan format angka
 ui/charts.py               grafik Plotly
 ui/state.py                session state dan cache Streamlit
-ui/templates/hero.html     template Tailwind untuk kartu hero
+ui/templates/hero.html     template HTML/CSS mandiri untuk kartu hero
 tests/                     uji core dan template
 .streamlit/config.toml     tema Streamlit
 ```

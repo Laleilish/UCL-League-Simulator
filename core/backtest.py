@@ -19,7 +19,12 @@ from core.pipeline import ModelRun, Settings, run_pipeline, validate_matches
 from core.stats import BrierResult, brier_score
 
 ACTUAL_COLUMNS = ("actual_home_goals", "actual_away_goals")
-DEFAULT_BACKTEST_PATH = Path("data") / "Dataset Gabungan" / "backtest_2025_26.csv"
+DEFAULT_BACKTEST_PATH = (
+    Path(__file__).resolve().parents[1]
+    / "data"
+    / "Dataset Gabungan"
+    / "backtest_2025_26.csv"
+)
 
 
 @dataclass

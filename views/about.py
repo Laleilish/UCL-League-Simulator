@@ -13,6 +13,9 @@ import streamlit as st
 from ui.components import initials
 
 DEV_PHOTO_DIR = Path(__file__).resolve().parent.parent / "assets" / "depelover"
+TECHNICAL_DOCS_URL = (
+    "https://drive.google.com/file/d/1pne4oTw19BYi-hSLuQ2BJvjFb5aWcUnL/view?usp=drive_link"
+)
 _IMAGE_MIME: dict[str, str] = {
     ".png": "image/png",
     ".jpg": "image/jpeg",
@@ -32,7 +35,7 @@ LECTURER_INFO: dict[str, str] = {
         "chi-square dalam pengembangan SiKupingBesar. Turut meninjau metode "
         "dan interpretasi hasil agar sesuai dengan prinsip probabilitas dan statistika."
     ),
-    "department": "Program Studi Teknik Informatika · Fakultas Ilmu Komputer",
+    "department": "Program Studi PGPAUD · Kampus UPI di Cibiru",
     "photo": "pembimbing.png",
 }
 
@@ -131,9 +134,10 @@ def _photo_data_uri(filename: str | None) -> str | None:
     """Return a cached data URI for a portrait inside DEV_PHOTO_DIR, or None."""
     if not filename:
         return None
-    path = DEV_PHOTO_DIR / filename
+    safe_name = Path(filename).name
+    path = DEV_PHOTO_DIR / safe_name
     mime = _IMAGE_MIME.get(path.suffix.lower())
-    if not mime:
+    if not mime or not path.is_file():
         return None
     try:
         file_stat = path.stat()
@@ -157,7 +161,7 @@ def _avatar_html(
     is_lecturer: bool = False,
 ) -> str:
     """Render a portrait photo when available, otherwise fall back to an SVG tile."""
-    uri = _photo_data_uri(photo)
+    uri = _photo_data_uri(photo) if photo else None
     if uri:
         photo_class = "ucl-ab-lec-photo" if is_lecturer else "ucl-ab-dev-photo"
         return f'<div class="{photo_class}"><img src="{uri}" alt="{escape(name)}" loading="lazy" /></div>'
@@ -261,7 +265,7 @@ def about_cards_html(
     students_section = (
         '<div class="ucl-ab-sec-bar">'
         '<div class="ucl-ab-sec-left">'
-        '<h2 class="ucl-ab-sec-title">Develover</h2>'
+        '<h2 class="ucl-ab-sec-title">Mahasiswa Pengembang</h2>'
         f'<span class="ucl-ab-count">{len(developers)}</span>'
         "</div>"
         '<span class="ucl-ab-sec-sub">Perancangan dan Pengembangan Aplikasi</span>'
@@ -272,6 +276,11 @@ def about_cards_html(
     # 2. DOSEN PENGAMPU (placed BELOW Mahasiswa Pengembang as requested)
     lec_name = lecturer["name"]
     lec_initials = initials(lec_name)
+    lecturer_photo = (
+        lecturer.get("photo")
+        if developers is DEVELOPERS and lecturer is LECTURER_INFO
+        else None
+    )
     lecturer_section = (
         '<div class="ucl-ab-sec-bar is-spaced">'
         '<div class="ucl-ab-sec-left">'
@@ -280,7 +289,7 @@ def about_cards_html(
         '<span class="ucl-ab-sec-sub">Bimbingan Akademik dan Metodologi</span>'
         "</div>"
         '<div class="ucl-ab-lec-card">'
-        f"{_avatar_html(lec_name, lec_initials, photo=lecturer.get('photo'), is_lecturer=True)}"
+        f"{_avatar_html(lec_name, lec_initials, photo=lecturer_photo, is_lecturer=True)}"
         '<div class="ucl-ab-lec-body">'
         '<div class="ucl-ab-lec-badges">'
         f'<span class="ucl-ab-lec-pill">{escape(lecturer["badge"])}</span>'
@@ -309,7 +318,8 @@ def about_cards_html(
         "</div>"
         '<div class="ucl-ab-tech-actions">'
         '<span class="ucl-ab-btn-light"><span>Poisson &amp; Monte Carlo</span></span>'
-        '<span class="ucl-ab-btn-dark"><span>Dokumentasi Teknis</span></span>'
+        f'<a class="ucl-ab-btn-dark" href="{escape(TECHNICAL_DOCS_URL)}" '
+        f'target="_blank" rel="noopener noreferrer"><span>Dokumentasi Teknis</span>{_external_icon_svg()}</a>'
         "</div></div>"
     )
 

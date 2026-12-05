@@ -23,23 +23,38 @@ from ui.tables import (
     ratings_table_html,
     standings_table_html,
 )
+from ui.theme import FONT_PATH, inter_font_face_css
 from views.about import about_cards_html
 from views.tabel import _display_frame
 
 
-def test_hero_uses_tailwind_and_escapes_input():
+def test_hero_is_offline_self_contained_and_escapes_input():
     html = hero_html(
         eyebrow="<b>musim</b>",
         title="<script>alert(1)</script>",
         description="Aman & rapi",
         chips=["36 tim", "<img src=x onerror=alert(1)>"],
     )
-    assert "cdn.tailwindcss.com" in html
+    assert "cdn.tailwindcss.com" not in html
+    assert "<style>" in html
+    assert "@font-face" in html
     assert "&lt;script&gt;alert(1)&lt;/script&gt;" in html
     assert "<script>alert(1)</script>" not in html
     assert "&lt;img src=x onerror=alert(1)&gt;" in html
     assert "{{TITLE}}" not in html
     assert "&amp;" in html
+
+
+def test_theme_and_hero_have_no_external_cdn_links():
+    theme_src = (Path(__file__).resolve().parent.parent / "ui" / "theme.py").read_text(
+        encoding="utf-8"
+    )
+    assert "fonts.googleapis.com" not in theme_src
+    assert "cdn.tailwindcss.com" not in theme_src
+    assert FONT_PATH.is_file()
+    assert FONT_PATH.read_bytes()[:4] == b"wOF2"
+    font_css = inter_font_face_css()
+    assert "data:font/woff2;base64," in font_css
 
 
 def test_initials():
@@ -122,6 +137,12 @@ def test_about_page_contains_developers_and_lecturer():
     assert html.count('<div class="ucl-ab-dev-photo"><img') == 3
     assert html.count('src="data:image/png;base64,') == 4
     assert '<div class="ucl-ab-lec-photo"><img' in html
+    assert (
+        '<a class="ucl-ab-btn-dark" '
+        'href="https://drive.google.com/file/d/1pne4oTw19BYi-hSLuQ2BJvjFb5aWcUnL/view?usp=drive_link"'
+        in html
+    )
+    assert "<span>Dokumentasi Teknis</span>" in html
 
 
 def test_about_page_falls_back_to_svg_when_photo_missing():
