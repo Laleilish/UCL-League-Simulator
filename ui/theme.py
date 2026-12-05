@@ -1291,9 +1291,9 @@ table.ucl-table td.is-muted { color: var(--muted); font-weight: 600; }
   gap: 1.65rem;
 }
 .ucl-ab-lec-photo {
-  flex: 0 0 152px;
-  width: 152px;
-  height: 164px;
+  flex: 0 0 216px;
+  width: 216px;
+  height: 276px;
   background: transparent;
   overflow: hidden;
 }
@@ -1447,8 +1447,8 @@ table.ucl-table td.is-muted { color: var(--muted); font-weight: 600; }
     gap: 1.1rem;
   }
   .ucl-ab-lec-photo {
-    width: 110px;
-    height: 118px;
+    width: 168px;
+    height: 216px;
     flex-basis: auto;
   }
   .ucl-ab-lec-name { font-size: 1.24rem !important; }
