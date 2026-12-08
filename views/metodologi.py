@@ -75,19 +75,13 @@ yang dibangkitkan dari distribusi Poisson.
 
     st.subheader("Alur simulasi Monte Carlo")
     st.markdown(
-        """
-1. Hitung poin, selisih gol, dan gol dari laga UCL yang sudah dimainkan.
-2. Untuk setiap laga sisa, bangkitkan gol kandang dan tandang dari Poisson
-   sebanyak $N$ simulasi tervektorisasi.
-3. Urutkan klasemen tiap simulasi memakai **poin, selisih gol, gol, lalu
-   undian acak**.
-4. Peringkat 1–8 langsung ke 16 besar. Peringkat 9–24 bermain playoff dua leg
-   dengan pasangan 9–24, 10–23, dan seterusnya.
-5. Simulasikan 16 besar, perempat final, dan semifinal dua leg. Jika agregat
-   imbang, pemenang ditentukan 50:50 untuk mewakili perpanjangan waktu dan
-   penalti. Final dimainkan satu laga di tempat netral.
-6. Peluang tiap tahap = jumlah simulasi yang berhasil mencapai tahap itu
-   dibagi $N$.
+        r"""
+1. Hitung klasemen awal (poin, selisih gol, dan gol dicetak) dari seluruh laga UCL yang sudah dimainkan (MD1–5) dengan menggunakan aturan poin standar UEFA (*menang = 3, seri = 1, kalah = 0*) sebagai titik awal yang identik untuk seluruh $N$ simulasi.
+2. Simulasikan skor setiap laga sisa League Phase (MD6–8) sebanyak $N$ kali secara serentak dengan menggunakan distribusi **Poisson** berparameter. Parameter distribusi ditentukan berdasarkan kekuatan serangan dan pertahanan masing-masing tim, faktor keuntungan bermain di kandang (home advantage), serta rata-rata dari generator acak, agar hasil simulasi dapat direproduksi. Hasil setiap pertandingan kemudian digunakan untuk memperbarui poin, selisih gol, dan jumlah gol yang dicetak oleh masing-masing tim.
+3. Urutkan klasemen akhir League Phase untuk ke-36 tim pada tiap simulasi dengan menggunakan aturan *tiebreak* berjenjang: **poin → selisih gol → jumlah gol dicetak → undian acak seragam** (jika ketiganya masih sama persis), lalu catat tim yang finis di **Top 8** dan **Top 24**.
+4. Tentukan peserta 16 Besar lewat babak Playoff (peringkat 1–8 lolos otomatis; peringkat 9–24 berpasangan cermin: 9 vs 24, 10 vs 23, …, 16 vs 17 dengan tim unggulan menjadi tuan rumah di leg kedua) **dengan menggunakan** simulasi **Poisson dua leg** (memakai *home advantage* $H$ di masing-masing leg kandang) lalu membandingkan **agregat gol**; jika agregat imbang, pemenang ditentukan lewat **undian 50:50** sebagai aproksimasi perpanjangan waktu dan adu penalti.
+5. Mensimulasikan babak gugur hingga Final. Babak 16 Besar, Perempat Final, dan Semifinal menggunakan mekanisme Poisson dua leg dengan penentuan pemenang berdasarkan agregat gol dan undian 50:50 jika imbang. Final menggunakan Poisson satu leg di tempat netral tanpa home advantage, dengan undian 50:50 apabila skor berakhir imbang.
+6. Hitung peluang lolos tiap tahap dan metrik ringkasan (Top 24, Top 8, 16 Besar, Perempat Final, Semifinal, Final, Juara, serta rata-rata poin & posisi) **dengan menggunakan** **frekuensi relatif Monte Carlo** ($\hat{p} = \text{jumlah simulasi lolos} / N$) dan **nilai ekspektasi empiris**, lalu ukur ketidakpastian peluang juara dengan **interval kepercayaan Wilson 95%**.
         """
     )
 
